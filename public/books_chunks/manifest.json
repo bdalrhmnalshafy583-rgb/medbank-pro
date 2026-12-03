@@ -1,0 +1,114 @@
+{
+  "anatomy_cvs": {
+    "bytes": 22556223,
+    "chunkSize": 524288,
+    "chunks": 44,
+    "pages": 109,
+    "sizeMb": 21.5
+  },
+  "biochem_cvs": {
+    "bytes": 7960794,
+    "chunkSize": 524288,
+    "chunks": 16,
+    "pages": 46,
+    "sizeMb": 7.6
+  },
+  "histology_cvs": {
+    "bytes": 9850733,
+    "chunkSize": 524288,
+    "chunks": 19,
+    "pages": 43,
+    "sizeMb": 9.4
+  },
+  "microbiology_cvs": {
+    "bytes": 12154189,
+    "chunkSize": 524288,
+    "chunks": 24,
+    "pages": 72,
+    "sizeMb": 11.6
+  },
+  "patho_cvs": {
+    "bytes": 6766355,
+    "chunkSize": 524288,
+    "chunks": 13,
+    "pages": 7,
+    "sizeMb": 6.5
+  },
+  "patho_cvs_p2": {
+    "bytes": 698160,
+    "chunkSize": 524288,
+    "chunks": 2,
+    "pages": 3,
+    "sizeMb": 0.7
+  },
+  "pharma_cvs": {
+    "bytes": 45972062,
+    "chunkSize": 524288,
+    "chunks": 88,
+    "pages": 233,
+    "sizeMb": 43.8
+  },
+  "physio_cvs_qs_2027": {
+    "bytes": 37230365,
+    "chunkSize": 524288,
+    "chunks": 72,
+    "pages": 162,
+    "sizeMb": 35.5
+  },
+  "physiology_cvs": {
+    "bytes": 32651604,
+    "chunkSize": 524288,
+    "chunks": 63,
+    "pages": 153,
+    "sizeMb": 31.1
+  },
+  "anatomy_renal": {
+    "bytes": 12517226,
+    "chunkSize": 524288,
+    "chunks": 24,
+    "pages": 62,
+    "sizeMb": 11.9
+  },
+  "histology_renal": {
+    "bytes": 7077471,
+    "chunkSize": 524288,
+    "chunks": 14,
+    "pages": 34,
+    "sizeMb": 6.7
+  },
+  "microbiology_renal": {
+    "bytes": 9375422,
+    "chunkSize": 524288,
+    "chunks": 18,
+    "pages": 54,
+    "sizeMb": 8.9
+  },
+  "parasitology_renal": {
+    "bytes": 3429970,
+    "chunkSize": 524288,
+    "chunks": 7,
+    "pages": 19,
+    "sizeMb": 3.3
+  },
+  "patho_renal": {
+    "bytes": 6677415,
+    "chunkSize": 524288,
+    "chunks": 13,
+    "pages": 26,
+    "sizeMb": 6.4
+  },
+  "pharma_renal": {
+    "bytes": 24780197,
+    "chunkSize": 524288,
+    "chunks": 48,
+    "pages": 116,
+    "sizeMb": 23.6
+  },
+  "physiology_renal": {
+    "bytes": 20338887,
+    "chunkSize": 524288,
+    "chunks": 39,
+    "pages": 83,
+    "sizeMb": 19.4
+  }
+}

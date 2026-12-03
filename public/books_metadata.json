@@ -1,0 +1,166 @@
+{
+  "cvs": [
+    {
+      "id": "anatomy_cvs",
+      "title": "كتاب تشريح القلب والأوعية الدموية (Anatomy CVS)",
+      "subject": "anatomy",
+      "filename": "anatomy_cvs.pdf",
+      "url": "books/cvs/anatomy_cvs.pdf",
+      "sizeMb": 21.5,
+      "pages": 109,
+      "badgeColor": "#0284c7"
+    },
+    {
+      "id": "biochem_cvs",
+      "title": "كتاب الكيمياء الحيوية (Biochemistry CVS)",
+      "subject": "biochem",
+      "filename": "biochem_cvs.pdf",
+      "url": "books/cvs/biochem_cvs.pdf",
+      "sizeMb": 7.6,
+      "pages": 46,
+      "badgeColor": "#ec4899"
+    },
+    {
+      "id": "histology_cvs",
+      "title": "كتاب الأنسجة والخلايا (Histology CVS)",
+      "subject": "histology",
+      "filename": "histology_cvs.pdf",
+      "url": "books/cvs/histology_cvs.pdf",
+      "sizeMb": 9.4,
+      "pages": 43,
+      "badgeColor": "#10b981"
+    },
+    {
+      "id": "microbiology_cvs",
+      "title": "كتاب الميكروبيولوجي والمناعة (Microbiology CVS)",
+      "subject": "micro",
+      "filename": "microbiology_cvs.pdf",
+      "url": "books/cvs/microbiology_cvs.pdf",
+      "sizeMb": 11.6,
+      "pages": 72,
+      "badgeColor": "#14b8a6"
+    },
+    {
+      "id": "patho_cvs",
+      "title": "كتاب باثولوجي أمراض القلب (Pathology CVS)",
+      "subject": "pathology",
+      "filename": "patho_cvs.pdf",
+      "url": "books/cvs/patho_cvs.pdf",
+      "sizeMb": 6.5,
+      "pages": 7,
+      "badgeColor": "#8b5cf6"
+    },
+    {
+      "id": "patho_cvs_p2",
+      "title": "كتاب باثولوجي CVS - الجزء الثاني (Pathology CVS Part 2)",
+      "subject": "pathology",
+      "filename": "patho_cvs_p2.pdf",
+      "url": "books/cvs/patho_cvs_p2.pdf",
+      "sizeMb": 0.7,
+      "pages": 3,
+      "badgeColor": "#a855f7"
+    },
+    {
+      "id": "pharma_cvs",
+      "title": "كتاب فارماكولوجي القلب والأوعية (Pharma CVS)",
+      "subject": "pharma",
+      "filename": "pharma_cvs.pdf",
+      "url": "books/cvs/pharma_cvs.pdf",
+      "sizeMb": 43.9,
+      "pages": 233,
+      "badgeColor": "#ef4444"
+    },
+    {
+      "id": "physio_cvs_qs_2027",
+      "title": "أسئلة فسيولوجيا كتاب القسم 2027 (Physio CVS Qs)",
+      "subject": "physio",
+      "filename": "physio_cvs_qs_2027.pdf",
+      "url": "books/cvs/physio_cvs_qs_2027.pdf",
+      "sizeMb": 35.5,
+      "pages": 162,
+      "badgeColor": "#eab308"
+    },
+    {
+      "id": "physiology_cvs",
+      "title": "كتاب الفسيولوجيا الشامل للقلب (Physiology CVS)",
+      "subject": "physio",
+      "filename": "physiology_cvs.pdf",
+      "url": "books/cvs/physiology_cvs.pdf",
+      "sizeMb": 31.1,
+      "pages": 153,
+      "badgeColor": "#f59e0b"
+    }
+  ],
+  "renal": [
+    {
+      "id": "anatomy_renal",
+      "title": "كتاب تشريح الكلى والمسالك (Anatomy Renal)",
+      "subject": "anatomy",
+      "filename": "anatomy_renal.pdf",
+      "url": "books/renal/anatomy_renal.pdf",
+      "sizeMb": 11.9,
+      "pages": 62,
+      "badgeColor": "#0284c7"
+    },
+    {
+      "id": "histology_renal",
+      "title": "كتاب أنسجة الكلى (Histology Renal)",
+      "subject": "histology",
+      "filename": "histology_renal.pdf",
+      "url": "books/renal/histology_renal.pdf",
+      "sizeMb": 6.8,
+      "pages": 34,
+      "badgeColor": "#10b981"
+    },
+    {
+      "id": "microbiology_renal",
+      "title": "كتاب ميكروبيولوجي الكلى والمسالك (Microbiology Renal)",
+      "subject": "micro",
+      "filename": "microbiology_renal.pdf",
+      "url": "books/renal/microbiology_renal.pdf",
+      "sizeMb": 8.9,
+      "pages": 54,
+      "badgeColor": "#14b8a6"
+    },
+    {
+      "id": "parasitology_renal",
+      "title": "كتاب طفيليات الكلى والمسالك (Parasitology Renal)",
+      "subject": "parasitology",
+      "filename": "parasitology_renal.pdf",
+      "url": "books/renal/parasitology_renal.pdf",
+      "sizeMb": 3.3,
+      "pages": 19,
+      "badgeColor": "#6366f1"
+    },
+    {
+      "id": "patho_renal",
+      "title": "كتاب باثولوجي وأمراض الكلى (Pathology Renal)",
+      "subject": "pathology",
+      "filename": "patho_renal.pdf",
+      "url": "books/renal/patho_renal.pdf",
+      "sizeMb": 6.4,
+      "pages": 26,
+      "badgeColor": "#8b5cf6"
+    },
+    {
+      "id": "pharma_renal",
+      "title": "كتاب أدوية ومدرات الكلى (Pharma Renal)",
+      "subject": "pharma",
+      "filename": "pharma_renal.pdf",
+      "url": "books/renal/pharma_renal.pdf",
+      "sizeMb": 23.6,
+      "pages": 116,
+      "badgeColor": "#ef4444"
+    },
+    {
+      "id": "physiology_renal",
+      "title": "كتاب فسيولوجيا الكلى (Physiology Renal)",
+      "subject": "physio",
+      "filename": "physiology_renal.pdf",
+      "url": "books/renal/physiology_renal.pdf",
+      "sizeMb": 19.4,
+      "pages": 83,
+      "badgeColor": "#f59e0b"
+    }
+  ]
+}

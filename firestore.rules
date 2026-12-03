@@ -1,0 +1,76 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    function isAdmin() {
+      return isAuthenticated() && 
+        (request.auth.token.email == 'bdalrhmnalshafy583@gmail.com' || request.auth.token.admin == true);
+    }
+    
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    match /users/{userId} {
+      // Students can only read their own profile; Admin can read all
+      allow read: if isOwner(userId) || isAdmin();
+      
+      // Student can create their initial profile ONLY with status == 'pending'
+      allow create: if (isOwner(userId) && request.resource.data.status == 'pending') || isAdmin();
+      
+      // Student can update their profile (e.g. lastLogin, devices within strict limit)
+      // Enforces:
+      // 1. Status cannot be modified by student (cannot elevate to 'active')
+      // 2. Package cannot be modified by student
+      // 3. maxDevices quota cannot be modified by student
+      // 4. Trial expiration timestamp cannot be modified/extended by student
+      // 5. Total devices array size CANNOT exceed maxDevices limit (Default 1)
+      allow update: if (
+        isOwner(userId) && 
+        request.resource.data.status == resource.data.status &&
+        request.resource.data.package == resource.data.package &&
+        (!('maxDevices' in resource.data) || request.resource.data.maxDevices == resource.data.maxDevices) &&
+        (!('trialEndsAtTimestamp' in resource.data) || request.resource.data.trialEndsAtTimestamp == resource.data.trialEndsAtTimestamp) &&
+        (!('devices' in request.resource.data) || request.resource.data.devices.size() <= (('maxDevices' in resource.data && resource.data.maxDevices > 0) ? resource.data.maxDevices : 1))
+      ) || isAdmin();
+      
+      // Only Admin can delete users
+      allow delete: if isAdmin();
+    }
+    
+    match /live_questions/{questionId} {
+      allow read: if isAuthenticated();
+      allow write: if isAdmin();
+    }
+    
+    match /curriculum_overrides/{overrideId} {
+      allow read: if isAuthenticated();
+      allow write: if isAdmin();
+    }
+
+    match /activation_codes/{codeId} {
+      // Admin has full control (create, update, delete, list all)
+      allow write: if isAdmin();
+      allow list: if isAdmin();
+      
+      // Authenticated users can ONLY fetch/verify a single specific code document by its exact codeId
+      // Collection listing / harvesting of unused codes is strictly blocked
+      allow get: if isAuthenticated();
+    }
+
+    match /test_access_codes/{codeId} {
+      allow write: if isAdmin();
+      allow list: if isAdmin();
+      allow get: if isAuthenticated();
+    }
+
+    // Block all other collections by default
+    match /{document=**} {
+      allow read, write: if isAdmin();
+    }
+  }
+}

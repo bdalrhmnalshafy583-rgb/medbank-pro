@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "pro.medbank.elshafey",
+        "sha256_cert_fingerprints": ["DF:CB:E4:C9:88:52:6C:EF:84:B1:17:EF:CD:18:1F:56:8B:82:44:34:4F:85:DA:0A:0C:BB:94:D3:55:B4:3A:D6"]
+      }
+    }]
