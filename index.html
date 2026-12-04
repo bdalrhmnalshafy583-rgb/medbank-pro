@@ -2999,6 +2999,73 @@
   </div>
 
 <!-- ====================================================================
+     0. STUDY MODES SELECTION MODAL (6 أوضاع مذاكرة للموبايل)
+     ==================================================================== -->
+<div id="study-modes-modal" class="medbank-modal-overlay" style="display: none;" onclick="if(event.target === this) closeStudyModesModal()">
+  <div class="medbank-modal-card" style="border: 2px solid #5ba3c0; box-shadow: 0 0 40px rgba(91, 163, 192, 0.25); max-width: 480px;">
+    <div style="padding: 16px 20px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); background: linear-gradient(135deg, rgba(91, 163, 192, 0.15) 0%, rgba(149, 104, 192, 0.15) 100%); display: flex; justify-content: space-between; align-items: center;">
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <span style="font-size: 24px;">🎯</span>
+        <div>
+          <div style="font-size: 16px; font-weight: 900; color: #5ba3c0;">اختر وضع المذاكرة</div>
+          <div style="font-size: 11px; color: #8b919a;">اختر الطريقة التي تناسب أسلوب مذاكرتك</div>
+        </div>
+      </div>
+      <button onclick="closeStudyModesModal()" style="background: none; border: none; font-size: 18px; color: #8b919a; cursor: pointer;">✖</button>
+    </div>
+
+    <div style="padding: 16px 20px; display: flex; flex-direction: column; gap: 12px;">
+      <button class="study-mode-card" onclick="selectStudyMode('practice')" style="display: flex; align-items: center; gap: 14px; padding: 14px 16px; background: linear-gradient(135deg, rgba(59, 130, 160, 0.15) 0%, rgba(45, 107, 133, 0.15) 100%); border: 1.5px solid rgba(91, 163, 192, 0.3); border-radius: 14px; cursor: pointer; border-left: 4px solid #3b82a0; text-align: right;">
+        <div style="width: 50px; height: 50px; border-radius: 12px; background: linear-gradient(135deg, #3b82a0 0%, #2d6b85 100%); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0;">🎯</div>
+        <div style="flex: 1; text-align: right;">
+          <div style="font-size: 15px; font-weight: 800; color: #3b82a0;">Practice</div>
+          <div style="font-size: 11px; color: #8b919a;">حل سؤال ثم الانتقال للسؤال التالي</div>
+        </div>
+      </button>
+      <button class="study-mode-card" onclick="selectStudyMode('exam')" style="display: flex; align-items: center; gap: 14px; padding: 14px 16px; background: linear-gradient(135deg, rgba(197, 146, 58, 0.15) 0%, rgba(168, 120, 48, 0.15) 100%); border: 1.5px solid rgba(197, 146, 58, 0.3); border-radius: 14px; cursor: pointer; border-left: 4px solid #c5923a; text-align: right;">
+        <div style="width: 50px; height: 50px; border-radius: 12px; background: linear-gradient(135deg, #c5923a 0%, #a87830 100%); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0;">⏱️</div>
+        <div style="flex: 1; text-align: right;">
+          <div style="font-size: 15px; font-weight: 800; color: #c5923a;">Exam</div>
+          <div style="font-size: 11px; color: #8b919a;">امتحان بوقت محدد ومؤقت</div>
+        </div>
+      </button>
+      <button class="study-mode-card" onclick="selectStudyMode('revision')" style="display: flex; align-items: center; gap: 14px; padding: 14px 16px; background: linear-gradient(135deg, rgba(45, 154, 111, 0.15) 0%, rgba(77, 184, 138, 0.15) 100%); border: 1.5px solid rgba(45, 154, 111, 0.3); border-radius: 14px; cursor: pointer; border-left: 4px solid #2d9a6f; text-align: right;">
+        <div style="width: 50px; height: 50px; border-radius: 12px; background: linear-gradient(135deg, #2d9a6f 0%, #1f7560 100%); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0;">🔁</div>
+        <div style="flex: 1; text-align: right;">
+          <div style="font-size: 15px; font-weight: 800; color: #2d9a6f;">Revision</div>
+          <div style="font-size: 11px; color: #8b919a;">مراجعة سريعة بالإجابة والتفسير</div>
+        </div>
+      </button>
+      <button class="study-mode-card" onclick="selectStudyMode('flashcard')" style="display: flex; align-items: center; gap: 14px; padding: 14px 16px; background: linear-gradient(135deg, rgba(149, 104, 192, 0.15) 0%, rgba(132, 80, 176, 0.15) 100%); border: 1.5px solid rgba(149, 104, 192, 0.3); border-radius: 14px; cursor: pointer; border-left: 4px solid #9568c0; text-align: right;">
+        <div style="width: 50px; height: 50px; border-radius: 12px; background: linear-gradient(135deg, #9568c0 0%, #8458a0 100%); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0;">🃏</div>
+        <div style="flex: 1; text-align: right;">
+          <div style="font-size: 15px; font-weight: 800; color: #9568c0;">Flashcard</div>
+          <div style="font-size: 11px; color: #8b919a;">السؤال أولاً، ثم قيّم نفسك</div>
+        </div>
+      </button>
+      <button class="study-mode-card" onclick="selectStudyMode('lesson')" style="display: flex; align-items: center; gap: 14px; padding: 14px 16px; background: linear-gradient(135deg, rgba(212, 80, 90, 0.15) 0%, rgba(200, 50, 60, 0.15) 100%); border: 1.5px solid rgba(212, 80, 90, 0.3); border-radius: 14px; cursor: pointer; border-left: 4px solid #d4505a; text-align: right;">
+        <div style="width: 50px; height: 50px; border-radius: 12px; background: linear-gradient(135deg, #d4505a 0%, #c83550 100%); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0;">📖</div>
+        <div style="flex: 1; text-align: right;">
+          <div style="font-size: 15px; font-weight: 800; color: #d4505a;">Lesson</div>
+          <div style="font-size: 11px; color: #8b919a;">الدرس مع الكتاب جنباً إلى جنب</div>
+        </div>
+      </button>
+      <button class="study-mode-card" onclick="selectStudyMode('mastery')" style="display: flex; align-items: center; gap: 14px; padding: 14px 16px; background: linear-gradient(135deg, rgba(212, 168, 74, 0.15) 0%, rgba(197, 146, 58, 0.15) 100%); border: 1.5px solid rgba(212, 168, 74, 0.3); border-radius: 14px; cursor: pointer; border-left: 4px solid #d4a84a; text-align: right;">
+        <div style="width: 50px; height: 50px; border-radius: 12px; background: linear-gradient(135deg, #d4a84a 0%, #b88830 100%); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0;">🏆</div>
+        <div style="flex: 1; text-align: right;">
+          <div style="font-size: 15px; font-weight: 800; color: #d4a84a;">Mastery</div>
+          <div style="font-size: 11px; color: #8b919a;">إعادة أسئلة أخطأت فيها حتى الإتقان</div>
+        </div>
+      </button>
+    </div>
+
+    <div style="padding: 12px 20px; border-top: 1px solid rgba(255, 255, 255, 0.1); display: flex; justify-content: flex-end;">
+      <button class="btn btn-secondary" onclick="closeStudyModesModal()" style="font-size: 12px; padding: 8px 16px;">إلغاء</button>
+    </div>
+  </div>
+</div>
+
+<!-- ====================================================================
      1. WHAT'S NEW MODAL (نافذة التحديث الجديد الأضخم)
      ==================================================================== -->
 <div id="whats-new-modal" class="medbank-modal-overlay" style="display: none;" onclick="if(event.target === this) closeWhatsNewModal()">
@@ -7243,6 +7310,15 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
     function startExamCustomSession(examId, mode = 'practice') {
       ensureVaultsDecrypted();
       const mod = MODULES_DB[ACTIVE_MODULE];
+
+      // Show study modes modal for mobile, or proceed directly on desktop
+      if (window.innerWidth <= 768) {
+        window.pendingExamId = examId;
+        window.pendingMode = mode;
+        openStudyModesModal();
+        return;
+      }
+
       const isTimed = (mode === 'exam');
       let questions = [];
       let title = '';
@@ -8608,6 +8684,52 @@ function closeWhatsNewModal() {
   try {
     localStorage.setItem('medbank_v3_update_seen_2026', 'true');
   } catch (e) {}
+}
+
+// ====================================================================
+// STUDY MODES SELECTION MODAL (6 أوضاع مذاكرة)
+// ====================================================================
+function openStudyModesModal() {
+  const m = document.getElementById('study-modes-modal');
+  if (m) m.style.display = 'flex';
+}
+
+function closeStudyModesModal() {
+  const m = document.getElementById('study-modes-modal');
+  if (m) m.style.display = 'none';
+}
+
+function selectStudyMode(mode) {
+  closeStudyModesModal();
+
+  const examId = window.pendingExamId;
+  if (!examId) return;
+
+  window.pendingExamId = null;
+  window.pendingMode = null;
+
+  // Map 6 modes to actual behavior:
+  // - practice/exam/revision/mastery all run through startExamCustomSession
+  // - flashcard/lesson load the session first, then switch mode
+  const studyModeBehavior = {
+    'practice': 'practice',
+    'exam': 'exam',
+    'revision': 'practice',
+    'flashcard': 'practice',
+    'lesson': 'practice',
+    'mastery': 'practice'
+  };
+  const finalMode = studyModeBehavior[mode] || 'practice';
+
+  // Start the session
+  startExamCustomSession(examId, finalMode);
+
+  // After session loads, switch to flashcard/lesson if selected
+  if (mode === 'flashcard') {
+    setTimeout(() => switchSessionMode('flashcard'), 300);
+  } else if (mode === 'lesson') {
+    setTimeout(() => switchSessionMode('lesson'), 300);
+  }
 }
 
 // ----------------------------------------------------
