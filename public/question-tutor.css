@@ -1,0 +1,69 @@
+.question-tutor {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  width: 100%;
+  margin-block: .75rem;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.question-tutor-action { margin-top: .75rem; }
+
+.question-tutor header,
+.tutor-prompts,
+.tutor-composer {
+  display: flex;
+  gap: .5rem;
+  align-items: center;
+}
+
+.question-tutor header { justify-content: space-between; }
+.question-tutor h2 { font-size: 1.15rem; margin: 0; }
+.tutor-prompts { flex-wrap: wrap; }
+
+.tutor-messages {
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
+  max-height: 46dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+.tutor-messages > div {
+  flex: 0 0 auto;
+  max-width: 88%;
+  padding: .6rem .75rem;
+  border: 1px solid var(--border);
+  border-radius: .65rem;
+  background: var(--surface-2);
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.tutor-student { align-self: flex-start; }
+.tutor-reply { align-self: flex-end; }
+.tutor-messages strong { display: block; font-size: .8rem; color: var(--text-muted); }
+.tutor-composer { align-items: stretch; }
+.tutor-input-label { display: block; margin-bottom: .25rem; }
+
+.tutor-composer textarea {
+  flex: 1;
+  min-width: 0;
+  resize: vertical;
+  max-height: 18dvh;
+  padding: .5rem;
+  border: 1px solid var(--border);
+  border-radius: .5rem;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+}
+
+.question-tutor output { display: block; margin-top: .25rem; color: var(--text-muted); }
+.tutor-messages:empty, .question-tutor output:empty { display: none; }

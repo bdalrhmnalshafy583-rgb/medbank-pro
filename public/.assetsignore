@@ -1,0 +1,8 @@
+.assetsignore
+**/.*
+**/node_modules/**
+/books/
+/data/
+/books_chunks/
+**/*.exe
+**/*.bak

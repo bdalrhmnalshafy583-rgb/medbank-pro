@@ -1,0 +1,65 @@
+body, body.light-mode {
+  --teal:#08656a; --on-teal:#fff; --text:#193647; --text-muted:#47646a; --primary:var(--teal);
+  --bg:#e6f5ea; --surface:#fffefa; --surface-2:#e9f5ef; --border:#bcd6ce;
+  --canvas:linear-gradient(125deg,#fff1cf,#dcf8ed 55%,#ede6ff);
+}
+body:not(.light-mode) {
+  --teal:#76d9cc; --on-teal:#072d30; --text:#e7f6f1; --text-muted:#adc9c3;
+  --bg:#102b29; --surface:#173633; --surface-2:#214541; --border:#41625c;
+  --canvas:linear-gradient(125deg,#252d23,#0c302c 55%,#252435);
+}
+body #app-screen, body .auth-wrapper {background:var(--canvas)!important;color:var(--text)}
+#app-screen .app-header {background:var(--surface)!important;border:0!important;border-bottom:1px solid var(--border)!important;height:auto!important;min-height:0!important;padding:8px max(16px,env(safe-area-inset-right)) 8px max(16px,env(safe-area-inset-left));box-shadow:none!important}
+#app-screen .app-header-top {width:min(100%,1020px);margin:auto;justify-content:space-between}
+#app-screen .app-brand h2 {color:var(--text)!important;background:none!important;-webkit-text-fill-color:currentColor}
+#app-screen .app-logo {background:var(--surface-2);box-shadow:none}
+#app-screen .sidebar,#app-screen #bnav,#app-screen .module-switcher,#app-screen #hdr-user-badge {display:none!important}
+body #app-screen .app-body {background:transparent;max-width:none;width:100%;margin:0}
+body #app-screen #main-workspace {background:transparent!important;width:100%;max-width:1040px!important;margin-inline:auto!important;padding:clamp(16px,3vw,40px)!important;padding-bottom:calc(35px + env(safe-area-inset-bottom))!important;color:var(--text)}
+body #app-screen #main-workspace:has(#questions-container) {padding-bottom:calc(90px + env(safe-area-inset-bottom))!important}
+#app-screen #q-nav-bar {bottom:0!important;left:0;right:0;background:var(--surface)!important;border-color:var(--border);padding-bottom:max(7px,env(safe-area-inset-bottom))}
+.theme-switch,.student-back,.student-menu footer button {font:inherit;cursor:pointer;color:var(--teal);border:1px solid var(--border);background:var(--surface);border-radius:14px;padding:8px 14px;min-height:44px}
+.student-back {margin-bottom:14px}
+.student-menu {max-width:760px;margin:clamp(12px,4vh,44px) auto}
+.student-menu h1 {font-size:clamp(25px,4vw,40px);margin:0 0 24px;line-height:1.35;color:var(--text)}
+.student-options {display:grid;gap:12px}
+.semester-heading {margin: 1.8rem 0 .8rem; font-size: 1.1rem}
+.semester-grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr)); gap:12px; direction:ltr}
+.semester-card {display:grid; justify-items:center; gap:6px; padding:18px 6px; border:1px solid var(--border); border-radius:18px; background:var(--surface); color:var(--text)}
+.semester-card span {font-size:26px}
+.semester-card small {font-weight:700; color:var(--teal); background:var(--surface-2); padding:2px 12px; border-radius:20px}
+.student-options button {font:inherit;font-size:clamp(17px,2vw,21px);font-weight:700;display:flex;align-items:center;gap:10px;text-align:start;background:var(--surface);border:1px solid var(--border);color:var(--text);border-radius:21px;padding:18px 22px;min-height:64px;cursor:pointer}
+.student-options button:hover,.student-options button:focus-visible {border-color:var(--teal);background:var(--surface-2)}
+.student-options button small,.student-options button i {color:var(--teal)}
+.student-options button i {margin-inline-start:auto;font-size:28px;font-style:normal}
+.student-menu footer {display:flex;align-items:center;justify-content:space-between;margin-top:22px}
+.student-menu footer a {color:var(--teal)}
+#app-screen #main-workspace :is(.subject-card,.lecture-card,.q-card,.lesson-q-card,.written-card,.flashcard-front,.flashcard-back,[style*="background: linear-gradient"][style*="border:"]),body .auth-card,body .medbank-modal-card,body #study-modes-modal .medbank-modal-card {
+  background:var(--surface)!important;color:var(--text)!important;border-color:var(--border)!important;border-radius:20px;box-shadow:0 5px 20px #082e2510!important
+}
+#main-workspace :is(.q-text,.sub-title,.lecture-card-title,h2,h3),body .auth-title {color:var(--text)!important}
+#app-screen #main-workspace :is(.btn,.exam-chip,.exam-tab-btn,.session-filter-pill,.opt-btn,.lesson-opt-btn):not(.correct,.incorrect,.wrong,.active,.btn-primary),
+body .study-mode-card, #main-workspace :is(.explanation-box,.written-ans,.lesson-explanation,.arabic-summary-box) {
+  background:var(--surface-2)!important;color:var(--text)!important;border-color:var(--border)!important
+}
+#main-workspace :is(.btn-primary,.btn-act-primary,.exam-chip.active,.exam-tab-btn.active,.session-filter-pill.active,.sub-icon),body .auth-wrapper .btn-primary {
+  background:var(--teal)!important;color:var(--on-teal)!important;border-color:var(--teal)!important
+}
+#main-workspace :is(.opt-btn,.lesson-opt-btn):not(.correct,.incorrect,.wrong) .opt-idx,#main-workspace .q-badge {background:var(--surface)!important;color:var(--teal)!important;border-color:var(--border)!important}
+#main-workspace :is(div,span,h2,h3,b,strong)[style*="color: #"]:not([style*="background: #"]),.study-mode-card :is(b,div)[style*="color: #"] {color:var(--teal)!important}
+body :focus-visible {outline:3px solid var(--teal);outline-offset:3px}
+body #dept-books-browser-modal > div,body #coming-soon-book-modal > div,body #pdf-tool-manager-modal > div,body #pdf-thumbnails-modal > div {background:var(--surface)!important;color:var(--text)!important;border-color:var(--border)!important}
+body #main-workspace :is(.exam-tab-bar,.exam-filter-chips,.options-grid) {color:var(--text)}
+body .auth-wrapper :is(input,select,textarea),body #main-workspace :is(input,select,textarea){background-color:var(--surface-2)!important;color:var(--text)!important;border-color:var(--border)!important}
+body #q-nav-bar .q-pill.active {background:var(--teal)!important;color:var(--on-teal)!important}
+
+.custom-exam-form{max-width:700px;margin:auto;background:var(--surface);padding:clamp(16px,3vw,30px);border:1px solid var(--border);border-radius:20px;display:grid;gap:14px}
+.custom-exam-form section{border-top:1px solid var(--border);padding-block:8px}
+.custom-exam-form label,.custom-exam-form summary{padding-block:8px;display:block;cursor:pointer}
+.custom-exam-form details{margin-inline-start:20px}.custom-exam-form summary{display:list-item;color:var(--teal)}
+.custom-exam-form input[type=checkbox]{accent-color:var(--teal);width:18px;height:18px;vertical-align:middle}
+.custom-exam-form input[type=number],.custom-jump input{font:inherit;padding:8px;border:1px solid var(--border);border-radius:8px}
+.custom-jump{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;color:var(--text)}
+.custom-jump input{width:6em;color:var(--text);background:var(--surface-2)}
+
+.student-options .menu-symbol { display:grid; place-items:center; flex:0 0 2.25rem; height:2.25rem; border-radius:0.75rem; background:var(--surface-2); font-size:1.15rem; }

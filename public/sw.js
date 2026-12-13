@@ -1,5 +1,5 @@
-// MedBank Pro — Production PWA Service Worker (v60.1)
-const CACHE_NAME = 'medbank-pro-v60.1';
+// MedBank Pro — Production PWA Service Worker (v60.4)
+const CACHE_NAME = 'medbank-pro-v60.4';
 const CORE_SHELL_ASSETS = [
   './',
   './index.html',
@@ -30,7 +30,7 @@ self.addEventListener('activate', event => {
     caches.keys().then(keys => {
       return Promise.all(
         keys.map(key => {
-          if (key !== CACHE_NAME && key !== 'medbank-pdf-cache-v3') {
+          if ((key.startsWith('medbank-pro-v') && key !== CACHE_NAME) || key.startsWith('medbank-vault-cache-')) {
             console.log('[SW] Purging outdated cache:', key);
             return caches.delete(key);
           }
@@ -82,30 +82,17 @@ self.addEventListener('push', event => {
 self.addEventListener('fetch', event => {
   const url = new URL(event.request.url);
 
+  // ⚡ NEVER INTERCEPT CHROME EXTENSION URLS: Cannot cache chrome-extension:// URLs
+  if (url.protocol === 'chrome-extension:') {
+    return;
+  }
+
   // ⚡ NEVER INTERCEPT PDF BOOK FILES OR BINARY CHUNKS: Let browser fetch natively with zero SW overhead
   if (url.pathname.endsWith('.pdf') || url.pathname.endsWith('.chk') || url.pathname.includes('/books/') || url.pathname.includes('/books_chunks/')) {
     return;
   }
 
-  // ⚡ ENCRYPTED VAULT CHUNKS CACHE (Instant Sub-Second Decryption Retrieval)
-  if (url.pathname.includes('/data/vault_') && url.pathname.endsWith('.enc')) {
-    event.respondWith(
-      caches.open('medbank-vault-cache-v1').then(cache => {
-        return cache.match(event.request).then(cachedResponse => {
-          if (cachedResponse) {
-            return cachedResponse;
-          }
-          return fetch(event.request).then(networkResponse => {
-            if (networkResponse && networkResponse.status === 200) {
-              cache.put(event.request, networkResponse.clone());
-            }
-            return networkResponse;
-          });
-        });
-      })
-    );
-    return;
-  }
+  if (url.pathname.startsWith('/api/') || url.pathname.startsWith('/data/')) return;
 
   // Never intercept APK, EXE, or MobileConfig installation files
   if (url.pathname.endsWith('.apk') || url.pathname.endsWith('.exe') || url.pathname.endsWith('.mobileconfig')) {

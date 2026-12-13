@@ -1,6 +1,23 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
+match /question_threads/{thread}/messages/{message}/helpful/{voter} {
+  allow read: if request.auth != null;
+  allow create: if request.auth != null && request.auth.uid == voter
+    && request.resource.data.keys().hasOnly(['helpful']) && request.resource.data.helpful == true
+    && exists(/databases/$(database)/documents/question_threads/$(thread)/messages/$(message));
+  allow delete: if request.auth != null && request.auth.uid == voter;
+}
+match /question_threads/{thread}/messages/{message} {
+  allow read: if request.auth != null;
+  allow create: if request.auth != null
+    && request.resource.data.keys().hasOnly(['author','alias','body','created'])
+    && request.resource.data.author == request.auth.uid
+    && request.resource.data.alias is string && request.resource.data.alias.size() > 0 && request.resource.data.alias.size() <= 32
+    && request.resource.data.body is string && request.resource.data.body.size() > 0 && request.resource.data.body.size() <= 1200
+    && request.resource.data.created == request.time;
+  allow delete: if request.auth != null && resource.data.author == request.auth.uid;
+}
     
     function isAuthenticated() {
       return request.auth != null;
@@ -8,11 +25,46 @@ service cloud.firestore {
     
     function isAdmin() {
       return isAuthenticated() && 
-        (request.auth.token.email == 'bdalrhmnalshafy583@gmail.com' || request.auth.token.admin == true);
+        ((request.auth.token.get('email', '') == 'bdalrhmnalshafy583@gmail.com' &&
+          request.auth.token.get('email_verified', false)) || request.auth.token.get('admin', false) == true);
     }
     
     function isOwner(userId) {
       return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function validDevices(before, after, limit) {
+      let old = before.get('devices', []);
+      let updated = after.devices;
+      return updated is list && updated.size() <= limit &&
+        (updated == old || (updated.size() == old.size() + 1 && updated == old.concat([updated[old.size()]]) &&
+          updated[old.size()].matches('^DEV-[A-F0-9]{4}-[A-F0-9]{4}$')));
+    }
+
+    function validRedemption(uid) {
+      let before = resource.data;
+      let next = request.resource.data;
+      let code = next.redeemedCode;
+      let path = /databases/$(database)/documents/activation_codes/$(code);
+      let ticket = get(path).data;
+      let used = getAfter(path).data;
+      let trial = ticket.expiry == 'TRIAL_5DAYS';
+      return code.matches('^[A-Z0-9-]{6,80}$') &&
+        (before.status == 'pending' || (before.status == 'active' &&
+          (before.get('isTrial', false) || before.get('subscriptionEndsAt', 9999999999999) <= request.time.toMillis()))) &&
+        ticket.isUsed == false && used.isUsed == true && used.usedBy == uid &&
+        next.diff(before).affectedKeys().hasOnly(['status','package','redeemedCode','maxDevices','isTrial',
+          'devices','visibleModules','trialEndsAtTimestamp','trialEndsAt','subscriptionEndsAt']) &&
+        !('visibleModules' in next) && next.status == 'active' && next.package == ticket.package &&
+        next.maxDevices == (trial ? 1 : ticket.maxDevices) && validDevices(before, next, next.maxDevices) &&
+        next.isTrial == trial && (trial ?
+          (!before.get('isTrial', false) && !('subscriptionEndsAt' in next) &&
+            next.trialEndsAtTimestamp is int && next.trialEndsAtTimestamp > request.time.toMillis() &&
+            next.trialEndsAtTimestamp <= request.time.toMillis() + 432300000) :
+          (!('trialEndsAtTimestamp' in next) && !('trialEndsAt' in next) &&
+            ((ticket.expiry == '20991231' && !('subscriptionEndsAt' in next)) ||
+             (ticket.expiry == '20270930' && next.subscriptionEndsAt == 1822348800000 &&
+              next.subscriptionEndsAt > request.time.toMillis()))));
     }
 
     match /users/{userId} {
@@ -20,7 +72,14 @@ service cloud.firestore {
       allow read: if isOwner(userId) || isAdmin();
       
       // Student can create their initial profile ONLY with status == 'pending'
-      allow create: if (isOwner(userId) && request.resource.data.status == 'pending') || isAdmin();
+      allow create: if isAdmin() || (isOwner(userId) && request.resource.data.status == 'pending' &&
+        request.resource.data.keys().hasOnly(['uid','email','displayName','whatsapp','photoURL','status',
+          'package','devices','maxDevices','registeredAt','lastLogin']) &&
+        request.resource.data.uid == userId && request.resource.data.package == 'BUNDLE' &&
+        request.resource.data.maxDevices == 1 && request.resource.data.devices.size() == 1 &&
+        validDevices({}, request.resource.data, 1));
+      allow update: if isOwner(userId) && request.resource.data.diff(resource.data).affectedKeys().hasAny(['redeemedCode'])
+        && validRedemption(userId);
       
       // Student can update their profile (e.g. lastLogin, devices within strict limit)
       // Enforces:
@@ -29,15 +88,38 @@ service cloud.firestore {
       // 3. maxDevices quota cannot be modified by student
       // 4. Trial expiration timestamp cannot be modified/extended by student
       // 5. Total devices array size CANNOT exceed maxDevices limit (Default 1)
-      allow update: if (
-        isOwner(userId) && 
+      // Students may update only their own device list and last-login timestamp.
+      // A missing trial deadline can be initialized once for an already-admin-approved trial,
+      // capped at five days from the server clock. All subscription fields stay admin-only.
+      allow update: if isAdmin() || (
+        isOwner(userId) &&
         request.resource.data.status == resource.data.status &&
         request.resource.data.package == resource.data.package &&
-        (!('maxDevices' in resource.data) || request.resource.data.maxDevices == resource.data.maxDevices) &&
-        (!('trialEndsAtTimestamp' in resource.data) || request.resource.data.trialEndsAtTimestamp == resource.data.trialEndsAtTimestamp) &&
-        (!('devices' in request.resource.data) || request.resource.data.devices.size() <= (('maxDevices' in resource.data && resource.data.maxDevices > 0) ? resource.data.maxDevices : 1))
-      ) || isAdmin();
-      
+        request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+          'devices', 'lastLogin', 'trialEndsAtTimestamp', 'trialEndsAt', 'trialProvisionedAt'
+        ]) &&
+        (
+          (
+            request.resource.data.diff(resource.data).affectedKeys().hasOnly(['devices', 'lastLogin']) &&
+            validDevices(resource.data, request.resource.data, (
+              ('maxDevices' in resource.data && resource.data.maxDevices > 0)
+                ? resource.data.maxDevices : 1
+            ))
+          ) ||
+          (
+            resource.data.isTrial == true &&
+            request.resource.data.diff(resource.data).affectedKeys().hasOnly(['trialEndsAtTimestamp','trialEndsAt','trialProvisionedAt']) &&
+            !('trialEndsAtTimestamp' in resource.data) &&
+            !('trialEndsAt' in resource.data) &&
+            request.resource.data.trialEndsAtTimestamp is int &&
+            request.resource.data.trialEndsAtTimestamp > request.time.toMillis() &&
+            request.resource.data.trialEndsAtTimestamp <= request.time.toMillis() + 432000000 + 300000 &&
+            request.resource.data.trialEndsAt is string &&
+            request.resource.data.trialProvisionedAt == request.time
+          )
+        )
+      );
+
       // Only Admin can delete users
       allow delete: if isAdmin();
     }
@@ -53,19 +135,24 @@ service cloud.firestore {
     }
 
     match /activation_codes/{codeId} {
+      allow update: if isAuthenticated() && resource.data.isUsed == false &&
+        request.resource.data.diff(resource.data).affectedKeys().hasOnly(['isUsed','usedBy','usedAt']) &&
+        request.resource.data.isUsed == true && request.resource.data.usedBy == request.auth.uid &&
+        request.resource.data.usedAt == request.time &&
+        getAfter(/databases/$(database)/documents/users/$(request.auth.uid)).data.redeemedCode == codeId;
       // Admin has full control (create, update, delete, list all)
       allow write: if isAdmin();
       allow list: if isAdmin();
       
       // Authenticated users can ONLY fetch/verify a single specific code document by its exact codeId
       // Collection listing / harvesting of unused codes is strictly blocked
-      allow get: if isAuthenticated();
+      allow get: if isAdmin() || (isAuthenticated() && resource.data.isUsed == false);
     }
 
     match /test_access_codes/{codeId} {
       allow write: if isAdmin();
       allow list: if isAdmin();
-      allow get: if isAuthenticated();
+      allow get: if isAdmin();
     }
 
     // Block all other collections by default

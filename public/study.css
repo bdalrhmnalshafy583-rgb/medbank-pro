@@ -1,0 +1,48 @@
+:root{--bg:#101824;--surface:#172332;--surface-2:#202f42;--border:#34465c;--primary:#35899a;--text:#edf4f6;--text-muted:#afc0cd}
+body.light-mode{--bg:#f1f6f6;--surface:#fff;--surface-2:#eaf2f1;--border:#c9d9d8;--primary:#176e77;--text:#162e38;--text-muted:#48636b}
+.q-card,.subject-card,.lecture-card{border-radius:18px;box-shadow:0 6px 20px #06182512}
+#study-modes-modal .medbank-modal-card{max-height:88dvh;overflow:auto;border-color:var(--primary)!important;background:var(--surface)}
+.study-mode-card{align-items:center;min-height:66px}
+.study-mode-card:focus-visible,.btn:focus-visible{outline:3px solid #44aea8;outline-offset:2px}
+.study-mode-card div[style*="font-size: 11px"]{color:var(--text-muted)!important}
+.session-settings{display:flex;flex-wrap:wrap;gap:12px;padding:12px 20px;color:var(--text)}
+.session-settings select,.discussion-panel input,.discussion-panel textarea{font:inherit;padding:8px;border:1px solid var(--border);border-radius:8px;background:var(--surface-2);color:var(--text)}
+.discussion-panel{width:min(90vw,540px);max-height:85dvh;overflow:auto;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:18px;padding:20px}
+.discussion-panel::backdrop{background:#071322b8}.discussion-panel header{display:flex;justify-content:space-between;align-items:center}.discussion-panel h2{font-size:1.2rem;margin:0}.discussion-panel button{cursor:pointer}.discussion-panel header button,.discussion-panel article button{background:transparent;color:var(--text-muted);border:0;font:inherit}.discussion-panel header button{font-size:1.6rem}.discussion-panel form,.discussion-panel label{display:grid;gap:7px}.discussion-panel form{gap:12px}.thread-messages{max-height:32vh;overflow:auto;margin:16px 0;padding:12px;background:var(--surface-2);border-radius:12px}.thread-messages article+article{border-top:1px solid var(--border);padding-top:10px}.thread-messages p,.thread-context{white-space:pre-wrap;overflow-wrap:anywhere}
+
+.app-settings{position:relative;margin-inline-start:auto;z-index:120}.app-settings summary{list-style:none;cursor:pointer;font-size:23px;border-radius:14px;padding:6px 12px;color:var(--text);background:var(--surface-2)}.app-settings summary::-webkit-details-marker{display:none}.app-settings nav{position:absolute;inset-inline-end:0;top:100%;min-width:190px;display:grid;padding:8px;border:1px solid var(--border);background:var(--surface);box-shadow:0 12px 28px #13284633;border-radius:14px}.app-settings nav>*{background:none;color:var(--text);border:0;text-align:start;text-decoration:none;cursor:pointer;padding:12px;font:inherit}.app-header,.app-header-top{overflow:visible!important}.app-settings:not([open]) nav{display:none}
+body.light-mode{--bg:#fff9ee;--surface:#fff;--surface-2:#edf7f5;--border:#c6ded8;--primary:#086a73;--text:#193647;--text-muted:#476775}
+body.light-mode .workspace,body.light-mode #main-workspace{background:linear-gradient(150deg,#fff5e5,#effaf8 58%,#f2efff)!important}
+body.light-mode .app-header{background:#fffefa!important;border-bottom:3px solid #30b6a1}body.light-mode .auth-wrapper{background:linear-gradient(135deg,#ffedc8,#d5f8ee 55%,#e7e3ff)!important}
+body.light-mode .auth-card,body.light-mode .q-card{background:#fffefa!important;color:#193647}body.light-mode .auth-title{color:#17565d!important}
+body.light-mode .mod-pill.active,.btn-act-primary{background:#087d82!important;color:white!important}
+.study-mode-card{touch-action:manipulation}#study-modes-modal .medbank-modal-card{overscroll-behavior:contain}
+
+.app-body,.workspace,.app-header-top,.app-title-text,.q-card,.subject-card{min-width:0}
+.app-header-top{display:flex;align-items:center;gap:10px}
+.workspace{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+.auth-wrapper{min-height:100dvh;padding: max(18px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));box-sizing:border-box}
+.auth-card{width:min(100%,440px);min-width:0;margin-block:auto}
+.medbank-modal-overlay{box-sizing:border-box;padding:max(10px,env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left))}
+.medbank-modal-card,#study-modes-modal .medbank-modal-card,.discussion-panel{box-sizing:border-box;max-height:calc(100dvh - 24px - env(safe-area-inset-top) - env(safe-area-inset-bottom));overflow-y:auto}
+.q-card,.opt-btn,.study-mode-card{overflow-wrap:anywhere}
+@media(max-width:1023px){
+ .sidebar{display:none!important}#bnav{display:flex!important}
+ .q-nav-bar{bottom:calc(var(--bnav-height) + env(safe-area-inset-bottom))!important}
+ .workspace{box-sizing:border-box;padding-bottom:calc(118px + env(safe-area-inset-bottom))!important}
+ .app-settings summary,.study-mode-card,.app-settings nav>*{min-height:44px;box-sizing:border-box}
+ .app-header-top{flex:1 1 auto}.app-settings summary{min-width:44px;text-align:center}
+}
+@media(max-width:639px){
+ .app-header-top{width:100%}.workspace{padding-left:max(10px,env(safe-area-inset-left))!important;padding-right:max(10px,env(safe-area-inset-right))!important}
+ .subject-card,.q-card{max-width:100%;box-sizing:border-box}
+}
+@media(min-width:640px) and (max-width:1023px){
+ .subjects-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .workspace{max-width:960px!important;margin-inline:auto!important;padding-inline:max(18px,env(safe-area-inset-left),env(safe-area-inset-right))!important}
+}
+@media(max-height:500px) and (orientation:landscape){
+ .app-header{position:relative!important}.auth-wrapper{height:auto!important;align-items:safe center}
+ .medbank-modal-overlay{align-items:center}.study-mode-card{min-height:44px}
+}
+@media(min-width:1024px){.sidebar{flex:0 0 clamp(200px,20vw,270px)}.workspace{width:auto}}

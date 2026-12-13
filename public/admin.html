@@ -6,9 +6,9 @@
   <title>لوحة الإدارة والتحكم الفوري — منصة MedBank Pro الطبية</title>
   
   <!-- Firebase SDKs (Compat CDN for pure standalone offline/online browser use) -->
-  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+  <script src="/js/firebase-10.8.0/firebase-app-compat.js"></script>
+  <script src="/js/firebase-10.8.0/firebase-auth-compat.js"></script>
+  <script src="/js/firebase-10.8.0/firebase-firestore-compat.js"></script>
 
   <style>
     :root {
@@ -346,6 +346,7 @@
       }
     }
   </style>
+<script src="/modules.js?v=1"></script>
 </head>
 <body>
 
@@ -485,7 +486,7 @@
           <button class="pill active" data-filter="all" onclick="setFilter('all')">الكل</button>
           <button class="pill" data-filter="pending" onclick="setFilter('pending')">بانتظار التفعيل ⏳</button>
           <button class="pill" data-filter="trial" onclick="setFilter('trial')" style="color: #c084fc;">فترة تجريبية 🎁</button>
-          <button class="pill" data-filter="active" onclick="setFilter('active')">المفعلين الدائمين ✓</button>
+          <button class="pill" data-filter="active" onclick="setFilter('active')">المشتركين ✓</button>
           <button class="pill" data-filter="blocked" onclick="setFilter('blocked')">المحظورين ✖</button>
         </div>
         <button class="btn btn-emerald" onclick="openCodeGenModal()">⚡ توليد كود تفعيل</button>
@@ -790,12 +791,7 @@
       <!-- Result Box -->
       <div id="sim-result-box" style="display: none; background: #030712; border: 1.5px solid #6366f1; border-radius: 10px; padding: 14px; margin-bottom: 16px; text-align: center;">
         <div style="font-size: 12px; color: #a5b4fc; font-weight: 700; margin-bottom: 4px;">🎉 تم إنشاء وحفظ الطالب التجريبي بنجاح في Firestore!</div>
-        <div style="font-size: 11px; color: var(--text-muted);">كود الدخول المباشر السريع (Direct Access Code):</div>
-        <div id="sim-out-code" style="font-family: monospace; font-size: 20px; font-weight: 900; color: #5ba3c0; letter-spacing: 2px; margin: 8px 0;">TEST-XXXX</div>
-        <div style="display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-top: 8px;">
-          <button class="btn btn-secondary" style="font-size: 11px; padding: 5px 12px;" onclick="copySimCode()">📋 نسخ الكود</button>
-          <button class="btn btn-emerald" style="font-size: 11px; padding: 5px 12px;" onclick="openTestInNewTab()">🚀 فتح المنصة بهذا الطالب فوراً ➔</button>
-        </div>
+        <p>الحساب التجريبي لاختبار لوحة الإدارة فقط.</p>
       </div>
 
       <!-- Actions -->
@@ -830,8 +826,7 @@
         <select id="code-expiry" style="width: 100%; padding: 8px; background: #0b1120; border: 1px solid var(--border); border-radius: 6px; color: #fff;">
           <option value="TRIAL_5DAYS">🎁 فترة تجريبية 5 أيام (Trial 5 Days)</option>
           <option value="20270930">عام دراسي كامل (حتى 30 سبتمبر 2027)</option>
-          <option value="20260831">6 شهور (حتى 31 أغسطس 2026)</option>
-          <option value="20991231">مدى الحياة (2099)</option>
+          <option value="20991231">بدون تاريخ انتهاء</option>
         </select>
       </div>
       <div style="margin-bottom: 16px;">
@@ -1577,7 +1572,7 @@
       db.collection('users').onSnapshot(snapshot => {
         allUsers = [];
         snapshot.forEach(doc => {
-          allUsers.push({ id: doc.id, ...doc.data() });
+          allUsers.push({ ...doc.data(), id: doc.id });
         });
         allUsers.sort((a, b) => {
           const tA = (a.registeredAt && a.registeredAt.toMillis) ? a.registeredAt.toMillis() : (a.registeredAt ? new Date(a.registeredAt).getTime() : 0);
@@ -1679,6 +1674,24 @@
       renderUsersTable();
     }
 
+    function escapeAdminHtml(value) {
+      return String(value ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+
+    function adminJsArgument(value) {
+      return escapeAdminHtml(JSON.stringify(String(value ?? '')));
+    }
+
+    function safeAdminImageUrl(value) {
+      try {
+        const url = new URL(String(value));
+        return url.protocol === 'https:' ? escapeAdminHtml(url.href) : '';
+      } catch {
+        return '';
+      }
+    }
+
     function renderUsersTable() {
       const searchInp = document.getElementById('inp-search');
       const q = (searchInp && searchInp.value) ? searchInp.value.toLowerCase().trim() : '';
@@ -1765,39 +1778,42 @@
 
         let waPhone = (u.whatsapp || '').replace(/\s+/g, '');
         if (waPhone.startsWith('0')) waPhone = '2' + waPhone;
+        const userIdArg = adminJsArgument(u.id);
+        const pendingDeviceArg = adminJsArgument(u.pendingDevice);
+        const profileImageUrl = safeAdminImageUrl(u.photoURL);
+        const studentName = escapeAdminHtml(u.displayName || 'طالب جديد');
+        const studentInitial = escapeAdminHtml(u.displayName ? String(u.displayName).slice(0, 1) : 'د');
+        const studentEmail = escapeAdminHtml(u.email || '');
+        const studentPhone = escapeAdminHtml(u.whatsapp || 'غير مسجل');
 
         tr.innerHTML = `
           <td>
             <div class="user-cell">
               <div class="user-avatar">
-                ${u.photoURL ? `<img src="${u.photoURL}" alt="">` : (u.displayName ? u.displayName.slice(0, 1) : 'د')}
+                ${profileImageUrl ? `<img src="${profileImageUrl}" alt="">` : studentInitial}
               </div>
               <div>
                 <div style="font-weight: 700; color: #fff; display: flex; align-items: center; gap: 6px;">
-                  ${u.displayName || 'طالب جديد'}
+                  ${studentName}
                   ${(u.isTestAccount || (u.id && u.id.startsWith('test_'))) ? '<span style="background: rgba(99, 102, 241, 0.2); color: #a5b4fc; border: 1px solid rgba(99, 102, 241, 0.4); font-size: 10px; padding: 1px 5px; border-radius: 4px; font-weight: 700;">🧪 تجريبي</span>' : ''}
                 </div>
-                ${u.testAccessCode ? `<div style="font-size: 10px; color: #5ba3c0; font-family: monospace; font-weight: 700;">كود: ${u.testAccessCode}</div>` : ''}
-                <div style="font-size: 11px; color: var(--text-muted);">${u.email || ''}</div>
+                <div style="font-size: 11px; color: var(--text-muted);">${studentEmail}</div>
               </div>
             </div>
           </td>
           <td>
-            <div style="font-weight: 600;">${u.whatsapp || 'غير مسجل'}</div>
-            ${u.whatsapp ? `<a href="https://wa.me/${waPhone}" target="_blank" style="font-size: 11px; color: #4db88a; text-decoration: none;">💬 فتح واتساب</a>` : ''}
+            <div style="font-weight: 600;">${studentPhone}</div>
+            ${u.whatsapp ? `<a href="https://wa.me/${encodeURIComponent(waPhone)}" target="_blank" rel="noopener noreferrer" style="font-size: 11px; color: #4db88a; text-decoration: none;">💬 فتح واتساب</a>` : ''}
           </td>
           <td>${statusBadgeHtml}</td>
           <td>
-            <select style="background: #0b1120; border: 1px solid var(--border); color: #5ba3c0; border-radius: 6px; padding: 4px 6px; font-size: 11px; font-weight: 700;" onchange="updateUserPackage('${u.id}', this.value)">
-              <option value="BUNDLE" ${u.package === 'BUNDLE' ? 'selected' : ''}>🌟 BUNDLE</option>
-              <option value="CVS" ${u.package === 'CVS' ? 'selected' : ''}>🫀 CVS</option>
-              <option value="RENAL" ${u.package === 'RENAL' ? 'selected' : ''}>🫘 Renal</option>
-            </select>
+            <button type="button" class="btn btn-secondary" onclick="editStudentModules(${userIdArg})">تحديد الموديولات</button>
+            <div style="font-size:12px;margin-top:6px" dir="ltr">${visibleModules(u).map(item => item.name).join(' · ') || 'بدون موديولات'}</div>
           </td>
           <td>
             <div style="display: flex; align-items: center; justify-content: space-between; gap: 4px; margin-bottom: 4px;">
               <span style="font-size: 12px; font-weight: 800; ${devClass}">${devCount} / ${maxDev} أجهزة</span>
-              <select onchange="updateUserMaxDevices('${u.id}', this.value)" title="تعديل الحد الأقصى للأجهزة لهذا الطالب" style="background: #0b1120; border: 1px solid var(--border); color: #5ba3c0; font-weight: 700; font-size: 11px; border-radius: 4px; padding: 2px 4px; cursor: pointer;">
+              <select onchange="updateUserMaxDevices(${userIdArg}, this.value)" title="تعديل الحد الأقصى للأجهزة لهذا الطالب" style="background: #0b1120; border: 1px solid var(--border); color: #5ba3c0; font-weight: 700; font-size: 11px; border-radius: 4px; padding: 2px 4px; cursor: pointer;">
                 <option value="1" ${maxDev === 1 ? 'selected' : ''}>1 جهاز</option>
                 <option value="2" ${maxDev === 2 ? 'selected' : ''}>2 جهاز (موبايل + تابلت)</option>
                 <option value="3" ${maxDev === 3 ? 'selected' : ''}>3 أجهزة</option>
@@ -1808,42 +1824,42 @@
             ${u.pendingDevice ? `
               <div style="background: rgba(245, 158, 11, 0.2); border: 1.5px dashed #d4a84a; border-radius: 8px; padding: 6px; margin-bottom: 6px; font-size: 11px; text-align: center;">
                 <div style="color: #d4a84a; font-weight: 800;">📲 طلب ربط جهاز جديد!</div>
-                <div style="font-family: monospace; font-weight: 700; color: #fff; margin: 2px 0;">${u.pendingDevice}</div>
-                <button class="btn btn-emerald" style="width: 100%; font-size: 10px; padding: 4px 6px; margin-top: 3px; font-weight: 700;" onclick="approvePendingDevice('${u.id}', '${u.pendingDevice}')">موافقة وتفعيل الجهاز الآن ✓</button>
+                <div style="font-family: monospace; font-weight: 700; color: #fff; margin: 2px 0;">${escapeAdminHtml(u.pendingDevice)}</div>
+                <button class="btn btn-emerald" style="width: 100%; font-size: 10px; padding: 4px 6px; margin-top: 3px; font-weight: 700;" onclick="approvePendingDevice(${userIdArg}, ${pendingDeviceArg})">موافقة وتفعيل الجهاز الآن ✓</button>
               </div>
             ` : ''}
             <div style="display: flex; flex-direction: column; gap: 3px; max-height: 80px; overflow-y: auto;">
               ${(u.devices && u.devices.length > 0) ? u.devices.map(d => `
                 <div style="display: flex; align-items: center; justify-content: space-between; font-size: 10px; background: rgba(255,255,255,0.03); padding: 2px 6px; border-radius: 4px; border: 1px solid rgba(255,255,255,0.06);">
-                  <span style="font-family: monospace; color: #8b919a;">${d}</span>
-                  <button onclick="removeSpecificDevice('${u.id}', '${d}')" title="إزالة هذا الجهاز فقط" style="background: none; border: none; color: #fb7185; cursor: pointer; padding: 0 4px; font-weight: bold;">✕</button>
+                  <span style="font-family: monospace; color: #8b919a;">${escapeAdminHtml(d)}</span>
+                  <button onclick="removeSpecificDevice(${userIdArg}, ${adminJsArgument(d)})" title="إزالة هذا الجهاز فقط" style="background: none; border: none; color: #fb7185; cursor: pointer; padding: 0 4px; font-weight: bold;">✕</button>
                 </div>
               `).join('') : '<span style="font-size: 10px; color: var(--text-muted);">لم يتم ربط أجهزة بعد</span>'}
             </div>
             <div style="display: flex; gap: 4px; margin-top: 6px;">
-              <button class="btn btn-secondary" style="flex: 1; font-size: 10px; padding: 3px 6px; color: #5ba3c0;" onclick="addDeviceIdManual('${u.id}')" title="إضافة كود جهاز يدوياً أرسله الطالب">إضافة جهاز ➕</button>
-              <button class="btn btn-secondary" style="font-size: 10px; padding: 3px 6px; color: #fb7185;" onclick="resetUserDevices('${u.id}')" title="مسح كافة الأجهزة وإعادة الضبط">تصفير 🔄</button>
+              <button class="btn btn-secondary" style="flex: 1; font-size: 10px; padding: 3px 6px; color: #5ba3c0;" onclick="addDeviceIdManual(${userIdArg})" title="إضافة كود جهاز يدوياً أرسله الطالب">إضافة جهاز ➕</button>
+              <button class="btn btn-secondary" style="font-size: 10px; padding: 3px 6px; color: #fb7185;" onclick="resetUserDevices(${userIdArg})" title="مسح كافة الأجهزة وإعادة الضبط">تصفير 🔄</button>
             </div>
           </td>
           <td style="font-size: 12px; color: var(--text-muted);">${regDate}</td>
           <td>
             <div style="display: flex; gap: 6px; flex-wrap: wrap;">
               ${u.isTrial ? 
-                `<button class="btn btn-emerald" style="font-size: 11px; padding: 4px 8px; font-weight: 700;" onclick="convertTrialToPermanent('${u.id}')" title="ترقية الطالب لاشتراك دائم">تثبيت دائم 🌟</button>
-                 <button class="btn btn-secondary" style="font-size: 11px; padding: 4px 8px; color: #c084fc; border: 1px solid #8b5cf6;" onclick="activateUserTrial('${u.id}', 5)" title="تجديد أو إعادة ضبط 5 أيام تجربة">تمديد 5 أيام 🎁</button>
-                 <button class="btn btn-secondary" style="font-size: 11px; padding: 4px 8px; color: #d4a84a;" onclick="setUserStatus('${u.id}', 'pending')">تعليق ⏸️</button>` :
+                `<button class="btn btn-emerald" style="font-size: 11px; padding: 4px 8px; font-weight: 700;" onclick="convertTrialToPermanent(${userIdArg})" title="ترقية الطالب لاشتراك دائم">تثبيت دائم 🌟</button>
+                 <button class="btn btn-secondary" style="font-size: 11px; padding: 4px 8px; color: #c084fc; border: 1px solid #8b5cf6;" onclick="activateUserTrial(${userIdArg}, 5)" title="تجديد أو إعادة ضبط 5 أيام تجربة">تمديد 5 أيام 🎁</button>
+                 <button class="btn btn-secondary" style="font-size: 11px; padding: 4px 8px; color: #d4a84a;" onclick="setUserStatus(${userIdArg}, 'pending')">تعليق ⏸️</button>` :
                 (u.status === 'active' ? 
-                  `<button class="btn btn-secondary" style="font-size: 11px; padding: 4px 8px; color: #d4a84a;" onclick="setUserStatus('${u.id}', 'pending')">تعليق ⏸️</button>
-                   <button class="btn btn-secondary" style="font-size: 11px; padding: 4px 8px; color: #5ba3c0; border: 1px solid rgba(91, 163, 192, 0.4);" onclick="generateStudentDirectCode('${u.id}')" title="توليد كود دخول مباشر للتابلت والكمبيوتر">كود دخول سريع ⚡</button>` :
-                  `<button class="btn btn-emerald" style="font-size: 11px; padding: 4px 8px; font-weight: 700;" onclick="setUserStatus('${u.id}', 'active')">تفعيل دائم ⚡</button>
-                   <button class="btn" style="background: linear-gradient(135deg, #8b5cf6, #6366f1); color: white; font-size: 11px; padding: 4px 8px; font-weight: 700; border: none; box-shadow: 0 2px 8px rgba(139, 92, 246, 0.3);" onclick="activateUserTrial('${u.id}', 5)" title="تفعيل فترة تجريبية 5 أيام">🎁 تجربة 5 أيام</button>`
+                  `<button class="btn btn-secondary" style="font-size: 11px; padding: 4px 8px; color: #d4a84a;" onclick="setUserStatus(${userIdArg}, 'pending')">تعليق ⏸️</button>
+                   <button class="btn btn-secondary" style="font-size: 11px; padding: 4px 8px; color: #5ba3c0; border: 1px solid rgba(91, 163, 192, 0.4);" onclick="copyStudentLoginInstructions()" title="نسخ تعليمات الدخول">نسخ تعليمات الدخول</button>` :
+                  `<button class="btn btn-emerald" style="font-size: 11px; padding: 4px 8px; font-weight: 700;" onclick="setUserStatus(${userIdArg}, 'active')">تفعيل الاشتراك ⚡</button>
+                   <button class="btn" style="background: linear-gradient(135deg, #8b5cf6, #6366f1); color: white; font-size: 11px; padding: 4px 8px; font-weight: 700; border: none; box-shadow: 0 2px 8px rgba(139, 92, 246, 0.3);" onclick="activateUserTrial(${userIdArg}, 5)" title="تفعيل فترة تجريبية 5 أيام">🎁 تجربة 5 أيام</button>`
                 )
               }
               ${u.status === 'blocked' ?
-                `<button class="btn btn-secondary" style="font-size: 11px; padding: 4px 8px;" onclick="setUserStatus('${u.id}', 'active')">إلغاء الحظر</button>` :
-                `<button class="btn btn-rose" style="font-size: 11px; padding: 4px 8px;" onclick="setUserStatus('${u.id}', 'blocked')">حظر 🚫</button>`
+                `<button class="btn btn-secondary" style="font-size: 11px; padding: 4px 8px;" onclick="setUserStatus(${userIdArg}, 'active')">إلغاء الحظر</button>` :
+                `<button class="btn btn-rose" style="font-size: 11px; padding: 4px 8px;" onclick="setUserStatus(${userIdArg}, 'blocked')">حظر 🚫</button>`
               }
-              ${(u.isTestAccount || (u.id && u.id.startsWith('test_'))) ? `<button class="btn btn-secondary" style="font-size: 11px; padding: 4px 6px; color: #fb7185;" onclick="deleteSingleUser('${u.id}')" title="حذف الحساب التجريبي">🗑️</button>` : ''}
+              ${(u.isTestAccount || (u.id && u.id.startsWith('test_'))) ? `<button class="btn btn-secondary" style="font-size: 11px; padding: 4px 6px; color: #fb7185;" onclick="deleteSingleUser(${userIdArg})" title="حذف الحساب التجريبي">🗑️</button>` : ''}
             </div>
           </td>
         `;
@@ -1866,7 +1882,7 @@
     function activateUserTrial(userId, days = 5) {
       const u = allUsers.find(x => x.id === userId);
       const name = u ? (u.displayName || u.email || 'الطالب') : 'الطالب';
-      if (!confirm(`هل تريد تفعيل فترة تجريبية (${days} أيام) للطالب (${name})؟\n\n• ستفتح له باقة BUNDLE الشاملة فوراً.\n• الحساب سيكون مقيداً بجهاز واحد فقط لحمايته من التسريب.\n• سيغلق الحساب تلقائياً بعد ${days} أيام ويطلب منه الاشتراك.`)) return;
+      if (!confirm(`هل تريد تفعيل فترة تجريبية (${days} أيام) للطالب (${name})؟\n\n• هيقدر يفتح الموديولات المحددة لحسابه.\n• الحساب سيكون مقيداً بجهاز واحد فقط لحمايته من التسريب.\n• سيغلق الحساب تلقائياً بعد ${days} أيام ويطلب منه الاشتراك.`)) return;
 
       const now = Date.now();
       const trialEndsAtTimestamp = now + (days * 24 * 60 * 60 * 1000);
@@ -1876,11 +1892,11 @@
         db.collection('users').doc(userId).update({
           status: 'active',
           isTrial: true,
+          subscriptionEndsAt: firebase.firestore.FieldValue.delete(),
           trialDays: days,
           trialStartedAt: firebase.firestore.FieldValue.serverTimestamp(),
           trialEndsAt: trialEndsAtDate,
           trialEndsAtTimestamp: trialEndsAtTimestamp,
-          package: 'BUNDLE',
           maxDevices: 1
         }).then(() => {
           alert(`🎉 تم بنجاح تفعيل الفترة التجريبية (${days} أيام) للطالب: ${name}!\nالمنصة مفتوحة له الآن وتغلق تلقائياً بعد ${days} أيام.`);
@@ -1892,7 +1908,6 @@
           u.trialDays = days;
           u.trialEndsAt = trialEndsAtDate;
           u.trialEndsAtTimestamp = trialEndsAtTimestamp;
-          u.package = 'BUNDLE';
           u.maxDevices = 1;
           renderUsersTable();
         }
@@ -1908,6 +1923,7 @@
         db.collection('users').doc(userId).update({
           status: 'active',
           isTrial: false,
+          subscriptionEndsAt: firebase.firestore.FieldValue.delete(),
           trialEndsAt: firebase.firestore.FieldValue.delete(),
           trialEndsAtTimestamp: firebase.firestore.FieldValue.delete(),
           activatedAt: firebase.firestore.FieldValue.serverTimestamp()
@@ -1973,11 +1989,11 @@
           batch.update(userRef, {
             status: 'active',
             isTrial: true,
+            subscriptionEndsAt: firebase.firestore.FieldValue.delete(),
             trialDays: days,
             trialStartedAt: firebase.firestore.FieldValue.serverTimestamp(),
             trialEndsAt: trialEndsAtDate,
             trialEndsAtTimestamp: trialEndsAtTimestamp,
-            package: 'BUNDLE',
             maxDevices: 1
           });
         });
@@ -1992,7 +2008,6 @@
           u.trialDays = days;
           u.trialEndsAt = trialEndsAtDate;
           u.trialEndsAtTimestamp = trialEndsAtTimestamp;
-          u.package = 'BUNDLE';
           u.maxDevices = 1;
         });
         renderUsersTable();
@@ -2015,13 +2030,51 @@
       }
     }
 
-    function updateUserPackage(userId, newPkg) {
-      if (db) {
-        db.collection('users').doc(userId).update({ package: newPkg }).catch(err => alert(err.message));
-      } else {
-        const u = allUsers.find(x => x.id === userId);
-        if (u) { u.package = newPkg; renderUsersTable(); }
-      }
+    function editStudentModules(userId) {
+      const student = allUsers.find(item => item.id === userId);
+      if (!student) return;
+      const selected = visibleModules(student);
+      const dialog = document.createElement('dialog');
+      dialog.dir = 'rtl';
+      dialog.style.cssText = 'margin:auto;width:min(420px,92vw);background:#101b2b;color:#f2f6fa;border:1px solid #42677d;border-radius:18px;padding:22px;font:inherit';
+      dialog.innerHTML = `<form>
+        <h2 style="font-size:18px">الموديولات الظاهرة للطالب</h2>
+        <p style="margin:8px 0 14px"></p>
+        ${moduleCatalog.map(item => `<label style="display:flex;align-items:center;gap:12px;padding:9px;border-bottom:1px solid #314253;cursor:pointer">
+          <input type="checkbox" name="modules" value="${item.id}" ${selected.includes(item) ? 'checked' : ''}>
+          <span dir="ltr">${item.name}</span>${item.soon ? '<small style="color:#ffc861">Soon</small>' : ''}
+        </label>`).join('')}
+        <div style="margin:14px 0;font-size:13px">الموديولات بعلامة Soon بتظهر للطالب من غير فتح المحتوى. لو شلت كل الاختيارات هتخفي كل الموديولات.</div>
+        <button class="btn btn-emerald" type="submit">حفظ</button>
+        <button class="btn btn-secondary" type="button">إلغاء</button>
+        <output role="status"></output>
+      </form>`;
+      dialog.querySelector('p').textContent = student.displayName || student.email || '';
+      const form = dialog.querySelector('form');
+      const save = form.querySelector('[type=submit]');
+      form.querySelector('[type=button]').onclick = () => dialog.close();
+      form.onsubmit = async event => {
+        event.preventDefault();
+        save.disabled = true;
+        const ids = new FormData(form).getAll('modules');
+        const ready = moduleCatalog.filter(item => !item.soon && ids.includes(item.id));
+        const pkg = ready.length === 2 ? 'BUNDLE' : (ready[0]?.id || ids[0] || 'NONE').toUpperCase();
+        const changes = { visibleModules: ids, package: pkg };
+        try {
+          if (db) await db.collection('users').doc(userId).update(changes);
+          else {
+            Object.assign(student, changes);
+            renderUsersTable();
+          }
+          dialog.close();
+        } catch {
+          form.querySelector('output').textContent = 'تعذّر الحفظ. حاول مرة تانية.';
+          save.disabled = false;
+        }
+      };
+      dialog.onclose = () => dialog.remove();
+      document.body.append(dialog);
+      dialog.showModal();
     }
 
     function approvePendingDevice(userId, devId) {
@@ -2048,41 +2101,13 @@
       }
     }
 
-    function generateStudentDirectCode(userId) {
-      const u = allUsers.find(x => x.id === userId);
-      if (!u) return alert('لم يتم العثور على بيانات الطالب.');
-
-      const cleanName = (u.displayName || 'student').split(' ')[0].toUpperCase().replace(/[^A-Z0-9]/g, '');
-      const prefix = cleanName.length >= 3 ? cleanName.substring(0, 6) : 'MED';
-      const rand = Math.floor(1000 + Math.random() * 9000);
-      const accessCode = `${prefix}-${rand}`;
-
-      const confirmMsg = `هل تريد إنشاء كود دخول مباشر للطالب (${u.displayName})؟\n\nالكود المقترح: ${accessCode}\n\nيمكن للطالب استخدام هذا الكود للدخول المباشر على التابلت فوراً دون الحاجة لتسجيل Google.`;
-      if (!confirm(confirmMsg)) return;
-
-      if (db) {
-        db.collection('test_access_codes').doc(accessCode).set({
-          code: accessCode,
-          uid: userId,
-          displayName: u.displayName || '',
-          email: u.email || '',
-          whatsapp: u.whatsapp || '',
-          createdAt: firebase.firestore.FieldValue.serverTimestamp()
-        }).then(() => {
-          const studentMsg = `مرحباً يا دكتور، تفضل كود الدخول المباشر لجهازك (التابلت):\n🔑 الكود: ${accessCode}\n\nطريقة الاستخدام:\n1. افتح الموقع على التابلت: https://elshafey-medbank.web.app\n2. انزل أسفل الشاشة عند خانة "الدخول المباشر بكود التفعيل".\n3. الصق الكود واضغط "تفعيل ودخول".\nوسيتم ربط جهازك وفتح المنصة فوراً! 🚀`;
-          
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(studentMsg).then(() => {
-              alert(`✅ تم إنشاء كود الدخول (${accessCode}) ونسخ الرسالة بنجاح!\n\nيمكنك الآن لصق الرسالة مباشرة للطالب على واتساب أو تليجرام.`);
-            }).catch(() => {
-              prompt('انسخ الرسالة التالية وأرسلها للطالب:', studentMsg);
-            });
-          } else {
-            prompt('انسخ الرسالة التالية وأرسلها للطالب:', studentMsg);
-          }
-        }).catch(err => alert('خطأ في حفظ كود الدخول: ' + err.message));
-      } else {
-        alert('يرجى التأكد من اتصال قاعدة البيانات.');
+    async function copyStudentLoginInstructions() {
+      const message = 'افتح https://medbank-pro.pages.dev/ وسجّل بنفس حساب جوجل اللي اشتركت بيه. لو وصلت لحد الأجهزة، ابعت كود الجهاز الجديد للإدارة.';
+      try {
+        await navigator.clipboard.writeText(message);
+        alert('تم نسخ تعليمات الدخول.');
+      } catch {
+        prompt('انسخ تعليمات الدخول', message);
       }
     }
 
@@ -2183,7 +2208,6 @@
     // ====================================================================
     // TEST STUDENT SIMULATOR ENGINE
     // ====================================================================
-    let currentSimCode = '';
 
     function openTestStudentModal() {
       randomizeSimName();
@@ -2216,8 +2240,6 @@
 
       const rNum = Math.floor(1000 + Math.random() * 9000);
       const simUid = 'test_' + rNum + '_' + Math.random().toString(36).substring(2, 7);
-      const testAccessCode = 'TEST-' + rNum;
-      currentSimCode = testAccessCode;
 
       let devices = [];
       if (devPreset === '1') {
@@ -2236,7 +2258,6 @@
         devices: devices,
         maxDevices: 1,
         isTestAccount: true,
-        testAccessCode: testAccessCode,
         registeredAt: firebase.firestore.FieldValue.serverTimestamp(),
         lastLogin: firebase.firestore.FieldValue.serverTimestamp(),
         notes: "حساب طالب وهمي تم إنشاؤه عبر محاكي لوحة الإدارة للاختبار"
@@ -2249,34 +2270,10 @@
 
       // Save to users collection
       db.collection('users').doc(simUid).set(studentData).then(() => {
-        // Also save quick access mapping
-        return db.collection('test_access_codes').doc(testAccessCode).set({
-          code: testAccessCode,
-          uid: simUid,
-          email: email,
-          displayName: name,
-          package: pkg,
-          status: status,
-          createdAt: firebase.firestore.FieldValue.serverTimestamp()
-        });
-      }).then(() => {
-        document.getElementById('sim-out-code').textContent = testAccessCode;
         document.getElementById('sim-result-box').style.display = 'block';
       }).catch(err => {
         alert('خطأ في حفظ الطالب التجريبي: ' + err.message);
       });
-    }
-
-    function copySimCode() {
-      if (!currentSimCode) return;
-      navigator.clipboard.writeText(currentSimCode).then(() => {
-        alert('📋 تم نسخ كود الدخول: ' + currentSimCode);
-      });
-    }
-
-    function openTestInNewTab() {
-      if (!currentSimCode) return;
-      window.open(`index.html?test_code=${encodeURIComponent(currentSimCode)}`, '_blank');
     }
 
     function deleteSingleUser(userId) {
@@ -2325,7 +2322,7 @@
       const exp = document.getElementById('code-expiry').value;
       const isTrial = (exp === 'TRIAL_5DAYS');
       const maxDev = isTrial ? 1 : parseInt(document.getElementById('code-max-devices').value || '1', 10);
-      const rand = Math.random().toString(36).substring(2, 8).toUpperCase();
+      const rand = crypto.randomUUID().replaceAll("-", "").slice(0, 20).toUpperCase();
       const code = isTrial ? `TRIAL-5D-${rand}` : `${pkg}-${exp}-${rand}`;
       lastGeneratedCode = code;
 
