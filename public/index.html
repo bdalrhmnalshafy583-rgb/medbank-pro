@@ -18,7 +18,7 @@
     } catch(e) {}
   </script>
     <script>
-    const BUILD_ID = 'medbank-pro-v60.19';
+    const BUILD_ID = 'medbank-pro-v60.20';
     try {
       const storedBuild = localStorage.getItem('medbank_build_id');
       if (storedBuild && storedBuild !== BUILD_ID) {
@@ -2636,7 +2636,7 @@
     })();
   </script>
 <link rel="stylesheet" href="/study.css?v=4">
-<link rel="stylesheet" href="/student-theme.css?v=4"><link rel="stylesheet" href="/css/medbank-v2.css?v=6"><script defer src="/modules.js?v=1"></script><script defer src="/student-nav.js?v=6"></script><script defer src="/js/study-bank.js?v=1"></script><script defer src="/js/medbank-v2-core.js?v=5"></script><script defer src="/js/medbank-v2-shell.js?v=8"></script>
+<link rel="stylesheet" href="/student-theme.css?v=4"><link rel="stylesheet" href="/css/medbank-v2.css?v=7"><script defer src="/modules.js?v=1"></script><script defer src="/student-nav.js?v=6"></script><script defer src="/js/study-bank.js?v=1"></script><script defer src="/js/medbank-v2-core.js?v=5"></script><script defer src="/js/medbank-v2-shell.js?v=8"></script>
 <script defer src="/book-references.js?v=2"></script><script defer src="/reference-ui.js?v=1"></script>
 <style>.department-reference{display:grid;gap:.5rem;margin-top:1rem;padding:12px;border-inline-start:3px solid var(--primary);background:var(--surface-2);border-radius:10px}.department-reference button{justify-self:start;white-space:normal;text-align:start}</style></head>
 <body>
@@ -9309,7 +9309,7 @@ function handleLessonAnswer(btn, qId, chosenOptIdx) {
     if (location.protocol !== 'file:' && 'serviceWorker' in navigator) {
       window.addEventListener('load', () => {
         // Apply new assets on the next navigation without interrupting sign-in.
-        navigator.serviceWorker.register('./sw.js?v=60.19', {updateViaCache:'none'}).catch(err => {
+        navigator.serviceWorker.register('./sw.js?v=60.20', {updateViaCache:'none'}).catch(err => {
           console.warn('SW registration info:', err);
         });
       });
