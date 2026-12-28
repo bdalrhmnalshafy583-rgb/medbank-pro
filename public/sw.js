@@ -1,5 +1,5 @@
-// MedBank Pro — Production PWA Service Worker (v60.19)
-const CACHE_NAME = 'medbank-pro-v60.19';
+// MedBank Pro — Production PWA Service Worker (v60.20)
+const CACHE_NAME = 'medbank-pro-v60.20';
 const CORE_SHELL_ASSETS = [
   './',
   './index.html',

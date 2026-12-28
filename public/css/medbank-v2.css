@@ -7,8 +7,8 @@
   --mb2-ink: #e8f0fa;
   --mb2-muted: #9fb0c4;
   --mb2-line: #2b475f;
-  --mb2-primary: #0d9488;
-  --mb2-accent: #52d4c1;
+  --mb2-primary: #14b8a6;
+  --mb2-accent: #5eead4;
   --mb2-hero: #123c45;
   --mb2-danger: #ef4444;
   --mb2-warn: #f59e0b;
@@ -522,6 +522,7 @@ body.mb2-light,
 .mb2-sidebar.collapsed .mb2-nav-btn { padding-inline: 4px; justify-content: center; }
 #mb2-shell.mb2-light { --mb2-accent: #08766a; }
 #mb2-shell .mb2-btn.primary { background: #08776e; color: white; }
+#mb2-shell:not(.mb2-light) .mb2-btn.primary { background: #14b8a6; color: #042f2e; }
 @media (max-width: 1024px) {
   .mb2-brand { font-size: 16px; padding-inline: 2px; gap: 6px; }
   .mb2-brand small { font-size: 8px; letter-spacing: .85px; }
