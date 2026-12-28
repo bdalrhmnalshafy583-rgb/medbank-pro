@@ -1,0 +1,102 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../public/css/medbank-v2.css">
+<script src="study-fixture.js"></script>
+<script src="../public/js/study-bank.js"></script>
+<script src="../public/js/medbank-v2-core.js"></script>
+<script src="../public/js/medbank-v2-shell.js"></script>
+<body>
+<script>
+const fixture = studyFixture();
+const params = new URLSearchParams(location.search);
+window.studyModules = () => [{id:'cvs',name:'CVS',books:1}];
+window.readStudyBank = async id => ({
+  tree:{physio:{name:'Physiology',lectures:[{id:'l1',title:'Overview of CVS'}]}},
+  questions:[{id:1, q:'Which chamber pumps blood into the aorta?',subject:'physio',lectureId:'l1',options:['Left ventricle','Right atrium'],correct:0}],
+  written:[{id:2,title:'Describe the pathway of blood through the heart.',subject:'physio',lectureId:'l1'}]
+});
+window.startStudySelection=(id,session)=>{document.body.dataset.target=id+'-'+session.questions.length};
+window.navigateView = target => document.body.dataset.target=target;
+MB2Core.initialize(fixture.firebase);
+MB2Shell.sessionChanged('student-a');
+MB2Core.savePrefs({lang:params.get('lang') || 'ar',theme:params.get('theme') || 'dark'});
+const pause = () => new Promise(resolve => setTimeout(resolve,40));
+const check = (ok, name) => { if (!ok) throw Error(name); };
+async function run(){
+  const $ = id => document.getElementById('mb2-'+id);
+  const open = async view => {
+    MB2Shell.open(view);
+    await pause();
+    check(!$('retry') && !$('content').textContent.includes('[object Promise]'),view);
+    check($('content').scrollWidth <= $('content').clientWidth+1,'overflow '+view);
+  };
+  document.body.dataset.width=innerWidth;
+  await open(params.get('view') || 'Dashboard');
+  if(params.has('smoke')){
+    document.querySelector('[data-plan="5"]').click(); await pause();
+    check($('sch-hrs').value==='5','dashboard plan');
+    await open('Dashboard');
+    $('go-qbank').click();
+    await pause();
+    check(document.body.dataset.target==='modules','original folders');
+    await open('Exam Simulator');
+    $('subject').value='physio'; $('subject').onchange();
+    $('lecture').value='l1'; $('lecture').onchange();
+    $('type').value='mcq'; $('type').onchange();
+    $('start').click();
+    check(document.body.dataset.target==='cvs-1','question bank');
+    await open('Personal Notes');
+    $('n-new').click(); await pause();
+    $('n-title').value='Example';
+    $('n-save').click(); await pause();
+    check((await MB2Core.getNotes())[0].title==='Example','save');
+    $('n-del').click(); await pause();
+    check((await MB2Core.getNotes()).length===0,'delete');
+    await open('Study Planner');
+    $('tsk-title').value='Plan';
+    $('tsk-add').click(); await pause();
+    check((await MB2Core.getTasks()).length===1,'add task');
+    document.querySelector('[data-toggle]').click(); await pause();
+    check((await MB2Core.getTasks())[0].done,'complete task');
+    document.querySelector('[data-del]').click(); await pause();
+    check(!(await MB2Core.getTasks()).length,'delete task');
+    await open('Settings');
+    $('alias').value='Example';
+    $('p-save').click(); await pause();
+    check(MB2Core.getProfile().nickname==='Example','settings');
+    for(const name of ['Learning Hub','Focus Mode','Study Planner','My Workspace','Flashcards','Analytics','Challenges','Settings','Subscription','Search','Notifications','Study Rooms']) await open(name);
+    await open('Study Planner');
+    $('plan-focus').click();await pause();
+    $('plan-code').value='study5';$('plan-apply').click();
+    check(MB2Core.getProfile().dailyGoalMinutes===300,'goal');
+    $('sch-lecs').value='CVS، Renal';$('sch-gen').click();await pause();
+    const plan=MB2Core.getSchedules()[0];
+    check(plan.totalFocusMinutes+plan.totalRevisionMinutes===300,'net study');
+    check($('content').scrollWidth<=$('content').clientWidth+1,'plan width');
+    await open('Study Rooms');
+    $('group').value='women';$('group-save').click();await pause();
+    check($('r-audience').value==='women','room audience');
+    $('random').click();
+    check($('room-alias').value.length>3,'random alias');
+    $('r-topic').value='Renal';
+    $('room-alias').value='Study Alias';
+    $('r-name').value='Room';
+    $('r-create').click(); await pause();
+    check($('rooms').textContent.includes('Room'),'room');
+    check($('rooms').textContent.includes('Study Alias'),'alias');
+    document.querySelector('[data-study]').click(); await pause();
+    check($('foc-subj').value==='Renal','room subject');
+    $('t-start').click(); await pause();
+    check(document.querySelector('[data-preset]').disabled,'timer protected');
+    $('t-reset').click(); await pause();
+    await open('Dashboard');
+    check(!fixture.listeners.size,'cleanup');
+    MB2Shell.sessionChanged(null);
+    check(!$('shell'),'signout');
+  }
+  document.body.dataset.result='PASS';
+}
+run().catch(e=>{document.body.dataset.result='FAIL '+e.message}).finally(()=>{
+  if(parent!==window) parent.postMessage(innerWidth+' '+document.body.dataset.result,'*');
+});
+</script></body></html>

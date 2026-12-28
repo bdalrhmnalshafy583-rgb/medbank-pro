@@ -7,14 +7,16 @@
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": true
   },
   "ai": { "binding": "AI" },
   "kv_namespaces": [
-    { "binding": "MEDBANK_BANKS", "id": "f2b05e38ec71492a85647bd6d5c1a9bd" }
+    { "binding": "MEDBANK_BANKS", "id": "f2b05e38ec71492a85647bd6d5c1a9bd" },
+    { "binding": "ADMIN_CUSTOM_PIN", "id": "7eac8a87c57942a083124d75d882b578" }
   ],
   "ratelimits": [
     { "name": "TUTOR_LIMIT", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } },
-    { "name": "ACTIVATION_LIMIT", "namespace_id": "1002", "simple": { "limit": 5, "period": 60 } }
+    { "name": "ACTIVATION_LIMIT", "namespace_id": "1002", "simple": { "limit": 5, "period": 60 } },
+    { "name": "BIND_DEVICE_LIMIT", "namespace_id": "1003", "simple": { "limit": 10, "period": 60 } }
   ]
 }

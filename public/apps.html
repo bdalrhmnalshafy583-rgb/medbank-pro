@@ -1,3 +1,79 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>تطبيقات ميد بنك برو</title><style>
-*{box-sizing:border-box}body{margin:0;font:17px/1.7 system-ui;color:#193647;background:linear-gradient(125deg,#fff1cf,#dcf8ed 55%,#ede6ff);min-height:100vh}main{max-width:680px;margin:auto;padding:8vh 20px}h1{margin-bottom:20px}section{background:#fffefa;border-radius:22px;margin:14px 0;padding:18px 24px}h2,p{margin:0 0 8px}a{color:#08656a}section a{display:inline-block;background:#08656a;color:white;text-decoration:none;padding:8px 18px;border-radius:12px}
-main{padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right));padding-bottom:max(24px,env(safe-area-inset-bottom))}@media(min-width:900px){main{max-width:1120px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}main>a,h1{grid-column:1/-1}section{margin:0}}@media(max-height:500px){main{padding-top:max(12px,env(safe-area-inset-top))}}</style></head><body><main><a href="/">العودة إلى المنصة</a><h1>تطبيقات ميد بنك برو</h1><section><h2>أندرويد</h2><a href="https://medbank-pro.pages.dev/MedBank-Pro.apk" download>تنزيل APK</a></section><section><h2>آيفون وآيباد</h2><p>افتح المنصة في Safari، ثم اضغط مشاركة ← إضافة إلى الشاشة الرئيسية. تقدر كمان تثبّت اختصار التطبيق من ملف التهيئة.</p><a href="/MedBank_Pro.mobileconfig">تنزيل ملف التهيئة</a></section><section><h2>ويندوز</h2><p>ثبّت المنصة كتطبيق مباشرة من Microsoft Edge بدون تنزيل ملف تثبيت خارجي. افتح المنصة في Edge، ثم من القائمة اختر التطبيقات وبعدها تثبيت هذا الموقع كتطبيق.</p><a href="/">فتح المنصة في Edge</a></section></main></body></html>
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<link rel="manifest" href="/manifest.json">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>تثبيت المنصة | MedBank Pro</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#0b1220;--card:#162132;--ink:#f4f7fb;--muted:#b9c7d9;--line:#304255;--accent:#5eead4}
+@media(prefers-color-scheme:light){:root{color-scheme:light;--bg:#f4f7fb;--card:white;--ink:#152538;--muted:#465b73;--line:#d6e1ec;--accent:#08776e}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,sans-serif}
+main{max-width:1100px;margin:auto;padding:max(24px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(40px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
+nav,section,header{display:flex;align-items:center;gap:14px}nav{justify-content:space-between}
+b,a,summary{color:var(--accent)}a{text-underline-offset:5px}summary{cursor:pointer}
+header{margin:52px 0 26px;align-items:flex-start;flex-direction:column;gap:4px}
+h1,h2,p{margin:0}h1{font-size:clamp(27px,4vw,40px)}h2{font-size:22px}
+p,details{color:var(--muted)}#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:16px}
+section{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;flex-direction:column;align-items:stretch;min-width:0}
+section.recommended{border:2px solid var(--accent);order:-1}
+section>a{margin-top:auto;text-align:center;background:#08776e;color:white;border-radius:12px;text-decoration:none;padding:11px;font-weight:700}
+details{font-size:14px;overflow-wrap:anywhere}code{display:block;direction:ltr}
+footer{margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+</style>
+</head>
+<body><main>
+<nav><strong dir="ltr">MedBank <b>Pro</b></strong><a href="/">العودة للمنصة</a></nav>
+<header><b dir="ltr">MedBank Pro · 60.19</b><h1>ثبّت المنصة على جهازك</h1><p>اختار جهازك وسجّل بنفس حسابك. لو فتحت الرابط من تليجرام، اختار «فتح في المتصفح» عشان تكمل التثبيت.</p></header>
+<div id="cards">
+<section id="android">
+<h2>أندرويد وتابلت</h2>
+<p>نزّل تطبيق أندرويد 1.1.0 وافتح الملف ووافق على التثبيت. سجّل بنفس حسابك. لو عندك الاختصار القديم، احتفظ به لحد ما تتأكد من دخولك.</p>
+<details><summary>تفاصيل ملف APK · 78.6 ميجابايت</summary>
+بصمة الملف للتحقق من النسخة <code>e071a38380b5e6dfc4a5a02787d6676626c0b0f137a17c25223a326578b6f798</code>
+
+
+
+<button id="check-file" type="button" style="background:#123c42;color:white;padding:10px;border:0;border-radius:10px;cursor:pointer">فحص سلامة النسخة على الخادم</button>
+<p role="status" id="check-result"></p></details>
+<a href="https://medbank-pro.pages.dev/MedBank-Pro.apk" download>تنزيل APK</a></section>
+<section id="ios">
+<h2>آيفون وآيباد</h2>
+<p>افتح المنصة في Safari واضغط «مشاركة»، ثم «إضافة إلى الشاشة الرئيسية». فعّل «فتح كتطبيق ويب» لو ظهر لك الاختيار.</p>
+<details open><summary>اختصار الشاشة الرئيسية</summary>الملف بيضيف اختصار ويب قابل للإزالة. راجع محتوياته في الإعدادات قبل تثبيته. <a href="https://medbank-pro.pages.dev/MedBank_Pro.mobileconfig">تنزيل ملف الاختصار</a></details>
+<a href="https://medbank-pro.pages.dev/">فتح المنصة في Safari للتثبيت</a></section>
+<section id="desktop">
+<h2>ويندوز والكمبيوتر</h2>
+<p>افتح المنصة في Edge أو Chrome واضغط علامة التثبيت في شريط العنوان، ثم اختار «تثبيت». لو التطبيق عندك اقفله وافتحه وأنت متصل بالإنترنت.</p>
+<a href="https://medbank-pro.pages.dev/">فتح المنصة للتثبيت من المتصفح</a></section>
+</div>
+<footer><p>تحديث الموقع والاختصار بيظهر عند إعادة الفتح. على أندرويد نزّل النسخة الجديدة ووافق على التثبيت. لو وصلت لحدّ الأجهزة في حسابك، تواصل مع <a href="https://t.me/DRHERO000">الدعم</a>.</p></footer>
+</main>
+<script>
+const checkFile=document.querySelector('#check-file');
+checkFile.onclick=async()=>{
+  const output=document.querySelector('#check-result');
+  checkFile.disabled=true;
+  output.textContent='جارٍ فحص النسخة…';
+  try{
+    const response=await fetch('/api/android-integrity',{cache:'no-store'});
+    if(!response.ok)throw Error('HTTP '+response.status);
+    const {sha256:hex}=await response.json();
+    output.textContent=hex===document.querySelector('#android code').textContent.trim()?
+      'اكتمل الفحص بنجاح. بصمة النسخة على الخادم مطابقة.':'البصمة مختلفة. أعد فتح الصفحة وتأكد من الإصدار قبل التنزيل.';
+  }catch(error){output.textContent='تعذّر الفحص. راجع الاتصال وحاول مرة أخرى. '+error.message}
+  finally{checkFile.disabled=false}
+};
+const ua = navigator.userAgent;
+const apple = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const section = document.getElementById(apple ? 'ios' : /Android/.test(ua) ? 'android' : 'desktop');
+section.classList.add('recommended');
+const badge = document.createElement('b');
+badge.textContent = 'مقترح لجهازك';
+section.prepend(badge);
+</script>
+</body></html>

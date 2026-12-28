@@ -1,8 +1,10 @@
 .assetsignore
 **/.*
+!/.well-known/
+!/.well-known/assetlinks.json
 **/node_modules/**
 /books/
 /data/
-/books_chunks/
+# /books_chunks/ - temporarily enabled for chunk file access
 **/*.exe
 **/*.bak

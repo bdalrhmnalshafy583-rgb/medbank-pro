@@ -2,7 +2,7 @@ const studentScreens = [];
 let navigationRevision = 0;
 
 function rememberScreen(key, render, timed = false) {
-  const previous = studentScreens.at(-1);
+  const previous = studentScreens[studentScreens.length - 1];
   if (previous?.key === key) return;
   if (previous) previous.scroll = document.getElementById('main-workspace').scrollTop;
   studentScreens.push({key, render, timed, scroll: 0});
@@ -27,11 +27,14 @@ function closeStudentOverlay() {
   return false;
 }
 
-function studentBack() { history.back(); }
+function studentBack() {
+  if (studentScreens.length <= 1 && window.MB2Shell) return window.MB2Shell.open('Dashboard');
+  history.back();
+}
 
 window.addEventListener('popstate', async () => {
   if (!studentScreens.length || !PLATFORM_UNLOCKED) return;
-  const current = studentScreens.at(-1);
+  const current = studentScreens[studentScreens.length - 1];
   if (closeStudentOverlay() || studentScreens.length === 1 ||
       (current.timed && EXAM_TIMER && !confirm('تخرج من الامتحان وترجع للقائمة؟'))) {
     history.pushState({medbankLevel: studentScreens.length}, '');
@@ -45,7 +48,7 @@ window.addEventListener('popstate', async () => {
   }
   const level = history.state?.medbankLevel || 1;
   studentScreens.length = Math.max(1, Math.min(level, studentScreens.length - 1));
-  const parent = studentScreens.at(-1);
+  const parent = studentScreens[studentScreens.length - 1];
   await parent.render();
   document.getElementById('main-workspace').scrollTop = parent.scroll;
 });
@@ -53,19 +56,13 @@ window.addEventListener('popstate', async () => {
 function renderModuleMenu(ws) {
   const visible = visibleModules(currentUserDoc);
   const ready = visible.filter(item => !item.soon);
-  const upcoming = visible.filter(item => item.soon);
   ws.innerHTML = `<section class="student-menu">
-    <h1>موديولاتي</h1>
+    <h1>اختار الموديول</h1>
     <div class="student-options">${ready.map(item => `
-      <button type="button" onclick="switchModule('${item.id}')">
-        <span aria-hidden="true">${item.icon}</span><span dir="ltr">${item.name}</span><i>‹</i>
+      <button type="button" data-module="${item.id}" onclick="switchModule('${item.id}')">
+        <span>${item.id==='cvs'?'القلب والأوعية الدموية':'الكُلى'}</span><small dir="ltr">${item.name}</small><i aria-hidden="true">‹</i>
       </button>`).join('')}</div>
-    ${upcoming.length ? `<h2 class="semester-heading">الترم الرابع</h2>
-      <div class="semester-grid">${upcoming.map(item => `
-        <div class="semester-card" dir="ltr"><span aria-hidden="true">${item.icon}</span>
-          <strong>${item.name}</strong><small>Soon</small>
-        </div>`).join('')}</div>` : ''}
-    ${visible.length ? '' : '<p>لسه مفيش موديولات متاحة لحسابك.</p>'}
+    ${ready.length ? '' : '<p>لسه مفيش موديولات متاحة لحسابك.</p>'}
     <footer><a href="https://t.me/DRHERO000" target="_blank" rel="noopener noreferrer">تواصل معنا</a>
       <button type="button" onclick="signOut()">تسجيل الخروج</button></footer>
   </section>`;
@@ -87,7 +84,7 @@ function renderStudentMenu(ws, modules) {
     ['إحصائياتي', '📊', "navigateView('stats')"]
   ];
   ws.innerHTML = '<section class="student-menu"><h1>' + (modules ? 'اختار الموديول' : moduleName) + '</h1><div class="student-options">' +
-    options.map(([label, icon, action]) => '<button onclick="' + action + '"><span class="menu-symbol" aria-hidden="true">' + icon + '</span><span' + (modules ? ' lang="en" dir="ltr"' : '') + '>' + label + '</span>'  + '<i aria-hidden="true">‹</i></button>').join('') +
+    options.map(([label, , action]) => '<button type="button" onclick="' + action + '"><span>' + label + '</span><i aria-hidden="true">‹</i></button>').join('') +
     '</div>' + (modules ? '' : '<footer><a href="/apps.html"><span aria-hidden="true">🔗</span> تطبيقات المنصة</a><button onclick="signOut()">تسجيل الخروج</button></footer>') + '</section>';
 }
 

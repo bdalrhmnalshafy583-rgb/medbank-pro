@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+  <link rel="preload" as="fetch" crossorigin="anonymous" href="/api/firebase-config">
   <script>
     // Immediate Theme Preference Restore (Default: Dark Mode)
     try {
-      if ((localStorage.getItem('medbank_theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) === 'light') {
+      if (localStorage.getItem('medbank_theme') === 'light') {
         document.documentElement.classList.add('light-mode');
         document.addEventListener('DOMContentLoaded', () => {
           document.body.classList.add('light-mode');
@@ -17,15 +18,37 @@
     } catch(e) {}
   </script>
     <script>
-    const BUILD_ID = 'medbank-pro-v60.4';
+    const BUILD_ID = 'medbank-pro-v60.19';
     try {
-      localStorage.setItem('medbank_build_id', BUILD_ID);
-      localStorage.setItem('medbank_app_version', BUILD_ID);
+      const storedBuild = localStorage.getItem('medbank_build_id');
+      if (storedBuild && storedBuild !== BUILD_ID) {
+        console.log('[MedBank] New build detected, refreshing caches safely...');
+        // Preserve ALL student data (mb2_*, notes, flashcards, plans, focus logs, prefs)
+        localStorage.setItem('medbank_build_id', BUILD_ID);
+        localStorage.setItem('medbank_app_version', BUILD_ID);
+        if ('caches' in window) {
+          caches.keys().then(names => names.forEach(name => { if (name.startsWith('medbank-pro-v') && name !== BUILD_ID) caches.delete(name); }));
+        }
+      } else {
+        localStorage.setItem('medbank_build_id', BUILD_ID);
+        localStorage.setItem('medbank_app_version', BUILD_ID);
+      }
     } catch {}
   </script>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <!-- PWA Installation Banners (hidden on first visit; shown on /install or standalone) -->
+  <style>
+    .pwa-install-banner { position: fixed; bottom: 2rem; left: 50%; transform: translateX(-50%); background: var(--primary); color: white; padding: 1rem 1.5rem; border-radius: 2rem; box-shadow: 0 4px 12px rgba(0,0,0,0.3); z-index: 1000; font-family: 'Cairo', sans-serif; min-width: 200px; text-align: center; animation: slideIn 0.3s ease-out; }
+    .pwa-install-banner.hidden { display: none; }
+    .pwa-install-banner .install-btn { margin-left: 0.5rem; background: white; color: #0c0f14; padding: 0.5rem 1rem; border-radius: 1rem; text-decoration: none; font-weight: 500; }
+    @keyframes slideIn { from { opacity: 0; transform: translateX(-50%) translateY(10px); } to { opacity: 1; transform: translateX(-50%) translateY(0); } }
+    @media (max-width: 480px) { .pwa-install-banner { bottom: 1rem; font-size: 0.85rem; padding: 0.75rem 1rem; } }
+  @media (min-width: 769px) {
+    .pwa-install-banner { bottom: 3rem; min-width: 260px; font-size: 0.95rem; padding: 1rem 2rem; }
+  }
+  </style>
   <meta name="theme-color" content="#0c0f14">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -33,6 +56,15 @@
   <meta name="application-name" content="MedBank Pro">
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <!-- iOS 15+ standalone detection -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const display = matchMedia('(display-mode: standalone)');
+      const update = () => document.body.classList.toggle('standalone-mode', display.matches || navigator.standalone === true);
+      display.addEventListener?.('change', update);
+      update();
+    }, {once:true});
+  </script>
   <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
   <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
   <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
@@ -1386,7 +1418,53 @@
       }
       #bnav { display: none; }
     }
-  
+
+    /* Dashboard Tile Grid Styles */
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .dashboard-tile {
+      background: #162132;
+      border: 1px solid #304255;
+      border-radius: 13px;
+      padding: 18px;
+      text-align: left;
+      min-height: 105px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .dashboard-tile:hover {
+      border-color: #14b8a6;
+    }
+    .dashboard-tile .icon {
+      color: #14b8a6;
+      font-size: 24px;
+    }
+    .dashboard-tile b {
+      font-size: 15px;
+      color: #e8f0fa;
+    }
+    .dashboard-tile small {
+      color: #9fb0c4;
+      font-size: 11px;
+    }
+    .dashboard-tile .tag {
+      font-size: 11px;
+      color: #9fb0c4;
+      margin-top: auto;
+    }
+
+    @media (max-width: 768px) {
+      .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
     /* ====================================================================
        STRICT DRM SECURITY, ANTI-THEFT & PRINT SHIELD
        ==================================================================== */
@@ -2533,19 +2611,6 @@
 </style>
   <script defer src="/js/pdf.min.js"></script>
 
-  <script>
-    // Force immediate purge of legacy service workers and stale caches
-    (function() {
-      if ('serviceWorker' in navigator) {
-        navigator.serviceWorker.getRegistrations().then(regs => {
-          for (let reg of regs) {
-            reg.update();
-          }
-        });
-      }
-    })();
-  </script>
-
   <style>
     /* ZERO-DELAY INSTANT LAUNCH ENGINE (0ms Initial Paint) */
     html.instant-unlocked #screen-splash,
@@ -2571,7 +2636,7 @@
     })();
   </script>
 <link rel="stylesheet" href="/study.css?v=4">
-<link rel="stylesheet" href="/student-theme.css?v=4"><script defer src="/modules.js?v=1"></script><script defer src="/student-nav.js?v=3"></script>
+<link rel="stylesheet" href="/student-theme.css?v=4"><link rel="stylesheet" href="/css/medbank-v2.css?v=6"><script defer src="/modules.js?v=1"></script><script defer src="/student-nav.js?v=6"></script><script defer src="/js/study-bank.js?v=1"></script><script defer src="/js/medbank-v2-core.js?v=5"></script><script defer src="/js/medbank-v2-shell.js?v=8"></script>
 <script defer src="/book-references.js?v=2"></script><script defer src="/reference-ui.js?v=1"></script>
 <style>.department-reference{display:grid;gap:.5rem;margin-top:1rem;padding:12px;border-inline-start:3px solid var(--primary);background:var(--surface-2);border-radius:10px}.department-reference button{justify-self:start;white-space:normal;text-align:start}</style></head>
 <body>
@@ -2599,17 +2664,17 @@
   <div id="watermark-layer" class="watermark-container"></div>
 
     <!-- STARTUP AUTO-LOGIN SPLASH (Seamless 0-second entry for saved devices) -->
-  <div id="screen-splash" class="auth-wrapper" style="display: none; align-items: center; justify-content: center; min-height: 100vh;">
+  <div id="screen-splash" class="auth-wrapper" style="display: flex; align-items: center; justify-content: center; min-height: 100vh;">
     <div style="text-align: center; max-width: 380px; padding: 24px;">
       <div class="auth-logo" style="margin: 0 auto 16px; font-size: 34px; width: 68px; height: 68px; display: flex; align-items: center; justify-content: center; background: rgba(91, 163, 192, 0.12); border-radius: 18px; border: 1.5px solid rgba(91, 163, 192, 0.3);">🩺</div>
       <h2 style="font-size: 19px; font-weight: 800; color: #5ba3c0; margin: 0 0 6px;">منصة MedBank Pro الطبية</h2>
-      <p style="font-size: 12px; color: var(--text-muted); margin: 0 0 16px;">جاري فتح حسابك والدخول للمنصة تلقائياً...</p>
+      <p style="font-size: 12px; color: var(--text-muted); margin: 0 0 16px;">جاري التحقق من حسابك…</p>
       <div style="display: inline-block; width: 28px; height: 28px; border: 3px solid rgba(91, 163, 192, 0.2); border-top-color: #5ba3c0; border-radius: 50%; animation: spin 0.8s linear infinite;"></div>
     </div>
   </div>
 
   <!-- AUTH SCREEN 1: LOGIN (GOOGLE SIGN IN & ACTIVATION) -->
-  <div id="screen-login" class="auth-wrapper" style="display: flex;">
+  <div id="screen-login" class="auth-wrapper" style="display: none;">
     <div class="auth-card" style="max-width: 440px; text-align: center; position: relative;">
       <div class="auth-logo" style="margin: 0 auto 16px; font-size: 34px; width: 68px; height: 68px; display: flex; align-items: center; justify-content: center; background: rgba(91, 163, 192, 0.12); border-radius: 18px; border: 1.5px solid rgba(91, 163, 192, 0.3);">🩺</div>
       <h1 class="auth-title" style="font-size: 22px; font-weight: 900; margin-bottom: 6px; color: #f0f2f5;">منصة MedBank Pro الطبية</h1>
@@ -2622,7 +2687,8 @@
 
       <!-- STATE A: ANONYMOUS / UNREGISTERED VISITOR -->
       <div id="login-anon-gate">
-        <p id="auth-startup-status" role="status" hidden>تعذّر تحميل تسجيل الدخول. حدّث الصفحة وحاول تاني.</p>
+        <p id="auth-startup-status" role="status" hidden>تعذّر التحقق من الحساب. راجع اتصال الإنترنت.
+          <button type="button" class="btn" onclick="location.reload()">إعادة المحاولة</button></p>
         <!-- PRIMARY ACTION: GOOGLE SIGN-IN -->
         <button class="btn-google" onclick="signInWithGoogle()" style="margin-bottom: 20px; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);">
           <svg width="22" height="22" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
@@ -2635,46 +2701,24 @@
         </details>
         <script defer src="/sample-quiz.js"></script>
         <div style="background: linear-gradient(135deg, rgba(59, 144, 168, 0.12) 0%, rgba(48, 104, 120, 0.18) 100%); border: 1.5px solid rgba(91, 163, 192, 0.4); border-radius: 14px; padding: 16px; text-align: center;">
-          <div style="font-size: 13.5px; font-weight: 800; color: #5ba3c0; margin-bottom: 4px;">الاشتراك في ميد بانك برو · ٧٥ جنيه</div>
+          <div style="font-size: 13.5px; font-weight: 800; color: #5ba3c0; margin-bottom: 4px;">ابدأ المذاكرة مجانًا</div>
           <p style="font-size: 12px; color: var(--text-muted); line-height: 1.6; margin-bottom: 12px;">
-            اختار CVS أو Renal، أو اسأل عن الباقة الشاملة للاتنين. كل سؤال معاه شرح وزر «اسأل الـ AI».
+            سجّل بجوجل واستخدم المؤقت والخطط والغرف والبطاقات مجانًا. بنك الأسئلة وكتب الموديول ومركز المحاضرات والمساعد الذكي للمشتركين فقط بسعر 75 جنيه للموديول.
           </p>
           <a href="https://t.me/DRHERO000" target="_blank" rel="noopener noreferrer" class="btn btn-tg" style="width: 100%; justify-content: center; text-decoration: none; padding: 12px 16px; font-size: 13.5px; font-weight: 800; box-shadow: 0 4px 16px rgba(59, 144, 168, 0.25);">
             <span>اسأل عن الباقة والمدة على تليجرام</span>
           </a>
-          <p style="font-size: 12px; color: var(--text-muted); margin: 10px 0 0;">لتفعيل اشتراكك، سجّل بجوجل وتواصل معنا على تليجرام.</p>
+          <p style="font-size: 12px; color: var(--text-muted); margin: 10px 0 0;">لو معاك كود للبنك والكتب، أدخله من الاشتراك والأكواد.</p>
         </div>
-      </div>
-
-      <!-- STATE B: VERIFIED REGISTERED STUDENT GATE (REQUIRED CONFIRMATION BEFORE ENTERING DASHBOARD) -->
-      <div id="login-verified-gate" style="display: none;">
-        <div style="background: rgba(45, 154, 111, 0.1); border: 1.5px solid rgba(45, 154, 111, 0.35); border-radius: 14px; padding: 16px; margin-bottom: 18px; text-align: center;">
-          <div style="display: inline-flex; align-items: center; gap: 6px; background: rgba(45, 154, 111, 0.2); color: #4db88a; font-size: 11.5px; font-weight: 800; padding: 4px 10px; border-radius: 20px; margin-bottom: 10px;">
-            <span>✓</span><span>حسابك مفعل ومعتمد</span>
-          </div>
-          <div style="font-size: 16px; font-weight: 800; color: var(--text); margin-bottom: 4px;">
-            مرحباً بك يا دكتور <span id="gate-user-name" style="color: #5ba3c0;"></span> 👋
-          </div>
-          <div id="gate-user-email" style="font-size: 12.5px; color: var(--text-muted); font-family: monospace;"></div>
-        </div>
-
-        <button type="button" onclick="proceedToUnlockedPlatform()" class="btn btn-primary" style="display: flex; width: 100%; padding: 14px; font-size: 15px; font-weight: 800; color: #ffffff; background: linear-gradient(135deg, #3b82a0 0%, #2d6b85 100%); border: none; border-radius: 12px; align-items: center; justify-content: center; gap: 8px; cursor: pointer; box-shadow: 0 6px 20px rgba(59, 130, 160, 0.45); transition: transform 0.15s ease;">
-          <span>🚀</span>
-          <span>الدخول إلى بنك الأسئلة والمنصة</span>
-        </button>
-
-        <button type="button" onclick="signOut()" style="width: 100%; margin-top: 12px; background: transparent; border: 1px solid rgba(255, 255, 255, 0.12); color: var(--text-muted); padding: 9px; border-radius: 10px; font-size: 12px; cursor: pointer; font-weight: 600;">
-          تبديل الحساب أو تسجيل خروج
-        </button>
       </div>
 
       <div style="font-size: 11px; color: var(--text-muted); margin-top: 20px;">
         🔒 تسجيل آمن ومباشر • يتم حفظ تقدمك وحسابك على السحابة
-                <a href="/MedBank-Pro.apk" download class="btn btn-primary" style="display: flex; width: 100%; margin-top: 14px; font-size: 13.5px; font-weight: 800; color: #ffffff; background: linear-gradient(135deg, #3b82a0 0%, #2d6b85 100%); border: none; padding: 13px; align-items: center; justify-content: center; gap: 8px; text-decoration: none; border-radius: 12px; box-shadow: 0 4px 18px rgba(59, 130, 160, 0.4);">
-          <span style="font-size: 20px;">🤖</span>
-          <span>تحميل تطبيق الأندرويد المباشر (APK)</span>
+                <a href="/apps" class="btn btn-primary" style="display: flex; width: 100%; margin-top: 14px; font-size: 13.5px; font-weight: 800; color: #ffffff; background: linear-gradient(135deg, #3b82a0 0%, #2d6b85 100%); border: none; padding: 13px; align-items: center; justify-content: center; gap: 8px; text-decoration: none; border-radius: 12px; box-shadow: 0 4px 18px rgba(59, 130, 160, 0.4);">
+          <span style="font-size: 20px;">⇩</span>
+          <span>تنزيل تطبيقات MedBank Pro</span>
         </a>
-        <div style="font-size: 11px; color: #5ba3c0; margin-top: 6px;">نسخة جاهزة ومقفلة للتثبيت المباشر على جميع هواتف أندرويد (1.7 MB)</div>
+        <div style="font-size: 11px; color: #5ba3c0; margin-top: 6px;">Windows  ·  Android  ·  iPhone وiPad</div>
 
         <button id="btn-login-install" type="button" class="btn btn-secondary" onclick="triggerPWAInstall()" style="display: none; width: 100%; margin-top: 12px; font-size: 12px; font-weight: 700; color: #5ba3c0; border-color: rgba(91, 163, 192, 0.35); padding: 8px;">📲 تثبيت تطبيق MedBank Pro على جهازك</button>
       </div>
@@ -2686,9 +2730,9 @@
     <div class="auth-card">
       <div class="auth-logo">📝</div>
       <h2 style="font-size: 19px; color: #5ba3c0; margin-bottom: 6px;">استكمال بيانات الطالب</h2>
-      <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 18px;">الرجاء كتابة اسمك ورقم الواتساب المسجل لربط الحساب بجهازك:</p>
+      <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 18px;">اكتب اسمك وابدأ مجانًا. رقم واتساب اختياري للتواصل بخصوص الاشتراك.</p>
 
-      <input type="text" id="reg-name" class="input-field" placeholder="اسم الطالب رباعي..." autocomplete="off">
+      <input type="text" id="reg-name" class="input-field" placeholder="اسمك على المنصة..." autocomplete="off">
       <input type="text" id="reg-phone" class="input-field" placeholder="رقم هاتف الواتساب (مثال: 01012345678)..." autocomplete="off">
 
       <div style="background: #080a10; border: 1px dashed var(--primary); padding: 10px; border-radius: 8px; font-size: 12px; margin-bottom: 16px;">
@@ -2834,6 +2878,51 @@
         ⭐ تفعيل الاشتراك الكامل
       </a>
     </div>
+
+    <!-- Dashboard Section - Shows Stats Before Modules -->
+    <div id="dashboard-section" style="display: none; padding: 24px;">
+      <!-- Stats Dashboard -->
+      <section class="hero-dashboard" style="background: linear-gradient(135deg, #0B1220 0%, #1a1f2e 100%); border-radius: 16px; padding: 26px; margin-bottom: 24px; border: 1px solid #304255; box-shadow: 0 8px 32px rgba(11, 148, 136, 0.15);">
+        <small style="color: #14b8a6; font-size: 11px; letter-spacing: 2px;">YOUR MEDICAL WORKSPACE</small>
+        <h1 style="margin: 8px 0; font-size: 30px; color: #e8f0fa;">مرحباً دكتور زميل!</h1>
+        <p style="color: #9fb0c4; margin-bottom: 16px;">اختر أقسام المذاكرة التي تناسب أسلوبك</p>
+        <div id="dashboard-stats" style="display: flex; gap: 12px; margin-bottom: 16px; flex-wrap: wrap;">
+          <!-- Real-time stats will be populated by Firestore -->
+        </div>
+        <div id="dashboard-user-stats" style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; min-height: 60px;">
+          <div class="stat-card" style="flex: 1; min-width: 120px;">
+            <div class="stat-label" style="font-size: 10px; color: #64748b;">المذاكرة</div>
+            <div class="stat-val" style="font-size: 24px; color: #5ba3c0;">0</div>
+            <small style="font-size: 10px; color: #64748b;">أسئلة مُدرَّبة</small>
+          </div>
+          <div class="stat-card" style="flex: 1; min-width: 120px;">
+            <div class="stat-label" style="font-size: 10px; color: #64748b;">الخلافات</div>
+            <div class="stat-val" style="font-size: 24px; color: #f6ad55;">0</div>
+            <small style="font-size: 10px; color: #64748b;">سلسلة مستمرة</small>
+          </div>
+          <div class="stat-card" style="flex: 1; min-width: 120px;">
+            <div class="stat-label" style="font-size: 10px; color: #64748b;">الدقة</div>
+            <div class="stat-val" style="font-size: 24px; color: #38bdf8;">0%</div>
+            <small style="font-size: 10px; color: #64748b;">نسبة النجاح</small>
+          </div>
+          <div class="stat-card" style="flex: 1; min-width: 120px;">
+            <div class="stat-label" style="font-size: 10px; color: #64748b;">وقت المذاكرة</div>
+            <div class="stat-val" style="font-size: 24px; color: #8b5cf6;">0h</div>
+            <small style="font-size: 10px; color: #64748b;">إجمالي الوقت</small>
+          </div>
+        </div>
+        <button class="action primary" id="btn-open-question-bank" onclick="openQuestionBankFromDashboard()" style="background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%); border: none; border-radius: 12px; padding: 12px 24px; font-size: 15px; font-weight: 800; color: white; cursor: pointer; box-shadow: 0 4px 16px rgba(13, 148, 136, 0.3);">
+          فتح بنك الأسئلة →
+        </button>
+      </section>
+
+      <!-- Your study tools grid - 16 sections -->
+      <h2 style="font-size: 19px; margin: 24px 0 12px; color: #e8f0fa;">أدوات المذاكرة الخاصة بك</h2>
+      <div id="dashboard-grid" class="dashboard-grid">
+        <!-- Section tiles will be populated by JavaScript -->
+      </div>
+    </div>
+
     <!-- Header -->
     <header class="app-header">
       <div class="app-header-top">
@@ -2845,6 +2934,8 @@
           </div>
         </div>
 
+        <button class="mb2-btn bank-header-link" type="button" onclick="MB2Shell.open('Question Bank')">بنك الأسئلة</button>
+        <button class="mb2-btn bank-home-link" type="button" onclick="MB2Shell.open('Dashboard')">لوحة القيادة</button>
         <button class="theme-switch" id="btn-theme-toggle" aria-label="تبديل الوضع النهاري والليلي" onclick="toggleTheme()">◐</button>
       </div>
 
@@ -3417,7 +3508,7 @@
     // ====================================================================
     const _fbProj = atob("ZWxzaGFmZXktbWVkYmFuaw==");
     const firebaseConfig = {
-      apiKey: "AIzaSyAUdJGvkalkOS5W8cA3J6Q1s4PYm75k2S4",
+      apiKey: null, // populated at runtime from /api/firebase-config
       authDomain: _fbProj + ".firebaseapp.com",
       projectId: _fbProj,
       storageBucket: _fbProj + ".firebasestorage.app",
@@ -3806,7 +3897,8 @@ window.openPdfViewerStudio = async function openPdfViewerStudio(bookId, title, u
 
     if (bookMeta && typeof pdfjsLib.PDFDataRangeTransport === 'function') {
       // ULTRA-FAST CHUNKED RANGE ENGINE (Bypass CDN Brotli breaks & mobile stalls)
-      const CHUNK_VERSION = 'v60';
+      const readerUser = auth.currentUser;
+      if (!readerUser) throw new Error('Sign in required');
       const MAX_CACHED_CHUNKS = 24; // ~12 MB RAM cap for mobile Safari stability
       const lastChunkIdx = Math.max(0, bookMeta.chunks - 1);
       const chunkMap = new Map();
@@ -3838,13 +3930,19 @@ window.openPdfViewerStudio = async function openPdfViewerStudio(bookId, title, u
           return chunkMap.get(idx);
         }
         const chunkPromise = (async () => {
-          const chunkUrl = window.location.origin + '/books_chunks/' + bookId + '/c_' + idx + '.chk?' + CHUNK_VERSION;
+          const chunkUrl = '/api/book/' + encodeURIComponent(bookId) + '/' + idx;
           for (let attempt = 0; attempt < 3; attempt++) {
             if (isAborted || window.PDF_CURRENT_BOOK_ID !== bookId) {
               throw new Error('Cancelled');
             }
             try {
-              const res = await fetch(chunkUrl, { signal: abortController.signal });
+              const token = await readerUser.getIdToken();
+              if (auth.currentUser?.uid !== readerUser.uid) throw new Error('Session changed');
+              const res = await fetch(chunkUrl, {
+                signal: abortController.signal, method: 'POST', cache: 'no-store', redirect: 'error',
+                headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json',
+                  'X-Device-Id': getDeviceId() }
+              });
               if (!res.ok) throw new Error('HTTP ' + res.status);
               const ab = await res.arrayBuffer();
               const u8 = new Uint8Array(ab);
@@ -3857,7 +3955,8 @@ window.openPdfViewerStudio = async function openPdfViewerStudio(bookId, title, u
               }
               return u8;
             } catch (err) {
-              if (err && err.name === 'AbortError') throw err;
+              if (err?.name === 'AbortError' || /^HTTP 40[0134]$/.test(err?.message) ||
+                  auth.currentUser?.uid !== readerUser.uid) { chunkMap.delete(idx); throw err; }
               if (attempt === 2 || isAborted) {
                 chunkMap.delete(idx);
                 throw err;
@@ -4374,7 +4473,7 @@ function updateCanvasInteractionState(canvas) {
 function savePageAnnotations(pageNum, canvas) {
   if (!window.PDF_CURRENT_BOOK_ID || !canvas) return;
   try {
-    const key = `medbank_pdf_annot_${window.PDF_CURRENT_BOOK_ID}_p${pageNum}`;
+    const key = MB2Core.scoped(`medbank_pdf_annot_${window.PDF_CURRENT_BOOK_ID}_p${pageNum}`);
     const dataUrl = canvas.toDataURL('image/png');
     localStorage.setItem(key, dataUrl);
   } catch (e) {}
@@ -4383,7 +4482,7 @@ function savePageAnnotations(pageNum, canvas) {
 function loadPageAnnotations(pageNum, canvas) {
   if (!window.PDF_CURRENT_BOOK_ID || !canvas) return;
   try {
-    const key = `medbank_pdf_annot_${window.PDF_CURRENT_BOOK_ID}_p${pageNum}`;
+    const key = MB2Core.scoped(`medbank_pdf_annot_${window.PDF_CURRENT_BOOK_ID}_p${pageNum}`);
     const saved = localStorage.getItem(key);
     if (saved) {
       const img = new Image();
@@ -4523,7 +4622,7 @@ window.openPdfAtPage = async function openPdfAtPage(bookId, pageNum) {
 // Bookmarks & Sticky Notes
 window.togglePdfBookmark = function togglePdfBookmark() {
   if (!window.PDF_CURRENT_BOOK_ID) return;
-  const key = `medbank_pdf_bmarks_${window.PDF_CURRENT_BOOK_ID}`;
+  const key = MB2Core.scoped(`medbank_pdf_bmarks_${window.PDF_CURRENT_BOOK_ID}`);
   let bmarks;
   try {
     const raw = localStorage.getItem(key);
@@ -4921,8 +5020,11 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
           409: 'راجع حالة الكود وعدد الأجهزة المسموح بها.',
           410: 'انتهت مدة الكود.',
           429: 'جرّب مرة تانية بعد دقيقة.',
+          500: 'حدث خطأ في الخدمة، حاول مرة تانية.',
+          502: 'تعذّر التواصل مع الخدمة، حاول مرة تانية.',
+          503: 'خدمة غير متاحة، حاول مرة تانية لاحقاً.',
         }[response.status];
-        throw new Error(message || 'تعذّر تحميل البيانات. حاول مرة تانية.');
+        throw Object.assign(new Error(message || 'تعذّر إكمال الطلب. حاول مرة تانية.'), {status:response.status});
       }
       return response.json();
     }
@@ -4942,13 +5044,13 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
       else list[index] = { ...list[index], ...question };
     }
 
-    async function ensureVaultsDecrypted(id = ACTIVE_MODULE) {
+    async function readModuleBank(id) {
       if (!canStudyModule(currentUserDoc, id) || !PLATFORM_UNLOCKED) return false;
       const target = MODULES_DB[id];
       if (target.loaded) return true;
       if (bankRequests.has(id)) return bankRequests.get(id);
       const revision = accessRevision;
-      const pending = accountRequest('bank/' + id).then(bank => {
+      const pending = StudyBank.readBank(id, () => auth?.currentUser, getDeviceId()).then(bank => {
         if (revision !== accessRevision || !canStudyModule(currentUserDoc, id)) return false;
         target.questions = bank.questions;
         target.written = bank.written;
@@ -4958,9 +5060,6 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
           if ((item.module || 'cvs') === id) applyQuestionUpdate(item);
         }
         return true;
-      }).catch(error => {
-        if (revision === accessRevision) alert(error.message);
-        return false;
       }).finally(() => {
         if (bankRequests.get(id) === pending) bankRequests.delete(id);
       });
@@ -4968,7 +5067,35 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
       return pending;
     }
 
+    async function ensureVaultsDecrypted(id = ACTIVE_MODULE, retry = () => navigateView(ACTIVE_VIEW)) {
+      const revision = navigationRevision;
+      const access = accessRevision;
+      const ws = document.getElementById('main-workspace');
+      let box = document.getElementById('bank-load-state');
+      if (!MODULES_DB[id]?.loaded && ws) {
+        if (!box) {
+          box = document.createElement('section');
+          box.id = 'bank-load-state';
+          box.className = 'mb2-panel';
+          ws.prepend(box);
+        }
+        StudyBank.status(box);
+      }
+      try {
+        const ready = await readModuleBank(id);
+        if (revision !== navigationRevision || access !== accessRevision) return false;
+        box?.remove();
+        return ready;
+      } catch (err) {
+        if (box && revision === navigationRevision && access === accessRevision) {
+          StudyBank.status(box, err, retry);
+        }
+        return false;
+      }
+    }
+
     function wipeVaultsFromMemory() {
+      if (window.PDF_CURRENT_BOOK_ID) window.closePdfViewerStudio?.();
       stopQuestions?.();
       stopCurriculum?.();
       questionUpdates.clear();
@@ -5014,8 +5141,10 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
     }
 
     function verifyLicenseHeartbeat() {
-      if (!currentUser || !db) return;
-      db.collection('users').doc(currentUser.uid).get().then(doc => {
+      if (!currentUser || !db || !PLATFORM_UNLOCKED) return;
+      const account = currentUser.uid;
+      db.collection('users').doc(account).get().then(doc => {
+        if (currentUser?.uid !== account || !PLATFORM_UNLOCKED) return;
         if (!doc.exists) {
           forceLockdown("الحساب غير موجود بقاعدة البيانات.");
           return;
@@ -5028,7 +5157,7 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
           forceLockdown("تم حظر هذا الحساب من قبل الإدارة.");
           return;
         } else if (data.status === 'pending') {
-          forceLockdown("الحساب قيد المراجعة وبانتظار التفعيل.");
+          openFreeWorkspace();
           return;
         } else if (!devices.includes(devId)) {
           forceLockdown("هذا الجهاز غير مصرح به لهذا الحساب.");
@@ -5042,7 +5171,7 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
           if (ends > 0 && now >= ends) {
             PLATFORM_UNLOCKED = false;
             wipeVaultsFromMemory();
-            showScreen('trial-expired');
+            openFreeWorkspace('expired');
             return;
           }
         }
@@ -5183,13 +5312,46 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
       }
     } catch(e) {}
 
-    function initFirebaseClient() {
+    // Also cover deferred authentication scripts that never finish loading.
+    let startupTimer = setTimeout(showAuthError, 15000);
+    function showAuthError() {
+      showScreen('login');
+      document.getElementById('auth-startup-status').hidden = false;
+    }
+
+    function waitForAccount() {
+      showScreen('splash');
+      startupTimer = setTimeout(showAuthError, 15000);
+    }
+
+    async function initFirebaseClient() {
+      waitForAccount();
       try {
+        if (typeof renderStudentMenu !== 'function' || typeof visibleModules !== 'function') {
+          throw new Error('Student navigation failed to load');
+        }
+        // Fetch Firebase config from secure endpoint
+        if (firebaseConfig.apiKey === null) {
+          try {
+            const response = await fetch('/api/firebase-config');
+            if (response.ok) {
+              const serverConfig = await response.json();
+              Object.assign(firebaseConfig, serverConfig);
+            } else {
+              console.warn('Failed to fetch Firebase config, using fallback');
+            }
+          } catch (e) {
+            console.warn('Error fetching Firebase config:', e);
+          }
+        }
         if (firebase.apps.length === 0) {
           firebase.initializeApp(firebaseConfig);
         }
         auth = firebase.auth();
         db = firebase.firestore();
+
+        // Bind study data to the active Firebase session
+        window.MB2Core.initialize(firebase);
 
         // Safe redirect handling for mobile Google sign-in
         if (auth && auth.getRedirectResult) {
@@ -5222,36 +5384,43 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
         // Explicitly enforce permanent local persistence on all devices
         try {
           if (auth && firebase.auth && firebase.auth.Auth && firebase.auth.Auth.Persistence) {
-            auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL);
+            await auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL);
           }
         } catch(e) {
           console.warn('Set persistence warning:', e);
         }
 
         auth.onAuthStateChanged(user => {
+          window.MB2Shell?.sessionChanged(user?.uid);
           if (user) {
+            if (currentUser?.uid !== user.uid && PLATFORM_UNLOCKED) {
+              PLATFORM_UNLOCKED = false;
+              wipeVaultsFromMemory();
+              studentScreens.length = 0;
+              navigationRevision++;
+            }
+            if (!PLATFORM_UNLOCKED) waitForAccount();
             currentUser = user;
             listenToUserDoc(user.uid);
           } else {
-            // In unauthenticated state, ALWAYS show login screen first
-            showScreen('login');
-
+            clearTimeout(subscriptionTimer);
+            studentScreens.length = 0;
+            navigationRevision++;
             stopProfile?.();
             stopProfile = null;
             PLATFORM_UNLOCKED = false;
+            showScreen('login');
             currentUserDoc = null;
             currentUser = null;
             wipeVaultsFromMemory();
           }
-        });
+        }, showAuthError);
       } catch(err) {
         console.error("Firebase client init failed:", err);
-        document.getElementById('auth-startup-status').hidden = false;
+        showAuthError();
       }
     }
 
-    
-    // ====================================================================
     let stopProfile;
     let subscriptionTimer;
     function listenToUserDoc(uid) {
@@ -5281,10 +5450,10 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
           handleUserDocState(next);
         }
       }, err => {
+        if (uid !== auth.currentUser?.uid) return;
         PLATFORM_UNLOCKED = false;
         wipeVaultsFromMemory();
-        showScreen('login');
-        document.getElementById('auth-startup-status').hidden = false;
+        showAuthError();
       });
     }
 
@@ -5293,8 +5462,8 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
       const phone = document.getElementById('reg-phone').value.trim().replace(/\s+/g, '');
       const devId = getDeviceId();
 
-      if (!name) return alert('الرجاء كتابة اسمك رباعي.');
-      if (!phone || phone.length < 9) return alert('الرجاء إدخال رقم هاتف واتساب صحيح.');
+      if (!name) return alert('الرجاء كتابة اسمك.');
+      if (phone && phone.length < 9) return alert('الرجاء إدخال رقم هاتف واتساب صحيح.');
 
       const userPayload = {
         uid: currentUser.uid,
@@ -5361,23 +5530,8 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
         return;
       }
 
-      if (doc.status === 'pending') {
-        let pName = doc.displayName || 'دكتور زميل';
-        if (typeof _chkPriv === 'function' && _chkPriv(pName)) pName = 'دكتور زميل';
-        let pPhone = doc.whatsapp || '';
-        if (typeof _chkPriv === 'function' && _chkPriv(pPhone)) pPhone = '010XXXXXXXX';
-
-        document.getElementById('pend-name').textContent = pName;
-        document.getElementById('pend-email').textContent = doc.email || '';
-        document.getElementById('pend-phone').textContent = pPhone;
-        document.getElementById('pend-dev').textContent = devId;
-
-        const msg = `مرحباً دكتور، قمت بالتسجيل في المنصة الطبية وأريد تفعيل حسابي:\n• الاسم: ${pName}\n• كود جهازي: ${devId}\n(مرفق إيصال الاشتراك 🧾)`;
-        const waBtn = document.getElementById('btn-tg-activate');
-        if (waBtn) waBtn.href = `https://t.me/DRHERO000?text=${encodeURIComponent(msg)}`;
-
-        showScreen('pending');
-        return;
+      if (doc.status === 'pending' || doc.status === 'expired') {
+        return openFreeWorkspace();
       }
 
       if (doc.subscriptionEndsAt && doc.status === 'active') {
@@ -5388,7 +5542,7 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
           document.getElementById('trial-exp-name').textContent = doc.displayName || '';
           document.getElementById('trial-exp-email').textContent = doc.email || '';
           document.getElementById('trial-exp-dev').textContent = devId;
-          showScreen('trial-expired');
+          openFreeWorkspace('expired');
           return;
         }
         clearTimeout(subscriptionTimer);
@@ -5413,6 +5567,12 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
             }).catch(err => console.warn('Could not auto-sync trial timestamp:', err));
           }
         }
+        if (trialEnds > now) {
+          clearTimeout(subscriptionTimer);
+          subscriptionTimer = setTimeout(() => {
+            if (currentUserDoc === doc) handleUserDocState(doc);
+          }, Math.min(trialEnds-now,2147483647));
+        }
         if (trialEnds > 0 && now >= trialEnds) {
           const expName = document.getElementById('trial-exp-name');
           if (expName) expName.textContent = doc.displayName || 'دكتور زميل';
@@ -5429,7 +5589,7 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
 
           PLATFORM_UNLOCKED = false;
           wipeVaultsFromMemory();
-          showScreen('trial-expired');
+          openFreeWorkspace('expired');
           return;
         }
       }
@@ -5437,33 +5597,23 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
       if (doc.status === 'active') {
         // Multi-Device Access Control
         if (devices.includes(devId)) {
-          // Device authorized -> grant entry & persist device session permanently
-          try {
-            const sessionData = {
-              uid: (currentUser && currentUser.uid) || doc.uid,
-              email: (currentUser && currentUser.email) || doc.email || '',
-              displayName: doc.displayName || (currentUser && currentUser.displayName) || 'طالب معتمد',
-              whatsapp: doc.whatsapp || '',
-              status: doc.status,
-              package: doc.package || 'BUNDLE',
-              isTrial: !!doc.isTrial,
-              trialEndsAt: doc.trialEndsAt || '',
-              trialEndsAtTimestamp: doc.trialEndsAtTimestamp || 0,
-              devices: doc.devices || [],
-              savedAt: Date.now()
-            };
-            localStorage.setItem('medbank_device_session_v1', JSON.stringify(sessionData));
-          } catch(e) {}
-          if (sessionStorage.getItem('medbank_tab_unlocked') === 'true') {
-            unlockPlatform();
-          } else {
-            showVerifiedLoginGate(doc);
-          }
+          unlockPlatform();
         } else if (devices.length < maxDev) {
-          accountRequest('bind-device').catch(error => {
-            if (currentUserDoc !== doc) return;
-            alert(error.message);
-            showScreen('dev-limit');
+          waitForAccount();
+          const accountId = currentUser?.uid;
+          accountRequest('bind-device').then(() => {
+            if (accountId && currentUser?.uid === accountId && currentUserDoc === doc) listenToUserDoc(accountId);
+          }).catch(error => {
+            if (!accountId || currentUser?.uid !== accountId || currentUserDoc !== doc) return;
+            if (error.status === 409) {
+              document.getElementById('limit-bound-dev').textContent = devices.join(' ، ');
+              document.getElementById('limit-curr-dev').textContent = devId;
+              openFreeWorkspace('device');
+              return;
+            }
+            showAuthError();
+            const state = document.getElementById('auth-startup-status');
+            state.firstChild.textContent = error.status ? error.message : 'تعذّر ربط الجهاز. راجع اتصال الإنترنت وحاول تاني.';
           });
         } else {
           // Device limit exceeded!
@@ -5479,8 +5629,10 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
           const resetBtn = document.getElementById('btn-tg-dev-reset');
           if (resetBtn) resetBtn.href = `https://t.me/DRHERO000?text=${encodeURIComponent(resetMsg)}`;
 
-          showScreen('dev-limit');
+          openFreeWorkspace('device');
         }
+      } else {
+        showAuthError();
       }
     }
 
@@ -5567,7 +5719,7 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
       if (diff <= 0) {
         PLATFORM_UNLOCKED = false;
         wipeVaultsFromMemory();
-        showScreen('trial-expired');
+        openFreeWorkspace('expired');
         return;
       }
       const days = Math.floor(diff / (24 * 60 * 60 * 1000));
@@ -5685,13 +5837,6 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
       studentScreens.length = 0;
       navigationRevision++;
       PLATFORM_UNLOCKED = false;
-      try { sessionStorage.removeItem('medbank_tab_unlocked'); } catch(e) {}
-      const gateBox = document.getElementById('login-verified-gate');
-      const anonBox = document.getElementById('login-anon-gate');
-      if (gateBox && anonBox) {
-        gateBox.style.display = 'none';
-        anonBox.style.display = 'block';
-      }
       document.documentElement.classList.remove('instant-unlocked');
       try {
         localStorage.removeItem('medbank_device_session_v1');
@@ -5707,9 +5852,12 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
     }
 
     function showScreen(screen) {
+      if (screen !== 'app') window.MB2Shell?.sessionChanged(null);
       closeTrialWelcomeModal();
       const splashEl = document.getElementById('screen-splash');
-      if (splashEl) splashEl.style.display = 'none';
+      clearTimeout(startupTimer);
+      document.getElementById('auth-startup-status').hidden = true;
+      if (splashEl) splashEl.style.display = screen === 'splash' ? 'flex' : 'none';
       const elLogin = document.getElementById('screen-login');
       if (elLogin) elLogin.style.display = (screen === 'login') ? 'flex' : 'none';
       const elReg = document.getElementById('screen-register');
@@ -5725,33 +5873,34 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
     }
 
     
-    window.proceedToUnlockedPlatform = function() {
-      try { sessionStorage.setItem('medbank_tab_unlocked', 'true'); } catch(e) {}
-      unlockPlatform();
-    };
+    window.hasStudyLibrary = () => PLATFORM_UNLOCKED && currentUserDoc?.status === 'active' &&
+      currentUserDoc.devices?.includes(getDeviceId()) &&
+      (!currentUserDoc.subscriptionEndsAt || currentUserDoc.subscriptionEndsAt > Date.now()) &&
+      (!currentUserDoc.isTrial || (Number(currentUserDoc.trialEndsAtTimestamp) || Date.parse(currentUserDoc.trialEndsAt)) > Date.now());
 
-    function showVerifiedLoginGate(doc) {
-      showScreen('login');
-      const gateBox = document.getElementById('login-verified-gate');
-      const anonBox = document.getElementById('login-anon-gate');
-      if (gateBox && anonBox) {
-        anonBox.style.display = 'none';
-        gateBox.style.display = 'block';
-        const nameEl = document.getElementById('gate-user-name');
-        const emailEl = document.getElementById('gate-user-email');
-        if (nameEl) nameEl.textContent = (doc && doc.displayName) || (currentUser && currentUser.displayName) || 'دكتور زميل';
-        if (emailEl) emailEl.textContent = (doc && doc.email) || (currentUser && currentUser.email) || '';
-      }
+    function openFreeWorkspace(reason = 'free') {
+      if (!currentUser || !currentUserDoc || currentUserDoc.status === 'blocked') return;
+      PLATFORM_UNLOCKED = false;
+      clearInterval(window._trialTimerInterval);
+      clearTimeout(subscriptionTimer);
+      wipeVaultsFromMemory();
+      window.studyAccessReason = reason;
+      showScreen('app');
+      document.getElementById('app-screen').style.display = 'none';
+      window.MB2Shell.sessionChanged(currentUser.uid);
+      window.MB2Shell.open('Dashboard');
     }
 
     function unlockPlatform() {
       if (PLATFORM_UNLOCKED || currentUserDoc?.status !== 'active' ||
           !currentUserDoc.devices?.includes(getDeviceId())) return;
+      window.studyAccessReason = '';
       PLATFORM_UNLOCKED = true;
       initLiveCurriculumAndQuestionSync();
 
       // 1. Show App Screen immediately (0-second instant transition)
       showScreen('app');
+      window.MB2Shell?.sessionChanged(currentUser?.uid);
 
       ACTIVE_MODULE = visibleModules(currentUserDoc).find(item => !item.soon)?.id || 'cvs';
 
@@ -5779,12 +5928,19 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
         if (trialBanner) trialBanner.style.display = 'none';
       }
 
-      const badgeText = isTrial ? `🎁 فترة تجريبية (5 أيام) • ${(currentUserDoc && currentUserDoc.package) ? currentUserDoc.package : 'BUNDLE'}` : `👨‍⚕️ دكتور زميل • ${(currentUserDoc && currentUserDoc.package) ? currentUserDoc.package : 'الباقة الشاملة'}`;
+      const packageLabel = visibleModules(currentUserDoc).filter(m => !m.soon).map(m => m.name).join(' + ');
+      const badgeText = [isTrial ? '🎁 فترة تجريبية (5 أيام)' : '👨‍⚕️ دكتور زميل', packageLabel].filter(Boolean).join(' • ');
       document.getElementById('hdr-user-badge').textContent = badgeText;
 
       updateModulePills();
       updateCounters();
-      navigateView('modules');
+
+      // Persistent MedBank Pro 2.0 Dashboard (no automatic redirect!)
+      if (window.MB2Shell && typeof window.MB2Shell.open === 'function') {
+        window.MB2Shell.open('Dashboard');
+      } else {
+        showDashboardSection();
+      }
 
       // ⚡ Start background idle prefetch of module books for 0-second opening
       if (canStudyModule(currentUserDoc, ACTIVE_MODULE) && typeof window.startIdlePdfPrefetch === 'function') {
@@ -5792,12 +5948,159 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
       }
     }
 
-    function switchModule(modKey) {
-      if (!canStudyModule(currentUserDoc, modKey)) return;
+    // Dashboard 16-section grid functionality
+    const dashboardSections = [
+      ['⌂', 'Dashboard', 'لوحة القيادة'],
+      ['▤', 'Question Bank', 'بنك الأسئلة'],
+      ['◷', 'Exam Simulator', 'محاكاة الامتحان'],
+      ['▷', 'Learning Hub', 'المحاضرات'],
+      ['✦', 'MedBank AI', 'المساعد الذكي'],
+      ['◴', 'Focus Mode', 'مؤقت المذاكرة'],
+      ['▦', 'Study Planner', 'خطة المذاكرة'],
+      ['▱', 'My Workspace', 'ملفاتي'],
+      ['▧', 'PDF Reader', 'قارئ الملفات'],
+      ['≡', 'Personal Notes', 'الملاحظات'],
+      ['▣', 'Flashcards', 'بطاقات المراجعة'],
+      ['⚕', 'Practical & Oral', 'العملي والشفوي'],
+      ['▥', 'Analytics', 'مستواي'],
+      ['♧', 'Study Rooms', 'غرف المذاكرة'],
+      ['♙', 'Subscription', 'الاشتراك'],
+      ['⚙', 'Settings', 'الإعدادات']
+    ];
+
+    function renderDashboardGrid() {
+      const grid = document.getElementById('dashboard-grid');
+      if (!grid) return;
+      grid.innerHTML = dashboardSections.map(([icon, name, ar]) => `
+        <button class="dashboard-tile" onclick="navigateToSection('${name}')">
+          <span class="icon">${icon}</span>
+          <b>${name}</b>
+          <small>${ar}</small>
+          <span class="tag">${name === 'Question Bank' ? 'Open section' : 'Connect existing feature / Soon'}</span>
+        </button>
+      `).join('');
+    }
+
+    function openQuestionBankFromDashboard() {
+      const dashboard = document.getElementById('dashboard-section');
+      if (dashboard) dashboard.style.display = 'none';
+      navigateView('modules');
+    }
+
+    function navigateToSection(sectionName) {
+      const dashboard = document.getElementById('dashboard-section');
+      if (dashboard) dashboard.style.display = 'none';
+      if (window.MB2Shell && typeof window.MB2Shell.go === 'function') {
+        window.MB2Shell.go(sectionName);
+        return;
+      }
+      navigateView('modules');
+    }
+
+    // Expose globally for inline onclick handlers
+    window.navigateToSection = navigateToSection;
+
+    function openComingSoon(name) {
+      alert(`قريباً: ${name}\n\nهذه الميزة قيد التطوير.`);
+    }
+
+    function openLearningHub() {
+      openComingSoon('Learning Hub');
+    }
+
+    function openMedBankAI() {
+      openComingSoon('MedBank AI');
+    }
+
+    function openFocusMode() {
+      openComingSoon('Focus Mode');
+    }
+
+    function openStudyPlanner() {
+      openComingSoon('Study Planner');
+    }
+
+    function openMyWorkspace() {
+      openComingSoon('My Workspace');
+    }
+
+    function openPdfReader() {
+      openComingSoon('PDF Reader');
+    }
+
+    function openPersonalNotes() {
+      openComingSoon('Personal Notes');
+    }
+
+    function openFlashcards() {
+      openComingSoon('Flashcards');
+    }
+
+    function openSubscription() {
+      openComingSoon('Subscription');
+    }
+
+    function openSettings() {
+      openComingSoon('Settings');
+    }
+
+    function showDashboardSection() {
+      const dashboard = document.getElementById('dashboard-section');
+      if (!dashboard) return;
+      dashboard.style.display = 'block';
+      renderDashboardGrid();
+
+      // Update module pills to show stats
+      const cvsMod = MODULES_DB['cvs'];
+      const renMod = MODULES_DB['renal'];
+      const statsContainer = document.getElementById('dashboard-stats');
+      if (statsContainer && cvsMod && renMod) {
+        const cvsCount = (cvsMod.questions || []).length + (cvsMod.written || []).length;
+        const renCount = (renMod.questions || []).length + (renMod.written || []).length;
+        const statsTemplate = (key, name, count, icon) => `
+          <div style="background: #162132; border: 1px solid #304255; border-radius: 12px; padding: 16px; text-align: center; min-width: 140px;">
+            <div style="font-size: 18px; font-weight: 800; color: #e8f0fa; margin-bottom: 6px;">${icon}</div>
+            <div style="font-size: 14px; color: #9fb0c4; margin-bottom: 4px;">${name}</div>
+            <div style="font-size: 28px; font-weight: 900; color: #14b8a6;">${count}</div>
+          </div>
+        `;
+        statsContainer.innerHTML = statsTemplate('cvs', 'CVS', cvsCount, '🫀') +
+                                   statsTemplate('renal', 'Renal', renCount, '🫘');
+      }
+    }
+
+    function hideDashboardSection() {
+      const dashboard = document.getElementById('dashboard-section');
+      if (dashboard) dashboard.style.display = 'none';
+    }
+
+    window.studyModules = () => visibleModules(currentUserDoc)
+      .filter(m => !m.soon && MODULES_DB[m.id])
+      .map(m => ({ ...m, books: (window.DEPT_BOOKS_PDF_CATALOG[m.id] || []).length }));
+
+    window.readStudyBank = async id => {
+      if (!await readModuleBank(id)) throw Object.assign(new Error('الموديول غير متاح لهذا الحساب.'), {code:403});
+      return MODULES_DB[id];
+    };
+
+    window.startStudySelection = (id, selection, from) => {
+      if (!PLATFORM_UNLOCKED || !canStudyModule(currentUserDoc, id) || !MODULES_DB[id]?.loaded) throw new Error('تعذّر فتح الموديول');
+      ACTIVE_MODULE = id;
+      updateModulePills();
+      updateCounters();
+      studentScreens.length = 0;
+      rememberScreen('study-hub', () => window.MB2Shell.open(from));
+      loadQuestionsSession(selection.questions, MB2Core.esc(selection.title), selection.timed, selection.written, null, true);
+      if (selection.timed) updateTimerDisplay();
+      if (selection.tutor) document.querySelector('#qcard-0 [onclick*="openQuestionTutor"]')?.click();
+    };
+
+    function switchModule(modKey, target = 'menu') {
+      if (!window.hasStudyLibrary() || !canStudyModule(currentUserDoc, modKey)) return;
       ACTIVE_MODULE = modKey;
       updateModulePills();
       updateCounters();
-      navigateView('menu');
+      navigateView(target);
 
       if (canStudyModule(currentUserDoc, ACTIVE_MODULE) && typeof window.startIdlePdfPrefetch === 'function') {
         window.startIdlePdfPrefetch(modKey);
@@ -5816,10 +6119,15 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
     // 3. WORKSPACE VIEWS (SUBJECTS, DEPT HUB, EXAMS, MISTAKES, BOOKMARKS)
     // ====================================================================
     async function navigateView(viewName) {
+      if (!window.hasStudyLibrary()) return window.MB2Shell?.open('Subscription');
       const revision = ++navigationRevision;
       const requestedModule = ACTIVE_MODULE;
+
+      // Hide dashboard section if visible when navigating to any view
+      hideDashboardSection();
+
       if (viewName !== 'modules' && !canStudyModule(currentUserDoc, requestedModule)) return;
-      if (viewName !== 'modules' && viewName !== 'menu' && !await ensureVaultsDecrypted(requestedModule)) return;
+      if (viewName !== 'modules' && viewName !== 'menu' && !await ensureVaultsDecrypted(requestedModule, () => navigateView(viewName))) return;
       if (revision !== navigationRevision || requestedModule !== ACTIVE_MODULE) return;
       rememberScreen(viewName, () => navigateView(viewName));
       ACTIVE_QUESTIONS_LIST = [];
@@ -5922,7 +6230,6 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
     }
 
     function getExamsAndFolders(mod) {
-      ensureVaultsDecrypted();
       const exams = [];
       const doctors = [];
       const deptBooks = [];
@@ -6301,7 +6608,6 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
     // HUB 2: DEPARTMENT BOOKS HUB
     // ====================================================================
     function renderDeptHubView(ws, mod) {
-      ensureVaultsDecrypted();
       const data = getExamsAndFolders(mod);
       const allDeptQs = data.deptBooks.flatMap(b => b.questions);
       
@@ -6509,7 +6815,6 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
     // HUB 3: EXAMS & DOCTORS ARCHIVE
     // ====================================================================
     function renderExamsView(ws, mod) {
-      ensureVaultsDecrypted();
       const data = getExamsAndFolders(mod);
       const totalExamsCount = data.exams.reduce((acc, e) => acc + e.count, 0);
       const totalDoctorsCount = data.doctors.reduce((acc, d) => acc + d.count, 0);
@@ -6814,26 +7119,26 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
     }
 
     function getMistakes() {
-      try { return JSON.parse(localStorage.getItem(`medbank_mistakes_${ACTIVE_MODULE}`)) || {}; } catch(e) { return {}; }
+      try { return JSON.parse(localStorage.getItem(MB2Core.scoped(`medbank_mistakes_${ACTIVE_MODULE}`))) || {}; } catch(e) { return {}; }
     }
     function saveMistake(qId) {
       const m = getMistakes(); m[qId] = true;
-      localStorage.setItem(`medbank_mistakes_${ACTIVE_MODULE}`, JSON.stringify(m));
+      localStorage.setItem(MB2Core.scoped(`medbank_mistakes_${ACTIVE_MODULE}`), JSON.stringify(m));
       updateCounters();
     }
     function removeMistake(qId) {
       const m = getMistakes(); delete m[qId];
-      localStorage.setItem(`medbank_mistakes_${ACTIVE_MODULE}`, JSON.stringify(m));
+      localStorage.setItem(MB2Core.scoped(`medbank_mistakes_${ACTIVE_MODULE}`), JSON.stringify(m));
       updateCounters();
     }
 
     function getBookmarks() {
-      try { return JSON.parse(localStorage.getItem(`medbank_bookmarks_${ACTIVE_MODULE}`)) || {}; } catch(e) { return {}; }
+      try { return JSON.parse(localStorage.getItem(MB2Core.scoped(`medbank_bookmarks_${ACTIVE_MODULE}`))) || {}; } catch(e) { return {}; }
     }
     function toggleBookmark(qId) {
       const b = getBookmarks();
       if (b[qId]) delete b[qId]; else b[qId] = true;
-      localStorage.setItem(`medbank_bookmarks_${ACTIVE_MODULE}`, JSON.stringify(b));
+      localStorage.setItem(MB2Core.scoped(`medbank_bookmarks_${ACTIVE_MODULE}`), JSON.stringify(b));
       updateCounters();
     }
 
@@ -7084,29 +7389,400 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
       return selected.slice(0, targetCount);
     }
 
+    // ===== DASHBOARD HELPER FUNCTIONS =====
+
+    function getSessionResults() {
+      try {
+        const data = JSON.parse(localStorage.getItem(MB2Core.scoped(`medbank_session_${ACTIVE_MODULE}`)) || '{}');
+        return data.results || {};
+      } catch(e) { return {}; }
+    }
+
+    function loadStudyStats() {
+      const today = new Date().toISOString().split('T')[0];
+      try {
+        const data = JSON.parse(localStorage.getItem(MB2Core.scoped('medbank_study_stats')) || '{}');
+        const todayData = data[today] || { date: today, totalMinutes: 0, sessions: 0 };
+
+        // Calculate totals
+        const dates = Object.keys(data);
+        let totalMinutes = 0;
+        let monthMinutes = 0;
+        const thisMonth = new Date().toISOString().slice(0, 7);
+
+        dates.forEach(date => {
+          const mins = data[date].totalMinutes || 0;
+          totalMinutes += mins;
+          if (date.startsWith(thisMonth)) monthMinutes += mins;
+        });
+
+        const hours = Math.floor(totalMinutes / 60);
+        const mins = totalMinutes % 60;
+        const monthHours = Math.floor(monthMinutes / 60);
+
+        return { totalHours: hours, totalMinutes: mins, monthMinutes, monthHours, todayMinutes: todayData.totalMinutes };
+      } catch(e) { return { totalHours: 0, totalMinutes: 0, monthMinutes: 0, monthHours: 0 }; }
+    }
+
+    function getLastSessionInfo() {
+      try {
+        const activeModule = ACTIVE_MODULE;
+        const mod = MODULES_DB[activeModule] || { questions: [], written: [] };
+        const totalQ = mod.questions.length + mod.written.length;
+
+        const sessionData = JSON.parse(localStorage.getItem(MB2Core.scoped(`medbank_session_${activeModule}`)) || '{}');
+        const lastSessionId = sessionData.lastSession;
+
+        if (!lastSessionId) {
+          return { active: false, moduleName: activeModule === 'cvs' ? 'القلب والأوعية الدموية' : 'الكلى', questionNum: 0, totalQuestions: totalQ, duration: '0m 0s', moduleId: activeModule };
+        }
+
+        const lastSession = JSON.parse(localStorage.getItem(MB2Core.scoped(`medbank_session_${lastSessionId}`)) || '{}');
+        const currentTime = Date.now();
+        const sessionAge = currentTime - (lastSession.startTime || currentTime);
+        const thirtyMins = 30 * 60 * 1000;
+
+        // Session is active if less than 30 mins old
+        if (sessionAge > thirtyMins || !lastSession.questionId) {
+          return { active: false, moduleName: activeModule === 'cvs' ? 'القلب والأوعية الدموية' : 'الكلى', questionNum: 0, totalQuestions: totalQ, duration: '0m 0s', moduleId: activeModule };
+        }
+
+        const questionNum = lastSession.questionNum || 1;
+        const durationMins = Math.floor(sessionAge / 60000);
+        const durationSecs = Math.floor((sessionAge % 60000) / 1000);
+        const duration = `${durationMins}m ${durationSecs}s`;
+
+        return {
+          active: true,
+          moduleName: activeModule === 'cvs' ? 'القلب والأوعية الدموية' : 'الكلى',
+          moduleId: activeModule,
+          questionNum,
+          totalQuestions: Math.min(lastSession.totalQuestions || totalQ, totalQ),
+          duration,
+          startTime: lastSession.startTime
+        };
+      } catch(e) {
+        return { active: false, moduleName: ACTIVE_MODULE === 'cvs' ? 'القلب والأوعية الدموية' : 'الكلى', questionNum: 0, totalQuestions: 0, duration: '0m 0s' };
+      }
+    }
+
+    function getTodayTaskCount() {
+      try {
+        const exams = JSON.parse(localStorage.getItem(MB2Core.scoped('medbank_exams_scheduled')) || '{}');
+        const today = new Date().toISOString().split('T')[0];
+        let count = 0;
+
+        Object.values(exams).forEach(exam => {
+          if (exam.scheduled && exam.scheduled.startsWith(today)) {
+            count++;
+          }
+        });
+
+        // Check for pending mistakes to review today
+        const mistakes = Object.keys(getMistakes()).length;
+        const bookmarks = Object.keys(getBookmarks()).length;
+
+        // Add mistakes and bookmarks as tasks
+        if (mistakes > 0) count += 1;
+        if (bookmarks > 0) count += 1;
+
+        return count;
+      } catch(e) { return 0; }
+    }
+
+    function getNextExamCountdown() {
+      try {
+        const activeModule = ACTIVE_MODULE;
+        const mod = MODULES_DB[activeModule] || { questions: [], written: [] };
+        const totalQ = mod.questions.length + mod.written.length;
+
+        const examsData = JSON.parse(localStorage.getItem(MB2Core.scoped('medbank_exams_scheduled')) || '{}');
+        const today = new Date().toISOString().split('T')[0];
+        const now = Date.now();
+
+        let nextExam = null;
+
+        Object.entries(examsData).forEach(([examId, exam]) => {
+          if (exam.scheduled && !exam.completed) {
+            const examDate = new Date(exam.scheduled);
+            if (examDate >= new Date(today + 'T00:00:00')) {
+              if (!nextExam || examDate < nextExam.date) {
+                nextExam = { id: examId, date: examDate, timeLeft: examDate - now, label: exam.label || 'امتحان قادم' };
+              }
+            }
+          }
+        });
+
+        if (!nextExam) {
+          return { exists: false, timeLeft: '', label: '' };
+        }
+
+        const timeLeft = nextExam.timeLeft;
+        if (timeLeft <= 0) {
+          return { exists: false, timeLeft: '', label: '' };
+        }
+
+        const hours = Math.floor(timeLeft / (1000 * 60 * 60));
+        const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+
+        let timeLeftStr = '';
+        if (hours > 0) timeLeftStr += `${hours}h `;
+        timeLeftStr += `${minutes}m ${seconds}s`;
+
+        return { exists: true, timeLeft: timeLeftStr, timeLeftMs: timeLeft, label: nextExam.label, timerId: null };
+      } catch(e) {
+        return { exists: false, timeLeft: '', label: '' };
+      }
+    }
+
+    function startExamCountdownTimer(initialTime, containerEl) {
+      if (window.examCountdownInterval) {
+        clearInterval(window.examCountdownInterval);
+      }
+
+      let remaining = initialTime;
+      const el = containerEl;
+
+      const update = () => {
+        const hours = Math.floor(remaining / (1000 * 60 * 60));
+        const minutes = Math.floor((remaining % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((remaining % (1000 * 60)) / 1000);
+
+        let timeStr = '';
+        if (hours > 0) timeStr += `${hours}h `;
+        timeStr += `${minutes}m ${seconds}s`;
+
+        if (el) el.textContent = timeStr;
+
+        if (remaining <= 0) {
+          clearInterval(window.examCountdownInterval);
+          window.examCountdownInterval = null;
+          return;
+        }
+        remaining -= 1000;
+      };
+
+      update();
+      window.examCountdownInterval = setInterval(update, 1000);
+    }
+
+    function getQuickLinks() {
+      try {
+        const activeModule = ACTIVE_MODULE;
+        const mod = MODULES_DB[activeModule] || { questions: [], written: [] };
+
+        const links = [
+          { label: 'الأسئلة', icon: '📋', action: "navigateView('subjects')" },
+          { label: 'الامتحانات', icon: '📝', action: "navigateView('exams')" },
+          { label: 'الأخطاء', icon: '❌', action: "navigateView('mistakes')" },
+          { label: 'المفضلة', icon: '⭐', action: "navigateView('bookmarks')" },
+          { label: 'الإحصائيات', icon: '📊', action: "navigateView('stats')" },
+          { label: 'المقالي والحالات', icon: '🧪', action: "navigateView('written')" }
+        ];
+
+        return links;
+      } catch(e) {
+        return [];
+      }
+    }
+
+    function resumeLastSession() {
+      try {
+        const sessionInfo = getLastSessionInfo();
+        if (sessionInfo.active && sessionInfo.startTime) {
+          const sessionId = `session_${Date.now()}`;
+          const sessionData = {
+            sessionId,
+            startTime: sessionInfo.startTime,
+            questionNum: sessionInfo.questionNum,
+            totalQuestions: sessionInfo.totalQuestions
+          };
+
+          localStorage.setItem(MB2Core.scoped(`medbank_session_${ACTIVE_MODULE}_resume`), JSON.stringify(sessionData));
+
+          alert(`سيتم استئناف الجلسة من السؤال ${sessionInfo.questionNum}`);
+        } else {
+          alert('لا توجد جلسة دراسة نشطة لاستئنافها.');
+        }
+      } catch(e) {
+        console.error('Error resuming session:', e);
+      }
+    }
+
+    // Expose resumeLastSession globally for button clicks
+    window.resumeLastSession = resumeLastSession;
+
     function renderStatsView(ws, mod) {
       const mistakes = Object.keys(getMistakes()).length;
       const bmarks = Object.keys(getBookmarks()).length;
-      ws.innerHTML = `
-        <h2 style="font-size: 20px; font-weight: 800; color: #5ba3c0; margin-bottom: 20px;">📊 إحصائيات الأداء</h2>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin-bottom: 24px;">
-          <div style="background: var(--surface); padding: 18px; border-radius: 12px; text-align: center; border: 1px solid var(--border);">
-            <div style="font-size: 12px; color: var(--text-muted);">إجمالي الأسئلة بالموديول</div>
-            <div style="font-size: 24px; font-weight: 800; color: #5ba3c0; margin-top: 4px;">${mod.questions.length + mod.written.length}</div>
-          </div>
-          <div style="background: var(--surface); padding: 18px; border-radius: 12px; text-align: center; border: 1px solid var(--border);">
-            <div style="font-size: 12px; color: var(--text-muted);">الأسئلة في بنك الأخطاء</div>
-            <div style="font-size: 24px; font-weight: 800; color: #d06878; margin-top: 4px;">${mistakes}</div>
-          </div>
-          <div style="background: var(--surface); padding: 18px; border-radius: 12px; text-align: center; border: 1px solid var(--border);">
-            <div style="font-size: 12px; color: var(--text-muted);">الأسئلة في المفضلة</div>
-            <div style="font-size: 24px; font-weight: 800; color: #d4a84a; margin-top: 4px;">${bmarks}</div>
-          </div>
-        </div>
-      `;
-    }
 
-    // ====================================================================
+      // Calculate module progress and accuracy
+      const answeredQuestionIds = new Set();
+      const correctCounts = {};
+      Object.keys(getSessionResults() || {}).forEach((qId, idx) => {
+        answeredQuestionIds.add(qId);
+        if (!correctCounts[qId]) correctCounts[qId] = 0;
+        correctCounts[qId] = (correctCounts[qId] || 0) + 1;
+      });
+
+      const totalQ = mod.questions.length + mod.written.length;
+      const answeredCount = answeredQuestionIds.size;
+      const progressPercent = totalQ > 0 ? Math.round((answeredCount / totalQ) * 100) : 0;
+
+      // Calculate accuracy (attempts vs correct)
+      let totalAttempts = 0;
+      let totalCorrect = 0;
+      const sessionResults = getSessionResults() || {};
+      Object.entries(sessionResults).forEach(([qId, result]) => {
+        totalAttempts++;
+        if (result && result.correct) totalCorrect++;
+      });
+      const accuracyPercent = totalAttempts > 0 ? Math.round((totalCorrect / totalAttempts) * 100) : 0;
+
+      // Study hours from localStorage
+      const studyStats = loadStudyStats();
+
+      // Get last session info
+      const lastSession = getLastSessionInfo();
+
+      // Get exam countdown (if any scheduled exams)
+      const examCountdown = getNextExamCountdown();
+
+      // Get quick links (recently accessed)
+      const quickLinks = getQuickLinks();
+
+      ws.innerHTML = `
+        <div style="margin-bottom: 16px;">
+          <h3 style="font-size: 18px; font-weight: 800; color: #5ba3c0; margin-bottom: 12px;">📊 لوحة التحكم السريعة</h3>
+
+          <!-- Dashboard Cards Row 1 -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-bottom: 20px;">
+            <!-- Today's Tasks -->
+            <div style="background: var(--surface); padding: 18px; border-radius: 12px; border: 1px solid var(--border);">
+              <div style="font-size: 12px; color: var(--text-muted); margin-bottom: 6px;">📅 مهام اليوم</div>
+              <div style="font-size: 20px; font-weight: 700; color: #5ba3c0; margin-bottom: 8px;">${getTodayTaskCount()} مهمة</div>
+              <div style="font-size: 11px; color: var(--text-muted);">امتحانات مؤجلة • مراجعة محاضرات</div>
+            </div>
+
+            <!-- Exam Countdown -->
+            <div style="background: var(--surface); padding: 18px; border-radius: 12px; border: 1px solid var(--border);">
+              <div style="font-size: 12px; color: var(--text-muted); margin-bottom: 6px;">⏰ عد التنبيهات</div>
+              ${examCountdown.exists ? `<div class="font-size-18px exam-countdown-value" style="font-size: 18px; font-weight: 700; color: #d4a84a; margin-bottom: 4px;">${examCountdown.timeLeft}</div>` : '<div style="font-size: 16px; font-weight: 700; color: var(--text-muted);">لا توجد امتحانات مؤجلة</div>'}
+              <div style="font-size: 11px; color: var(--text-muted);">${examCountdown.label}</div>
+            </div>
+
+            <!-- Study Hours -->
+            <div style="background: var(--surface); padding: 18px; border-radius: 12px; border: 1px solid var(--border);">
+              <div style="font-size: 12px; color: var(--text-muted); margin-bottom: 6px;">⏱️ ساعات الدراسة</div>
+              <div style="font-size: 20px; font-weight: 700; color: #2d9a6f; margin-bottom: 8px;">${studyStats.totalHours}h ${studyStats.totalMinutes}m</div>
+              <div style="font-size: 11px; color: var(--text-muted);">هذا الشهر: ${studyStats.monthHours}h</div>
+            </div>
+
+            <!-- Accuracy -->
+            <div style="background: var(--surface); padding: 18px; border-radius: 12px; border: 1px solid var(--border);">
+              <div style="font-size: 12px; color: var(--text-muted); margin-bottom: 6px;">🎯 الدقة</div>
+              <div style="font-size: 20px; font-weight: 700; color: ${accuracyPercent >= 80 ? '#2d9a6f' : accuracyPercent >= 60 ? '#5ba3c0' : '#d06878'}; margin-bottom: 8px;">${accuracyPercent}%</div>
+              <div style="font-size: 11px; color: var(--text-muted);">من ${totalAttempts} سؤال</div>
+            </div>
+          </div>
+
+          <!-- Continue Studying Section -->
+          <div style="background: var(--surface); padding: 16px; border-radius: 12px; border: 1px solid var(--border); margin-bottom: 20px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+              <h4 style="font-size: 15px; font-weight: 700; color: #5ba3c0; margin: 0;">▶️ استمر بالدراسة</h4>
+              ${lastSession.active ? `<button class="btn btn-secondary" style="font-size: 12px; padding: 6px 12px;" onclick="resumeLastSession()">▶️ استمر الآن</button>` : ''}
+            </div>
+            ${lastSession.active ? `
+              <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
+                <div style="background: rgba(91, 163, 192, 0.1); border: 1px solid #5ba3c0; border-radius: 10px; padding: 10px 12px; flex: 1; min-width: 150px;">
+                  <div style="font-size: 11px; color: var(--text-muted);">الموديул</div>
+                  <div style="font-size: 14px; font-weight: 700; color: #5ba3c0;">${lastSession.moduleName}</div>
+                </div>
+                <div style="background: rgba(45, 154, 111, 0.1); border: 1px solid #2d9a6f; border-radius: 10px; padding: 10px 12px; flex: 1; min-width: 150px;">
+                  <div style="font-size: 11px; color: var(--text-muted);">السؤال الحالي</div>
+                  <div style="font-size: 14px; font-weight: 700; color: #2d9a6f;">رقم ${lastSession.questionNum} من ${lastSession.totalQuestions}</div>
+                </div>
+                <div style="background: rgba(212, 168, 74, 0.1); border: 1px solid #d4a84a; border-radius: 10px; padding: 10px 12px; flex: 1; min-width: 150px;">
+                  <div style="font-size: 11px; color: var(--text-muted);">الوقت المستغرف</div>
+                  <div style="font-size: 14px; font-weight: 700; color: #d4a84a;">${lastSession.duration}</div>
+                </div>
+              </div>
+            ` : `
+              <div style="text-align: center; padding: 20px; color: var(--text-muted);">
+                لا توجد جلسة دراسة نشطة. ابدأ جلسة جديدة من القائمة الرئيسية.
+              </div>
+            `}
+          </div>
+
+          <!-- Module Progress Section -->
+          <div style="margin-bottom: 20px;">
+            <h4 style="font-size: 16px; font-weight: 800; color: var(--text); margin-bottom: 12px;">📈 تقدم الموديول</h4>
+            <div style="background: var(--surface); padding: 16px; border-radius: 12px; border: 1px solid var(--border);">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                <span style="font-size: 14px; color: var(--text);">${ACTIVE_MODULE === 'cvs' ? 'القلب والأوعية الدموية (CVS)' : 'الكلى (Renal)'}</span>
+                <span style="font-size: 14px; font-weight: 700; color: #5ba3c0;">${progressPercent}%</span>
+              </div>
+              <div style="background: var(--border); border-radius: 8px; height: 12px; overflow: hidden;">
+                <div style="height: 100%; width: ${progressPercent}%; background: linear-gradient(90deg, #5ba3c0 0%, #2d9a6f 100%); border-radius: 8px;"></div>
+              </div>
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin-top: 12px; font-size: 12px;">
+                <div style="text-align: center;">
+                  <span style="color: var(--text-muted);">الإجمالي</span>
+                  <div style="font-weight: 700; color: var(--text);">${totalQ}</div>
+                </div>
+                <div style="text-align: center;">
+                  <span style="color: var(--text-muted);">تم الإجابة عليها</span>
+                  <div style="font-weight: 700; color: #5ba3c0;">${answeredCount}</div>
+                </div>
+                <div style="text-align: center;">
+                  <span style="color: var(--text-muted);">الأخطاء</span>
+                  <div style="font-weight: 700; color: #d06878;">${mistakes}</div>
+                </div>
+                <div style="text-align: center;">
+                  <span style="color: var(--text-muted);">المفضلة</span>
+                  <div style="font-weight: 700; color: #d4a84a;">${bmarks}</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Performance Stats Grid -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin-bottom: 24px;">
+            <div style="background: var(--surface); padding: 18px; border-radius: 12px; text-align: center; border: 1px solid var(--border);">
+              <div style="font-size: 12px; color: var(--text-muted);">إجمالي الأسئلة بالموديول</div>
+              <div style="font-size: 24px; font-weight: 800; color: #5ba3c0; margin-top: 4px;">${mod.questions.length + mod.written.length}</div>
+            </div>
+            <div style="background: var(--surface); padding: 18px; border-radius: 12px; text-align: center; border: 1px solid var(--border);">
+              <div style="font-size: 12px; color: var(--text-muted);">الأسئلة في بنك الأخطاء</div>
+              <div style="font-size: 24px; font-weight: 800; color: #d06878; margin-top: 4px;">${mistakes}</div>
+            </div>
+            <div style="background: var(--surface); padding: 18px; border-radius: 12px; text-align: center; border: 1px solid var(--border);">
+              <div style="font-size: 12px; color: var(--text-muted);">الأسئلة في المفضلة</div>
+              <div style="font-size: 24px; font-weight: 800; color: #d4a84a; margin-top: 4px;">${bmarks}</div>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <h4 style="font-size: 16px; font-weight: 800; color: var(--text); margin-bottom: 12px;">🔗 الروابط السريعة</h4>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px;">
+            ${quickLinks.map(link => `
+              <button onclick="${link.action}" style="width: 100%; padding: 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); font-size: 13px; font-weight: 600; color: var(--text); transition: all 0.2s; display: flex; align-items: center; justify-content: center; gap: 8px;">
+                <span style="font-size: 14px;">${link.icon}</span>
+                <span>${link.label}</span>
+              </button>
+            `).join('')}
+          </div>
+        `;
+
+      // Start countdown timer if exam exists
+      if (examCountdown.exists) {
+        const timeLeftEl = ws.querySelector('.exam-countdown-value');
+        if (timeLeftEl) {
+          startExamCountdownTimer(examCountdown.timeLeftMs, timeLeftEl);
+        }
+      }
+    }
     // 4. QUESTION SOLVING SESSION ENGINE (MCQ + WRITTEN + EXAM TIMER)
     // ====================================================================
 // ====================================================================
@@ -7133,7 +7809,7 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
       return s.includes('دكاترة') || s.includes('ركز') || s.includes('فوزي') || s.includes('المرشدي') || s.includes('الوكيل') || s.includes('النمر') || s.includes('كريم') || s.includes('مجمع') || s.includes('repeated') || s.includes('tahseen') || s.includes('هام');
     }
     function getQuestionSourceDisplay(q) {
-      if (!q) return '📘 كتاب القسم 2026';
+      if (!q || !(q.source || q.examName || q.sourceType || q.isDept || q.isPast)) return 'سؤال تدريبي';
       if (isDoctorFocusQuestion(q) && !isDeptQuestion(q) && !isPastQuestion(q)) {
         return '⭐ أسئلة ركز عليها الدكتور بالمحاضرة';
       }
@@ -7401,12 +8077,13 @@ window.closeComingSoonBookModal = function closeComingSoonBookModal() {
 
       // Questions Container (Always clean at top when active)
       html += `<div id="questions-container" style="display: ${questionsList.length > 0 ? 'block' : 'none'};">`;
-      if (customExam) html += questionCardHtml(questionsList[0], 0, questionsList);
+      if (customExam && questionsList.length) html += questionCardHtml(questionsList[0], 0, questionsList);
       else questionsList.forEach((q, idx) => { html += questionCardHtml(q, idx, questionsList); });
       html += `</div>`;
       ws.innerHTML = html;
 
-      renderQuestionNavBar(questionsList);
+      if (questionsList.length) renderQuestionNavBar(questionsList);
+      else if (writtenList.length) switchSessionMode('written');
     }
 
     function questionCardHtml(q, idx, questionsList) {
@@ -7586,7 +8263,7 @@ function getFlashcardStorageKey() {
 // Save Flashcard State to localStorage
 function saveFlashcardState() {
   try {
-    const key = getFlashcardStateKey();
+    const key = getFlashcardStorageKey();
     const stateToSave = {
       cards: FLASHCARD_STATE.cards.map(c => ({
         question: c.question,
@@ -8043,6 +8720,7 @@ function handleLessonAnswer(btn, qId, chosenOptIdx) {
     expl.style.display = 'block';
   }
 
+  MB2Core.recordAnswer(isCorrect);
   // Track mistake
   if (!isCorrect) saveMistake(q.id);
   else removeMistake(q.id);
@@ -8293,6 +8971,9 @@ function handleLessonAnswer(btn, qId, chosenOptIdx) {
     }
 
     function handleAnswer(qIdx, chosenOptIdx, restoring = false) {
+      const question = ACTIVE_QUESTIONS_LIST[qIdx];
+      if (!question || !Number.isInteger(chosenOptIdx) || chosenOptIdx < 0 || chosenOptIdx >= question.options.length) return;
+      if (!restoring && document.getElementById(`qcard-${qIdx}`)?.dataset.chosenOption != null) return;
       if (customAnswers && !restoring) {
         if (customAnswers.has(qIdx)) return;
         customAnswers.set(qIdx, chosenOptIdx);
@@ -8322,6 +9003,7 @@ function handleLessonAnswer(btn, qId, chosenOptIdx) {
       if (expl) expl.classList.add('visible');
 
       if (restoring) return;
+      MB2Core.recordAnswer(isCorrect);
       if (isCorrect) removeMistake(q.id);
       else saveMistake(q.id);
 
@@ -8332,8 +9014,9 @@ function handleLessonAnswer(btn, qId, chosenOptIdx) {
     function startExamTimer() {
       if (EXAM_TIMER) clearInterval(EXAM_TIMER);
       updateTimerDisplay();
+      const deadline = Date.now() + EXAM_REMAINING_SECS * 1000;
       EXAM_TIMER = setInterval(() => {
-        EXAM_REMAINING_SECS--;
+        EXAM_REMAINING_SECS = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
         updateTimerDisplay();
         if (EXAM_REMAINING_SECS <= 0) {
           clearInterval(EXAM_TIMER);
@@ -8361,6 +9044,9 @@ function handleLessonAnswer(btn, qId, chosenOptIdx) {
         if (pill && pill.classList.contains('correct')) correct++;
       });
       const total = ACTIVE_QUESTIONS_LIST.length;
+      if (!total) return;
+      MB2Core.recordResult(ACTIVE_MODULE, correct, total).catch(() =>
+        alert('تعذّر حفظ النتيجة في حسابك. درجتك المعروضة لم تتغير.'));
       alert(`🎉 تم تسليم الامتحان بنجاح!\n\nدرجتك: ${correct} من ${total} (${Math.round((correct/total)*100)}%)`);
       EXAM_TIMER = null;
       studentBack();
@@ -8375,6 +9061,9 @@ function handleLessonAnswer(btn, qId, chosenOptIdx) {
       document.body.classList.toggle('light-mode');
       document.documentElement.classList.toggle('light-mode');
       const isLight = document.body.classList.contains('light-mode');
+      if (currentUser && currentUserDoc && window.MB2Core) {
+        MB2Core.savePrefs({theme:isLight ? 'light' : 'dark'});
+      }
       try {
         localStorage.setItem('medbank_theme', isLight ? 'light' : 'dark');
       } catch (e) {}
@@ -8418,7 +9107,10 @@ function handleLessonAnswer(btn, qId, chosenOptIdx) {
 
       // Windows Keyboard Shortcuts (Speed Study Hotkeys)
       window.addEventListener('keydown', (e) => {
-        if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+        if (e.defaultPrevented || e.repeat || e.isComposing || e.ctrlKey || e.altKey || e.metaKey ||
+            e.target?.isContentEditable || e.target?.closest?.('input,textarea,select,[role="textbox"],[role="dialog"]') ||
+            document.querySelector('#mb2-shell.mb2-open, dialog[open]')) return;
+        if ([' ', 'Enter'].includes(e.key) && e.target?.closest?.('button,a')) return;
 
         const qContainer = document.getElementById('questions-container');
         const isInSession = qContainer && qContainer.style.display !== 'none' && (typeof ACTIVE_QUESTIONS_LIST !== 'undefined') && ACTIVE_QUESTIONS_LIST && ACTIVE_QUESTIONS_LIST.length > 0;
@@ -8428,7 +9120,7 @@ function handleLessonAnswer(btn, qId, chosenOptIdx) {
           let chosenOpt = -1;
           if (e.key >= '1' && e.key <= '9') {
             chosenOpt = parseInt(e.key, 10) - 1;
-          } else if (e.key.toUpperCase() >= 'A' && e.key.toUpperCase() <= 'D') {
+          } else if (/^[a-d]$/i.test(e.key)) {
             chosenOpt = e.key.toUpperCase().charCodeAt(0) - 65;
           }
 
@@ -8440,10 +9132,10 @@ function handleLessonAnswer(btn, qId, chosenOptIdx) {
           } else if (e.key === ' ' || e.key === 'Enter') {
             e.preventDefault();
             revealAnswer(CURRENT_Q_INDEX);
-          } else if (e.key === 'ArrowRight' || e.key.toLowerCase() === 'd') {
+          } else if (e.key === 'ArrowRight') {
             e.preventDefault();
             nextQuestion();
-          } else if (e.key === 'ArrowLeft' || e.key.toLowerCase() === 'a') {
+          } else if (e.key === 'ArrowLeft') {
             e.preventDefault();
             prevQuestion();
           } else if (e.key.toLowerCase() === 'f') {
@@ -8574,65 +9266,50 @@ function handleLessonAnswer(btn, qId, chosenOptIdx) {
       }
     }
 
-    // ⚡ LIVE AUTO-UPDATE SENTINEL: Instantly checks for new deployments on focus and periodically
+    let lastReleaseCheck = 0;
+    async function checkStudyRelease() {
+      if(location.protocol==='file:') throw Error('Offline');
+      const response = await fetch('/sw.js?release='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(10000)});
+      if (!response.ok) throw Error('Update check failed');
+      const version = (await response.text()).match(/const CACHE_NAME = '(medbank-pro-v[0-9.]+)'/)?.[1];
+      if (!version) throw Error('Release missing');
+      if (version === BUILD_ID) return false;
+      if (!document.getElementById('study-update-ready')) {
+        const button = document.createElement('button');
+        button.id='study-update-ready';
+        button.className='mb2-btn primary';
+        button.textContent='تحديث المنصة · '+version.replace('medbank-pro-','');
+        button.onclick=()=>forceAppUpdate(version);
+        document.body.appendChild(button);
+      }
+      return true;
+    }
     function triggerBackgroundUpdateCheck() {
-      if ('serviceWorker' in navigator) {
-        navigator.serviceWorker.getRegistration().then(reg => {
-          if (reg) reg.update();
-        }).catch(() => {});
-      }
+      if (document.hidden || location.protocol==='file:' || Date.now()-lastReleaseCheck<60000) return;
+      lastReleaseCheck=Date.now();
+      checkStudyRelease().catch(()=>{});
+      navigator.serviceWorker?.getRegistration().then(reg=>reg?.update()).catch(()=>{});
     }
+    window.addEventListener('focus',triggerBackgroundUpdateCheck);
+    document.addEventListener('visibilitychange',triggerBackgroundUpdateCheck);
+    setInterval(triggerBackgroundUpdateCheck,10*60*1000);
 
-    window.addEventListener('focus', triggerBackgroundUpdateCheck);
-    document.addEventListener('visibilitychange', () => {
-      if (document.visibilityState === 'visible') triggerBackgroundUpdateCheck();
-    });
-    setInterval(triggerBackgroundUpdateCheck, 10 * 60 * 1000);
-
-    if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.addEventListener('controllerchange', () => {
-        console.log('⚡ [Live Update] New update arrived and activated successfully!');
-      });
-    }
-
-    async function forceAppUpdate() {
-      try {
-        if ('serviceWorker' in navigator) {
-          const regs = await navigator.serviceWorker.getRegistrations();
-          for (let reg of regs) {
-            await reg.unregister();
-          }
-        }
-        if ('caches' in window) {
-          const keys = await caches.keys();
-          for (let k of keys) {
-            await caches.delete(k);
-          }
-        }
-        localStorage.removeItem('app_build_version');
-        localStorage.removeItem('medbank_app_version');
-        alert('تم تحديث المنصة بنجاح! سيتم إعادة تحميل أحدث إصدار الآن 🚀');
-        window.location.reload(true);
-      } catch(e) {
-        window.location.reload(true);
+    function forceAppUpdate(version) {
+      if (EXAM_TIMER || (ACTIVE_QUESTIONS_LIST.length && !document.querySelector('#mb2-shell.mb2-open'))) {
+        alert('ارجع للقائمة بعد إنهاء جلسة الأسئلة ثم حدّث المنصة.');
+        return;
       }
+      if (!confirm('حفظت شغلك؟ هنفتح الإصدار الجديد من غير مسح بيانات حسابك.')) return;
+      const url=new URL(location.href);
+      url.searchParams.set('release',version || Date.now());
+      location.replace(url.href);
     }
 
     // Clean, stable Service Worker Registration (Zero reload loop, zero flicker)
-    if ('serviceWorker' in navigator) {
+    if (location.protocol !== 'file:' && 'serviceWorker' in navigator) {
       window.addEventListener('load', () => {
-        const hadController = Boolean(navigator.serviceWorker.controller);
-        navigator.serviceWorker.register('./sw.js?v=60.4').then(reg => {
-          console.log('[SW] ServiceWorker active and registered successfully.');
-          let refreshing = false;
-          navigator.serviceWorker.addEventListener('controllerchange', () => {
-            if (hadController && !refreshing) {
-              refreshing = true;
-              console.log('[SW] New version activated, reloading seamlessly...');
-              window.location.reload();
-            }
-          });
-        }).catch(err => {
+        // Apply new assets on the next navigation without interrupting sign-in.
+        navigator.serviceWorker.register('./sw.js?v=60.19', {updateViaCache:'none'}).catch(err => {
           console.warn('SW registration info:', err);
         });
       });
@@ -8710,7 +9387,7 @@ function openQuestionNotesModal(qid, idx) {
   // Load saved text
   const ta = document.getElementById('qnotes-textarea');
   if (ta) {
-    const savedText = localStorage.getItem(`medbank_qnote_${qid}`) || '';
+    const savedText = localStorage.getItem(MB2Core.scoped(`medbank_qnote_${qid}`)) || '';
     ta.value = savedText;
   }
 
@@ -8753,9 +9430,9 @@ function saveQuestionTextNote() {
   const val = ta ? ta.value.trim() : '';
   try {
     if (val) {
-      localStorage.setItem(`medbank_qnote_${ACTIVE_QNOTE_ID}`, val);
+      localStorage.setItem(MB2Core.scoped(`medbank_qnote_${ACTIVE_QNOTE_ID}`), val);
     } else {
-      localStorage.removeItem(`medbank_qnote_${ACTIVE_QNOTE_ID}`);
+      localStorage.removeItem(MB2Core.scoped(`medbank_qnote_${ACTIVE_QNOTE_ID}`));
     }
     const status = document.getElementById('qnotes-save-status');
     if (status) {
@@ -8780,7 +9457,7 @@ function initQDrawCanvas() {
 
   // load saved drawing
   if (ACTIVE_QNOTE_ID) {
-    const savedData = localStorage.getItem(`medbank_qdraw_${ACTIVE_QNOTE_ID}`);
+    const savedData = localStorage.getItem(MB2Core.scoped(`medbank_qdraw_${ACTIVE_QNOTE_ID}`));
     if (savedData) {
       const img = new Image();
       img.onload = () => { qdrawCtx.drawImage(img, 0, 0); };
@@ -8831,7 +9508,7 @@ function clearQWhiteboard() {
   if (!qdrawCanvas || !qdrawCtx) return;
   qdrawCtx.clearRect(0, 0, qdrawCanvas.width, qdrawCanvas.height);
   if (ACTIVE_QNOTE_ID) {
-    localStorage.removeItem(`medbank_qdraw_${ACTIVE_QNOTE_ID}`);
+    localStorage.removeItem(MB2Core.scoped(`medbank_qdraw_${ACTIVE_QNOTE_ID}`));
   }
 }
 
@@ -8839,7 +9516,7 @@ function saveQuestionDrawing(silent = false) {
   if (!qdrawCanvas || !ACTIVE_QNOTE_ID) return;
   try {
     const dataUrl = qdrawCanvas.toDataURL('image/png');
-    localStorage.setItem(`medbank_qdraw_${ACTIVE_QNOTE_ID}`, dataUrl);
+    localStorage.setItem(MB2Core.scoped(`medbank_qdraw_${ACTIVE_QNOTE_ID}`), dataUrl);
     if (!silent) {
       const status = document.getElementById('qdraw-save-status');
       if (status) {
