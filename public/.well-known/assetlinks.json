@@ -1,8 +1,26 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "pro.medbank.elshafey",
-        "sha256_cert_fingerprints": ["DF:CB:E4:C9:88:52:6C:EF:84:B1:17:EF:CD:18:1F:56:8B:82:44:34:4F:85:DA:0A:0C:BB:94:D3:55:B4:3A:D6"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "pro.medbank.elshafey",
+      "sha256_cert_fingerprints": [
+        "DF:CB:E4:C9:88:52:6C:EF:84:B1:17:EF:CD:18:1F:56:8B:82:44:34:4F:85:DA:0A:0C:BB:94:D3:55:B4:3A:D6"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "dev.pages.medbank_pro.app",
+      "sha256_cert_fingerprints": [
+        "02:21:54:D1:E3:7F:B2:96:BB:5C:A3:00:03:25:50:FB:14:94:22:F3:17:BA:86:53:53:E2:C0:D8:BD:1A:08:27"
+      ]
+    }
+  }
+]
