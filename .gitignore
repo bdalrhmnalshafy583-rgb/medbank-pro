@@ -6,3 +6,4 @@
 .bank-*.tmp
 *.log
 .DS_Store
+/tests/student-preview.local.html

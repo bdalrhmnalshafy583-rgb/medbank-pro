@@ -18,17 +18,17 @@ match /question_threads/{thread}/messages/{message} {
     && request.resource.data.created == request.time;
   allow delete: if request.auth != null && resource.data.author == request.auth.uid;
 }
-    
+
     function isAuthenticated() {
       return request.auth != null;
     }
-    
+
     function isAdmin() {
-      return isAuthenticated() && 
+      return isAuthenticated() &&
         ((request.auth.token.get('email', '') == 'bdalrhmnalshafy583@gmail.com' &&
           request.auth.token.get('email_verified', false)) || request.auth.token.get('admin', false) == true);
     }
-    
+
     function isOwner(userId) {
       return isAuthenticated() && request.auth.uid == userId;
     }
@@ -70,7 +70,7 @@ match /question_threads/{thread}/messages/{message} {
     match /users/{userId} {
       // Students can only read their own profile; Admin can read all
       allow read: if isOwner(userId) || isAdmin();
-      
+
       // Student can create their initial profile ONLY with status == 'pending'
       allow create: if isAdmin() || (isOwner(userId) && request.resource.data.status == 'pending' &&
         request.resource.data.keys().hasOnly(['uid','email','displayName','whatsapp','photoURL','status',
@@ -80,7 +80,7 @@ match /question_threads/{thread}/messages/{message} {
         validDevices({}, request.resource.data, 1));
       allow update: if isOwner(userId) && request.resource.data.diff(resource.data).affectedKeys().hasAny(['redeemedCode'])
         && validRedemption(userId);
-      
+
       // Student can update their profile (e.g. lastLogin, devices within strict limit)
       // Enforces:
       // 1. Status cannot be modified by student (cannot elevate to 'active')
@@ -123,12 +123,12 @@ match /question_threads/{thread}/messages/{message} {
       // Only Admin can delete users
       allow delete: if isAdmin();
     }
-    
+
     match /live_questions/{questionId} {
       allow read: if isAuthenticated();
       allow write: if isAdmin();
     }
-    
+
     match /curriculum_overrides/{overrideId} {
       allow read: if isAuthenticated();
       allow write: if isAdmin();
@@ -143,7 +143,7 @@ match /question_threads/{thread}/messages/{message} {
       // Admin has full control (create, update, delete, list all)
       allow write: if isAdmin();
       allow list: if isAdmin();
-      
+
       // Authenticated users can ONLY fetch/verify a single specific code document by its exact codeId
       // Collection listing / harvesting of unused codes is strictly blocked
       allow get: if isAdmin() || (isAuthenticated() && resource.data.isUsed == false);
@@ -153,6 +153,114 @@ match /question_threads/{thread}/messages/{message} {
       allow write: if isAdmin();
       allow list: if isAdmin();
       allow get: if isAdmin();
+    }
+
+    match /users/{uid}/settings/{key} {
+      allow read: if isOwner(uid);
+      allow create: if isOwner(uid) && key == 'roomGroup' &&
+        request.resource.data.keys().hasOnly(['group']) && request.resource.data.group in ['men','women'];
+      allow create, update: if isOwner(uid) &&
+        ((key == 'prefs' && request.resource.data.keys().hasOnly(
+          ['lang','theme','sidebarCollapsed','notificationsEnabled','soundEnabled'])) ||
+         (key == 'profile' && request.resource.data.keys().hasOnly(
+          ['displayName','nickname','university','faculty','program','academicYear','semester',
+           'studyIdentityMode','dailyGoalMinutes','weeklyQuestionsGoal','hideFromLeaderboard'])));
+    }
+
+    match /users/{uid}/schedules/{planId} {
+      allow read: if isOwner(uid);
+      allow create, update: if isOwner(uid) && request.resource.data.id == planId &&
+        request.resource.data.blocks is list && request.resource.data.blocks.size() <= 150 &&
+        request.resource.data.updatedAt is int && request.resource.data.createdAt is int &&
+        request.resource.data.activeIndex is int && request.resource.data.activeIndex >= 0 &&
+        request.resource.data.activeIndex < request.resource.data.blocks.size();
+    }
+
+    match /users/{uid}/focus/{sessionId} {
+      allow read: if isOwner(uid);
+      allow create: if isOwner(uid) && request.resource.data.id == sessionId &&
+        request.resource.data.keys().hasOnly(['id','mode','durationMinutes','subject','lecture','completedAt','day']) &&
+        request.resource.data.mode in ['focus','revision'] && request.resource.data.completedAt is int &&
+        request.resource.data.durationMinutes is int && request.resource.data.durationMinutes > 0 &&
+        request.resource.data.durationMinutes <= 960;
+      allow update: if isOwner(uid) && request.resource.data == resource.data;
+    }
+
+    function ownsExisting() {
+      return isOwner(resource.data.owner);
+    }
+
+    function ownsNext() {
+      return isOwner(request.resource.data.owner);
+    }
+
+    match /{collectionName}/{key} {
+      function personal() {
+        return collectionName in ['notes', 'decks', 'workspace', 'exams', 'tasks', 'examResults'];
+      }
+      allow read: if personal() && ownsExisting();
+      allow create: if personal() && ownsNext();
+      allow update: if personal() && ownsExisting() && ownsNext();
+      allow delete: if personal() && collectionName != 'decks' && ownsExisting();
+    }
+
+    match /decks/{deckId}/cards/{cardId} {
+      function ownsDeck() {
+        return isOwner(get(/databases/$(database)/documents/decks/$(deckId)).data.owner);
+      }
+      allow read, delete: if ownsExisting() && ownsDeck();
+      allow create: if ownsNext() &&
+        isOwner(getAfter(/databases/$(database)/documents/decks/$(deckId)).data.owner);
+      allow update: if ownsExisting() && ownsNext() && ownsDeck();
+    }
+
+    match /rooms/{roomId} {
+      function eligible(d) {
+        let audience = d.get('audience','all');
+        return audience == 'all' || (audience in ['men','women'] &&
+          get(/databases/$(database)/documents/users/$(request.auth.uid)/settings/roomGroup).data.group == audience);
+      }
+      function validMember(m) {
+        return m is map && m.keys().hasOnly(['name','joinedAt']) && m.name is string &&
+          m.name.size() > 0 && m.name.size() <= 32 && m.joinedAt is int;
+      }
+      function validSize(d) {
+        return d.maxCapacity is int && d.maxCapacity >= 2 && d.maxCapacity <= 20 &&
+          d.memberIds is list && d.members is map && d.members.keys().toSet() == d.memberIds.toSet() &&
+          d.memberIds.size() <= d.maxCapacity;
+      }
+      function validRoom(d) {
+        return d.keys().hasOnly(['name','topic','owner','visibility','maxCapacity','members','memberIds','createdAt','audience']) &&
+          eligible(d) &&
+          d.name is string && d.name.size() > 0 && d.name.size() <= 80 &&
+          d.topic is string && d.topic.size() <= 120 && d.createdAt is int &&
+          d.visibility in ['private','public'] && validSize(d) &&
+          d.memberIds == [request.auth.uid] && validMember(d.members[request.auth.uid]);
+      }
+      function selfChange(old, d) {
+        let uid = request.auth.uid;
+        return d.diff(old).affectedKeys().hasOnly(['members','memberIds']) && validSize(d) &&
+          d.members.diff(old.members).affectedKeys().hasOnly([uid]) &&
+          ((!(uid in old.memberIds) && d.memberIds == old.memberIds.concat([uid]) &&
+            validMember(d.members[uid]) && eligible(d)) ||
+           (uid in old.memberIds && d.memberIds == old.memberIds.removeAll([uid])));
+      }
+      allow list: if isAuthenticated() && (request.auth.uid in resource.data.memberIds ||
+        (resource.data.visibility == 'public' && (resource.data.audience == 'all' ||
+          resource.data.audience == get(/databases/$(database)/documents/users/$(request.auth.uid)/settings/roomGroup).data.group)));
+      // A private room's high-entropy document ID is its invitation capability.
+      function daily() { return roomId.matches('^Daily[MW][0-9]{14}$'); }
+      function dailySettings(d) {
+        return d.visibility == 'public' && d.maxCapacity == 20 &&
+          ((roomId.matches('^DailyM[0-9]{14}$') && d.audience == 'men') ||
+           (roomId.matches('^DailyW[0-9]{14}$') && d.audience == 'women'));
+      }
+      allow get: if isAuthenticated() && roomId.matches('^[a-zA-Z0-9]{20}$') &&
+        ((daily() && resource == null) || eligible(resource.data));
+      allow create: if ownsNext() && roomId.matches('^[a-zA-Z0-9]{20}$') && validRoom(request.resource.data) &&
+        (!daily() || dailySettings(request.resource.data));
+      allow update: if isAuthenticated() && selfChange(resource.data, request.resource.data);
+      allow delete: if !daily() && ownsExisting();
     }
 
     // Block all other collections by default

@@ -8,6 +8,7 @@
       "_redirects",
       "**/node_modules/**",
       "books/**",
+      "books_chunks/**",
       "data/**",
       "MedBank-Pro.apk",
       "**/*.apk",
