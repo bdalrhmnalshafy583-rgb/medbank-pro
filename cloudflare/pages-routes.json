@@ -1,5 +1,5 @@
 {
   "version": 1,
-  "include": ["/api/*", "/data/*"],
+  "include": ["/api/*", "/data/*", "/books_chunks/*", "/books/*", "/MedBank-Pro.apk", "/MedBank-Pro-Windows.exe"],
   "exclude": []
 }

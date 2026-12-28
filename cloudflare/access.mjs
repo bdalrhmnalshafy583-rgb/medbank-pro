@@ -31,9 +31,19 @@ export async function access(request, env, uid, token) {
   const device = request.headers.get('X-Device-Id');
   if (!/^DEV-[A-F0-9]{4}-[A-F0-9]{4}$/.test(device)) return fail(400);
   const headers = { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' };
-  const profile = await fetch(api + '/users/' + encodeURIComponent(uid), { headers });
-  if (!profile.ok) return fail(profile.status === 401 ? 401 : 403);
-  const user = await profile.json();
+  // A transient profile lookup failure must not look like a revoked subscription.
+  let user;
+  try {
+    const profile = await fetch(api + '/users/' + encodeURIComponent(uid), { headers });
+    if (!profile.ok) {
+      if (profile.status === 408 || profile.status >= 500) return fail(503);
+      return fail([401,429].includes(profile.status) ? profile.status : 403);
+    }
+    user = await profile.json();
+    if (!user?.fields) return fail(503);
+  } catch {
+    return fail(503);
+  }
   const fields = user.fields;
   const devices = (fields.devices?.arrayValue?.values || []).map(item => item.stringValue);
   const bound = devices.includes(device);
@@ -52,10 +62,23 @@ export async function access(request, env, uid, token) {
     return fail([409, 400].includes(result.status) ? 409 : result.status);
   }
   if (route === '/api/bind-device') {
+    if (env.BIND_DEVICE_LIMIT && !(await env.BIND_DEVICE_LIMIT.limit({ key: uid })).success) return fail(429);
     if (!active) return fail(403);
     if (bound) return success();
     if (devices.length >= Number(fields.maxDevices?.integerValue || 1)) return fail(409);
     return commit([update(user, { devices: { arrayValue: { values: [...devices, device].map(str) } } })]);
+  }
+  if (route.startsWith('/api/book/')) {
+    const match = /^\/api\/book\/([a-z0-9_]+)\/(0|[1-9][0-9]{0,3})$/.exec(route);
+    if (!match) return fail(404);
+    const [, book, index] = match;
+    const moduleId = book.split('_')[1];
+    if (!active || !bound || !allowedModule(fields, moduleId)) return fail(403);
+    const target = new URL('/books_chunks/' + book + '/c_' + index + '.chk', request.url);
+    const asset = await env.ASSETS.fetch(new Request(target, { method: 'GET' }));
+    if (asset.status !== 200 || asset.headers.get('Content-Type')?.includes('text/html')) return fail(404);
+    return new Response(asset.body, { headers: { ...privateHeaders,
+      'Content-Type': 'application/octet-stream', 'X-Content-Type-Options': 'nosniff' } });
   }
   if (route.startsWith('/api/bank/')) {
     const id = route.slice('/api/bank/'.length);
