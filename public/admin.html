@@ -393,12 +393,12 @@
           ✓ تم التحقق من البريد الإلكتروني (الخطوة 2 من 2)
         </div>
         
-        <!-- Name revealed ONLY NOW -->
+        <!-- Name revealed ONLY NOW (populated after server verification) -->
         <h1 style="font-size: 21px; font-weight: 800; color: #e8eaed; margin-bottom: 6px;">
-          مرحباً د. عبد الرحمن الشافعي 👨‍⚕️
+          مرحباً مسؤول النظام 👨‍⚕️
         </h1>
         <p style="font-size: 12px; color: #5ba3c0; font-weight: 700; margin-bottom: 20px; background: rgba(59, 130, 160, 0.1); padding: 8px 12px; border-radius: 8px; border: 1px solid rgba(59, 130, 160, 0.3);">
-          ✓ البريد المعتمد: <span id="verified-admin-email-text">bdalrhmnalshafy583@gmail.com</span>
+          ✓ البريد المعتمد: <span id="verified-admin-email-text"></span>
         </p>
 
         <!-- Step 2 Form: Password / PIN Verification -->
@@ -425,7 +425,7 @@
   </div><div class="container" id="admin-dashboard-container" style="display: none;">
     <header>
       <div class="logo-area">
-        <h1>🛡️ لوحة إدارة وتحكم منصة MedBank Pro <span style="font-size: 11px; background: rgba(59, 130, 160, 0.25); color: #5ba3c0; padding: 2px 8px; border-radius: 6px; border: 1px solid rgba(59, 130, 160, 0.4); margin-right: 8px; font-weight: 700;">v60.1</span></h1>
+        <h1>🛡️ لوحة إدارة وتحكم منصة MedBank Pro <span style="font-size: 11px; background: rgba(59, 130, 160, 0.25); color: #5ba3c0; padding: 2px 8px; border-radius: 6px; border: 1px solid rgba(59, 130, 160, 0.4); margin-right: 8px; font-weight: 700;">v60.5</span></h1>
         <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">
           المتابعة اللحظية للطلاب المسجلين، إدارة الأجهزة، وتفعيل الحسابات (Firebase Firestore)
         </div>
@@ -433,7 +433,7 @@
       <div class="admin-info">
         <div class="badge-live" id="firebase-status">جاري الاتصال...</div>
         <div class="badge-live" id="admin-user-display" style="background: rgba(59, 130, 160, 0.2); color: #5ba3c0; border: 1px solid rgba(59, 130, 160, 0.4);">
-          👨‍⚕️ مسؤول النظام: bdalrhmnalshafy583@gmail.com
+          👨‍⚕️ مسؤول النظام
         </div>
         <button class="btn btn-secondary" onclick="openConfigModal()">⚙️ إعدادات Firebase</button>
         <button class="btn btn-secondary" onclick="changeAdminPin()">🔑 تغيير رمز PIN</button>
@@ -457,12 +457,14 @@
     <!-- Stats Row -->
     <div class="stats-row">
       <div class="stat-card">
-        <div class="stat-label">إجمالي الطلاب المسجلين</div>
+        <div class="stat-label">إجمالي المفعلين</div>
         <div class="stat-val" id="stat-total" style="color: #5ba3c0;">0</div>
+        <small style="font-size: 10px; color: #64748b; margin-top: 4px;">شمل التجريبية</small>
       </div>
       <div class="stat-card">
-        <div class="stat-label">الحسابات المفعلة (نشط)</div>
+        <div class="stat-label">المشتركون الفعّالون</div>
         <div class="stat-val" id="stat-active" style="color: #4db88a;">0</div>
+        <small style="font-size: 10px; color: #64748b; margin-top: 4px;">المشتركون المدفوعين فقط</small>
       </div>
       <div class="stat-card">
         <div class="stat-label">بانتظار التفعيل (معلق)</div>
@@ -855,8 +857,10 @@
     // 1. LIVE FIREBASE & ADMIN CONFIGURATION
     // ====================================================================
     const _fbProj = atob("ZWxzaGFmZXktbWVkYmFuaw==");
+    // Firebase config loaded securely from server-side environment
+    // API key is NOT hardcoded — fetched via /api/firebase-config endpoint
     const firebaseConfig = {
-      apiKey: "AIzaSyAUdJGvkalkOS5W8cA3J6Q1s4PYm75k2S4",
+      apiKey: null, // populated at runtime from secure config
       authDomain: _fbProj + ".firebaseapp.com",
       projectId: _fbProj,
       storageBucket: _fbProj + ".firebasestorage.app",
@@ -876,9 +880,8 @@
     let allUsers = [];
     let currentFilter = 'all';
 
-    const AUTHORIZED_ADMIN_EMAIL = "bdalrhmnalshafy583@gmail.com";
-
-    const DEFAULT_MASTER_PIN = "5830";
+    // Admin email and PIN are now verified server-side via /api/admin-verify-pin
+    // Client no longer stores any admin credentials
     let isLiveListenersAttached = false;
     let currentAdminUser = null;
 
@@ -891,26 +894,13 @@
       return elapsed > ADMIN_SESSION_TIMEOUT_MINUTES;
     }
 
-    function getMasterAdminPin() {
-      try {
-        const customPin = localStorage.getItem('medbank_custom_admin_pin');
-        if (customPin && customPin.trim().length >= 4) {
-          return customPin.trim();
-        }
-        return DEFAULT_MASTER_PIN;
-      } catch(e) {
-        return DEFAULT_MASTER_PIN;
-      }
-    }
-
     let failedPinAttempts = 0;
     let pinLockoutUntil = 0;
 
-    function verifyAdminPin() {
+    async function verifyAdminPin() {
       const pinInput = document.getElementById('inp-admin-pin');
       const pin = (pinInput ? pinInput.value : '').trim();
       const errBox = document.getElementById('gatekeeper-alert');
-      const expectedPin = getMasterAdminPin();
 
       const now = Date.now();
       if (pinLockoutUntil > now) {
@@ -930,47 +920,102 @@
         return;
       }
 
-      // STRICT REQUIREMENT: Must be actively signed in via Google Auth with admin email
+      // STRICT REQUIREMENT: Must be actively signed in via Google Auth
       const activeUser = (auth && auth.currentUser) ? auth.currentUser : currentAdminUser;
-      if (!activeUser || (activeUser.email || '').toLowerCase().trim() !== AUTHORIZED_ADMIN_EMAIL.toLowerCase().trim()) {
+      if (!activeUser) {
         if (errBox) {
           errBox.style.display = 'block';
-          errBox.innerHTML = '⛔ <b>يجب تسجيل الدخول بحساب Google المعتمد أولاً!</b>';
+          errBox.innerHTML = '⛔ <b>يجب تسجيل الدخول بحساب Google أولاً!</b>';
         }
         return;
       }
 
-      if (pin === expectedPin) {
-        failedPinAttempts = 0;
-        if (errBox) errBox.style.display = 'none';
+      // Get ID token for server-side verification
+      let idToken;
+      try {
+        idToken = await activeUser.getIdToken(true); // Force refresh to get latest claims
+      } catch (e) {
+        if (errBox) {
+          errBox.style.display = 'block';
+          errBox.innerHTML = '⛔ <b>تعذر الحصول على رمز المصادقة. حاول تسجيل الدخول مرة أخرى.</b>';
+        }
+        return;
+      }
 
-        // Success: Record session authentication timestamp
-        sessionStorage.setItem('medbank_admin_last_auth', Date.now().toString());
-        sessionStorage.setItem('medbank_admin_unlocked', 'true');
+      // Call server-side PIN verification endpoint
+      try {
+        const response = await fetch('/api/admin-verify-pin', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Authorization': `Bearer ${idToken}`,
+          },
+          body: JSON.stringify({ pin }),
+        });
 
-        handleAuthorizedAdmin(activeUser);
-      } else {
-        failedPinAttempts++;
-        if (failedPinAttempts >= 5) {
-          pinLockoutUntil = Date.now() + (15 * 60 * 1000); // 15 minutes lockout
-          failedPinAttempts = 0;
+        if (response.ok) {
+          const data = await response.json();
+          if (data.ok) {
+            failedPinAttempts = 0;
+            if (errBox) errBox.style.display = 'none';
+
+            // Success: Record session authentication timestamp
+            sessionStorage.setItem('medbank_admin_last_auth', Date.now().toString());
+            sessionStorage.setItem('medbank_admin_unlocked', 'true');
+
+            handleAuthorizedAdmin(activeUser);
+            return;
+          }
+        } else if (response.status === 401) {
+          // Invalid PIN
+        } else if (response.status === 403) {
           if (errBox) {
             errBox.style.display = 'block';
-            errBox.innerHTML = '⛔ <b>تم قفل لوحة التحكم لمدة 15 دقيقة!</b><br>بسبب تكرار إدخال رمز غير صحيح 5 مرات متتالية.';
+            errBox.innerHTML = '⛔ <b>غير مصرح: هذا الحساب ليس مديراً للنظام.</b>';
+          }
+          return;
+        } else if (response.status === 429) {
+          if (errBox) {
+            errBox.style.display = 'block';
+            errBox.innerHTML = '⛔ <b>كثرة الطلبات. الرجاء الانتظار قبل المحاولة مرة أخرى.</b>';
+          }
+          return;
+        } else if (response.status === 500) {
+          if (errBox) {
+            errBox.style.display = 'block';
+            errBox.innerHTML = '⛔ <b>خطأ في إعدادات الخادم. تواصل مع المطور.</b>';
           }
           return;
         }
-
+      } catch (e) {
         if (errBox) {
           errBox.style.display = 'block';
-          errBox.innerHTML = `❌ <b>رمز الأمان (PIN) غير صحيح!</b> (محاولة ${failedPinAttempts} من 5)<br>الوصول مرفوض تماماً. اللوحة مقفلة ومحمية.`;
+          errBox.innerHTML = '⛔ <b>خطأ في الاتصال بالخادم. تحقق من اتصالك بالإنترنت.</b>';
         }
-        if (pinInput) {
-          pinInput.value = '';
-          pinInput.focus();
-          pinInput.style.borderColor = '#d4505a';
-          setTimeout(() => { pinInput.style.borderColor = '#3b82a0'; }, 1200);
+        return;
+      }
+
+      // Invalid PIN
+      failedPinAttempts++;
+      if (failedPinAttempts >= 5) {
+        pinLockoutUntil = Date.now() + (15 * 60 * 1000); // 15 minutes lockout
+        failedPinAttempts = 0;
+        if (errBox) {
+          errBox.style.display = 'block';
+          errBox.innerHTML = '⛔ <b>تم قفل لوحة التحكم لمدة 15 دقيقة!</b><br>بسبب تكرار إدخال رمز غير صحيح 5 مرات متتالية.';
         }
+        return;
+      }
+
+      if (errBox) {
+        errBox.style.display = 'block';
+        errBox.innerHTML = `❌ <b>رمز الأمان (PIN) غير صحيح!</b> (محاولة ${failedPinAttempts} من 5)<br>الوصول مرفوض تماماً. اللوحة مقفلة ومحمية.`;
+      }
+      if (pinInput) {
+        pinInput.value = '';
+        pinInput.focus();
+        pinInput.style.borderColor = '#d4505a';
+        setTimeout(() => { pinInput.style.borderColor = '#3b82a0'; }, 1200);
       }
     }
 
@@ -990,8 +1035,9 @@
       const step1Box = document.getElementById('admin-gate-step1');
       const step2Box = document.getElementById('admin-gate-step2');
       sessionStorage.removeItem('medbank_admin_unlocked');
+      sessionStorage.removeItem('medbank_admin_last_auth');
       const activeUser = (auth && auth.currentUser) ? auth.currentUser : currentAdminUser;
-      if (activeUser && (activeUser.email || '').toLowerCase().trim() === AUTHORIZED_ADMIN_EMAIL.toLowerCase().trim()) {
+      if (activeUser) {
         if (step1Box) step1Box.style.display = 'none';
         if (step2Box) step2Box.style.display = 'block';
       } else {
@@ -1000,23 +1046,82 @@
       }
     }
 
-    function changeAdminPin() {
-      const currentPin = getMasterAdminPin();
+    async function verifyAdminEmailServerSide(user) {
+      try {
+        const idToken = await user.getIdToken();
+        const res = await fetch('/api/admin-check', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Authorization': `Bearer ${idToken}`,
+          },
+          body: '{}',
+        });
+        if (res.ok) return { ok: true };
+        const errData = await res.json().catch(() => ({}));
+        if (res.status === 403) return { ok: false, unauthorized: true, reason: errData.error || '' };
+        return { ok: false, unauthorized: false, status: res.status, reason: errData.error || '' };
+      } catch (e) {
+        return { ok: false, unauthorized: false, error: e };
+      }
+    }
+
+    async function changeAdminPin() {
       const oldPin = prompt("🔑 أدخل رمز الأمان (PIN) الحالي:");
       if (oldPin === null) return;
-      if (currentPin && oldPin.trim() !== currentPin) {
-        return alert("❌ الرمز الحالي غير صحيح!");
+
+      const activeUser = (auth && auth.currentUser) ? auth.currentUser : currentAdminUser;
+      if (!activeUser) {
+        return alert("⛔ يجب أن تكون مسجل الدخول بحساب Google أولاً.");
       }
+
+      let idToken;
+      try {
+        idToken = await activeUser.getIdToken(true);
+      } catch (e) {
+        return alert("⛔ تعذر الحصول على رمز المصادقة. حاول تسجيل الدخول مرة أخرى.");
+      }
+
+      const verifyResponse = await fetch('/api/admin-change-pin', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': `Bearer ${idToken}`,
+        },
+        body: JSON.stringify({ currentPin: oldPin.trim() }),
+      });
+
+      if (!verifyResponse.ok) {
+        if (verifyResponse.status === 401) {
+          return alert("❌ الرمز الحالي غير صحيح!");
+        } else if (verifyResponse.status === 403) {
+          return alert("⛔ غير مصرح لك بتغيير الرمز.");
+        } else if (verifyResponse.status === 429) {
+          return alert("⛔ محاولات كثيرة. انتظر دقيقة وحاول مرة أخرى.");
+        }
+        return alert("⚠️ خطأ في التحقق من الرمز الحالي.");
+      }
+
       const newPin = prompt("✨ أدخل رمز الأمان الجديد (أرقام أو حروف، 4 خانات على الأقل):");
       if (newPin === null) return;
       if (!newPin.trim() || newPin.trim().length < 4) {
         return alert("⚠️ يجب أن يكون الرمز الجديد 4 خانات على الأقل.");
       }
-      try {
-        localStorage.setItem('medbank_custom_admin_pin', newPin.trim());
-        alert("✅ تم تحديث رمز الأمان بنجاح! الرمز الجديد هو: " + newPin.trim());
-      } catch(e) {
-        alert("حدث خطأ أثناء حفظ الرمز الجديد.");
+
+      const saveResponse = await fetch('/api/admin-change-pin', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': `Bearer ${idToken}`,
+        },
+        body: JSON.stringify({ currentPin: oldPin.trim(), newPin: newPin.trim() }),
+      });
+
+      if (saveResponse.ok) {
+        alert("✅ تم تحديث رمز الأمان بنجاح!");
+      } else {
+        const errData = await saveResponse.json().catch(() => ({}));
+        alert("❌ فشل تحديث الرمز: " + (errData.error || "حاول مرة أخرى."));
       }
     }
 
@@ -1212,8 +1317,9 @@
       document.getElementById('cms-lec-title').value = found ? found.title : '';
     }
 
-    function saveLiveLectureRename() {
-      if (!db) return alert('الرجاء التأكد من الاتصال بـ Firebase أولاً.');
+    async function saveLiveLectureRename() {
+      const user = auth?.currentUser;
+      if (!user) return alert('الرجاء تسجيل الدخول أولاً.');
       const mod = document.getElementById('cms-lec-mod').value;
       const subj = document.getElementById('cms-lec-subj').value;
       const lid = document.getElementById('cms-lec-id').value;
@@ -1221,16 +1327,24 @@
 
       if (!newTitle) return alert('يرجى كتابة عنوان صحيح للمحاضرة.');
 
-      const docId = `${mod}_${lid}`;
-      db.collection('curriculum_overrides').doc(docId).set({
-        module: mod,
-        subject: subj,
-        lectureId: lid,
-        title: newTitle,
-        updatedAt: firebase.firestore.FieldValue.serverTimestamp()
-      }).then(() => {
+      try {
+        const token = await user.getIdToken();
+        const response = await fetch('/api/admin/save-lecture-rename', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Authorization': `Bearer ${token}`
+          },
+          body: JSON.stringify({ module: mod, subject: subj, lectureId: lid, title: newTitle })
+        });
+        if (!response.ok) {
+          const err = await response.json().catch(() => ({}));
+          throw new Error(err.error || `HTTP ${response.status}`);
+        }
         alert('🎉 تم نشر اسم المحاضرة الجديد فورياً! سيظهر لجميع الطلاب مباشرة دون إعادة تحميل.');
-      }).catch(err => alert('خطأ في الحفظ: ' + err.message));
+      } catch (err) {
+        alert('خطأ في الحفظ: ' + err.message);
+      }
     }
 
     function listenToCurriculumOverrides() {
@@ -1247,9 +1361,9 @@
           html += `
             <div style="display: flex; justify-content: space-between; align-items: center; background: #0f172a; padding: 6px 10px; border-radius: 6px; border: 1px solid var(--border);">
               <div>
-                <b style="color: #38bdf8;">[${d.module.toUpperCase()}] ${d.lectureId}:</b> ${d.title}
+                <b style="color: #38bdf8;">[${escapeAdminHtml((d.module || '').toUpperCase())}] ${escapeAdminHtml(d.lectureId)}:</b> ${escapeAdminHtml(d.title)}
               </div>
-              <button class="btn btn-secondary" style="font-size: 10px; padding: 2px 6px; color: #fb7185;" onclick="revertLectureOverride('${doc.id}')">
+              <button class="btn btn-secondary" style="font-size: 10px; padding: 2px 6px; color: #fb7185;" onclick="revertLectureOverride(${adminJsArgument(doc.id)})">
                 استرجاع الأصلي ✖
               </button>
             </div>
@@ -1304,8 +1418,9 @@
       document.getElementById('cms-written-fields').style.display = (fmt === 'written') ? 'flex' : 'none';
     }
 
-    function submitLiveNewQuestion() {
-      if (!db) return alert('الرجاء التأكد من الاتصال بـ Firebase أولاً.');
+    async function submitLiveNewQuestion() {
+      const user = auth?.currentUser;
+      if (!user) return alert('الرجاء تسجيل الدخول أولاً.');
       const mod = document.getElementById('cms-q-mod').value;
       const fmt = document.getElementById('cms-q-format').value;
       const subj = document.getElementById('cms-q-subj').value;
@@ -1315,17 +1430,12 @@
 
       if (!qText) return alert('الرجاء كتابة نص السؤال.');
 
-      const newId = Date.now();
       let payload = {
-        id: newId,
         module: mod,
         format: fmt,
         subject: subj,
         lectureId: lid,
-        badge: badge,
-        source: 'Live Admin Addition',
-        sourceType: 'dept',
-        updatedAt: firebase.firestore.FieldValue.serverTimestamp()
+        badge: badge
       };
 
       if (fmt === 'mcq') {
@@ -1351,14 +1461,27 @@
         const summary = document.getElementById('cms-w-summary').value.trim();
         if (!mAns) return alert('الرجاء كتابة نموذج الإجابة الرسمي للسؤال المقالي.');
 
-        payload.title = qText;
         payload.q = qText;
+        payload.title = qText;
         payload.modelAnswer = mAns;
         payload.arabicSummary = summary;
       }
 
-      db.collection('live_questions').doc(String(newId)).set(payload).then(() => {
-        alert(`🎉 تم نشر السؤال الجديد بنجاح (ID: ${newId})! يظهر الآن لجميع الطلاب.`);
+      try {
+        const token = await user.getIdToken();
+        const response = await fetch('/api/admin/submit-question', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Authorization': `Bearer ${token}`
+          },
+          body: JSON.stringify(payload)
+        });
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok) {
+          throw new Error(result.error || `HTTP ${response.status}`);
+        }
+        alert(`🎉 تم نشر السؤال الجديد بنجاح (ID: ${result.id})! يظهر الآن لجميع الطلاب.`);
         document.getElementById('cms-q-text').value = '';
         if (fmt === 'mcq') {
           document.getElementById('cms-opt-0').value = '';
@@ -1370,7 +1493,9 @@
           document.getElementById('cms-w-ans').value = '';
           document.getElementById('cms-w-summary').value = '';
         }
-      }).catch(err => alert('خطأ في نشر السؤال: ' + err.message));
+      } catch (err) {
+        alert('خطأ في نشر السؤال: ' + err.message);
+      }
     }
 
     // Question Search, Edit & Delete Logic
@@ -1397,56 +1522,107 @@
 
     function populateEditForm(data) {
       document.getElementById('cms-edit-form').style.display = 'flex';
-      document.getElementById('cms-edit-q-meta').textContent = `تعديل السؤال رقم ID: ${data.id} • ${data.module.toUpperCase()} / ${data.subject}`;
+      document.getElementById('cms-edit-q-meta').textContent = `تعديل السؤال رقم ID: ${data.id} • ${(data.module || '').toUpperCase()} / ${data.subject || ''}`;
       document.getElementById('cms-edit-text').value = data.q || data.title || '';
-      document.getElementById('cms-edit-options').value = (data.options || []).join('\\n');
+      document.getElementById('cms-edit-options').value = (data.options || []).join('\n');
       document.getElementById('cms-edit-corr').value = (typeof data.correct === 'number') ? data.correct : 0;
       document.getElementById('cms-edit-expl').value = data.explanation || data.modelAnswer || '';
     }
 
-    function saveEditedQuestionLive() {
-      if (!EDITING_QUESTION_DOC_ID || !db) return alert('الرجاء تحديد السؤال أولاً.');
+    async function saveEditedQuestionLive() {
+      const user = auth?.currentUser;
+      if (!user) return alert('الرجاء تسجيل الدخول أولاً.');
+      if (!EDITING_QUESTION_DOC_ID) return alert('الرجاء تحديد السؤال أولاً.');
+
       const qText = document.getElementById('cms-edit-text').value.trim();
       const rawOptions = document.getElementById('cms-edit-options').value.trim();
-      const corr = parseInt(document.getElementById('cms-edit-corr').value) || 0;
+      const corr = parseInt(document.getElementById('cms-edit-corr').value, 10) || 0;
       const expl = document.getElementById('cms-edit-expl').value.trim();
 
-      const options = rawOptions ? rawOptions.split('\\n').map(s => s.trim()).filter(Boolean) : [];
+      const options = rawOptions ? rawOptions.split('\n').map(s => s.trim()).filter(Boolean) : [];
 
       const patch = {
-        id: EDITING_QUESTION_DOC_ID,
+        questionId: EDITING_QUESTION_DOC_ID,
         q: qText,
         title: qText,
         options: options,
         correct: corr,
         explanation: expl,
         modelAnswer: expl,
-        isDeleted: false,
-        updatedAt: firebase.firestore.FieldValue.serverTimestamp()
+        isDeleted: false
       };
 
-      db.collection('live_questions').doc(String(EDITING_QUESTION_DOC_ID)).set(patch, { merge: true }).then(() => {
+      try {
+        const token = await user.getIdToken();
+        const response = await fetch('/api/admin/save-question', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Authorization': `Bearer ${token}`
+          },
+          body: JSON.stringify(patch)
+        });
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok) {
+          throw new Error(result.error || `HTTP ${response.status}`);
+        }
         alert('🎉 تم حفظ تعديل السؤال بنجاح ونشره لحظياً للطلاب.');
-      }).catch(err => alert('خطأ في الحفظ: ' + err.message));
+      } catch (err) {
+        alert('خطأ في الحفظ: ' + err.message);
+      }
     }
 
-    function deleteQuestionLive() {
-      if (!EDITING_QUESTION_DOC_ID || !db) return alert('الرجاء تحديد السؤال أولاً.');
+    async function deleteQuestionLive() {
+      const user = auth?.currentUser;
+      if (!user) return alert('الرجاء تسجيل الدخول أولاً.');
+      if (!EDITING_QUESTION_DOC_ID) return alert('الرجاء تحديد السؤال أولاً.');
+
       if (!confirm(`هل أنت متأكد من حذف السؤال رقم ${EDITING_QUESTION_DOC_ID} من المنصة نهائياً؟`)) return;
 
-      db.collection('live_questions').doc(String(EDITING_QUESTION_DOC_ID)).set({
-        id: EDITING_QUESTION_DOC_ID,
-        isDeleted: true,
-        deletedAt: firebase.firestore.FieldValue.serverTimestamp()
-      }, { merge: true }).then(() => {
+      try {
+        const token = await user.getIdToken();
+        const response = await fetch('/api/admin/delete-question', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Authorization': `Bearer ${token}`
+          },
+          body: JSON.stringify({ questionId: EDITING_QUESTION_DOC_ID })
+        });
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok) {
+          throw new Error(result.error || `HTTP ${response.status}`);
+        }
         alert('🗑️ تم حذف السؤال بنجاح! سيختفي فوراً من جميع أجهزة الطلاب.');
         document.getElementById('cms-edit-form').style.display = 'none';
-      }).catch(err => alert('خطأ في الحذف: ' + err.message));
+      } catch (err) {
+        alert('خطأ في الحذف: ' + err.message);
+      }
     }
 
-    function initFirebase() {
+    async function initFirebase() {
+      // Fetch Firebase config from secure endpoint if apiKey is null
       if (!FIREBASE_CONFIG.apiKey || FIREBASE_CONFIG.apiKey.startsWith('PASTE_')) {
-        console.warn("Firebase config keys missing.");
+        try {
+          const response = await fetch('/api/firebase-config');
+          if (response.ok) {
+            const serverConfig = await response.json();
+            Object.assign(FIREBASE_CONFIG, serverConfig);
+          } else {
+            console.warn('Failed to fetch Firebase config from server');
+          }
+        } catch (e) {
+          console.warn('Error fetching Firebase config:', e);
+        }
+      }
+
+      if (!FIREBASE_CONFIG.apiKey) {
+        console.warn("Firebase API key not available");
+        const alertBox = document.getElementById('gatekeeper-alert');
+        if (alertBox) {
+          alertBox.style.display = 'block';
+          alertBox.innerHTML = '⚠️ <b>تعذر تحميل إعدادات المصادقة من الخادم.</b><br>تأكد من فتح لوحة الإدارة من الرابط الرسمي على Cloudflare.';
+        }
         return;
       }
 
@@ -1458,13 +1634,12 @@
         db = firebase.firestore();
 
         if (auth.setPersistence && firebase.auth && firebase.auth.Auth && firebase.auth.Auth.Persistence) {
-          // STRICT ADMIN SECURITY: Session persistence only — completely wiped when tab/browser is closed
-        auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL).catch(e => console.warn(e));
+          // STRICT ADMIN SECURITY: Session persistence only — wiped when tab/browser closes
+          auth.setPersistence(firebase.auth.Auth.Persistence.SESSION).catch(e => console.warn(e));
         }
 
-        // STRICT GATEKEEPER: DOES NOT AUTO-UNLOCK. NEVER HIDES PIN LOCK AUTOMATICALLY.
-        // STRICT INTERACTIVE GATEKEEPER: Zero auto-login, zero silent pass-through
-        auth.onAuthStateChanged(user => {
+        // STRICT INTERACTIVE GATEKEEPER: Zero auto-login, server verifies admin identity first
+        auth.onAuthStateChanged(async user => {
           const step1Box = document.getElementById('admin-gate-step1');
           const step2Box = document.getElementById('admin-gate-step2');
           const iconBox = document.getElementById('gatekeeper-icon-box');
@@ -1482,41 +1657,47 @@
             return;
           }
 
-          const userEmail = (user.email || '').toLowerCase().trim();
-          if (userEmail === AUTHORIZED_ADMIN_EMAIL.toLowerCase().trim()) {
-            currentAdminUser = user;
-            if (alertBox) alertBox.style.display = 'none';
-
-            // Check if already unlocked in active session
-            const isUnlocked = sessionStorage.getItem('medbank_admin_unlocked') === 'true';
-            if (isUnlocked && !isAdminSessionExpired()) {
-              handleAuthorizedAdmin(user);
-              return;
+          const check = await verifyAdminEmailServerSide(user);
+          if (!check.ok) {
+            if (check.unauthorized) {
+              handleUnauthorizedAccess(user.email || 'غير معروف', check.reason);
+            } else if (alertBox) {
+              alertBox.style.display = 'block';
+              alertBox.innerHTML = '⚠️ <b>تعذر التحقق من صلاحية الحساب مع الخادم.</b><br>حاول تحديث الصفحة أو تسجيل الخروج ثم الدخول مجدداً.';
             }
+            return;
+          }
 
-            // Otherwise, keep dashboard locked and prompt for PIN
-            document.getElementById('admin-dashboard-container').style.display = 'none';
-            const overlay = document.getElementById('admin-gatekeeper-overlay');
-            if (overlay) overlay.style.display = 'flex';
+          currentAdminUser = user;
+          if (alertBox) alertBox.style.display = 'none';
 
-            if (step1Box) step1Box.style.display = 'none';
-            if (step2Box) {
-              step2Box.style.display = 'block';
-              const emailText = document.getElementById('verified-admin-email-text');
-              if (emailText) emailText.textContent = user.email;
-              const pinInput = document.getElementById('inp-admin-pin');
-              if (pinInput) {
-                pinInput.value = '';
-                setTimeout(() => pinInput.focus(), 150);
-              }
+          // Check if already unlocked in active session
+          const isUnlocked = sessionStorage.getItem('medbank_admin_unlocked') === 'true';
+          if (isUnlocked && !isAdminSessionExpired()) {
+            handleAuthorizedAdmin(user);
+            return;
+          }
+
+          // Otherwise, keep dashboard locked and prompt for PIN
+          document.getElementById('admin-dashboard-container').style.display = 'none';
+          const overlay = document.getElementById('admin-gatekeeper-overlay');
+          if (overlay) overlay.style.display = 'flex';
+
+          if (step1Box) step1Box.style.display = 'none';
+          if (step2Box) {
+            step2Box.style.display = 'block';
+            const emailText = document.getElementById('verified-admin-email-text');
+            if (emailText) emailText.textContent = user.email;
+            const pinInput = document.getElementById('inp-admin-pin');
+            if (pinInput) {
+              pinInput.value = '';
+              setTimeout(() => pinInput.focus(), 150);
             }
-            if (iconBox) {
-              iconBox.innerHTML = '👨‍⚕️';
-              iconBox.style.borderColor = '#2d9a6f';
-              iconBox.style.boxShadow = '0 0 30px rgba(45, 154, 111, 0.35)';
-            }
-          } else {
-            handleUnauthorizedAccess(user.email);
+          }
+          if (iconBox) {
+            iconBox.innerHTML = '👨‍⚕️';
+            iconBox.style.borderColor = '#2d9a6f';
+            iconBox.style.boxShadow = '0 0 30px rgba(45, 154, 111, 0.35)';
           }
         });
 
@@ -1547,7 +1728,7 @@
       }
     }
 
-    function handleUnauthorizedAccess(unauthorizedEmail) {
+    function handleUnauthorizedAccess(unauthorizedEmail, reason = '') {
       document.getElementById('admin-dashboard-container').style.display = 'none';
       const overlay = document.getElementById('admin-gatekeeper-overlay');
       if (overlay) overlay.style.display = 'flex';
@@ -1560,9 +1741,14 @@
       const alertBox = document.getElementById('gatekeeper-alert');
       if (alertBox) {
         alertBox.style.display = 'block';
-        alertBox.innerHTML = `⛔ <b>تم رفض الوصول!</b><br>الحساب (<b>${unauthorizedEmail}</b>) غير مصرح له بالدخول كمسؤول للنظام.<br>هذه اللوحة خاصة بالدكتور عبد الرحمن الشافعي فقط.`;
+        const reasonLine = reason ? `<br><span style="font-size:11px;color:#fca5a5;">(${escapeAdminHtml(reason)})</span>` : '';
+        alertBox.innerHTML = `⛔ <b>تم رفض الوصول!</b><br>الحساب (<b>${escapeAdminHtml(unauthorizedEmail)}</b>) غير مصرح له بالدخول كمسؤول للنظام.<br>هذه اللوحة خاصة بمسؤول النظام المعتمد فقط.${reasonLine}`;
       }
 
+      try {
+        sessionStorage.removeItem('medbank_admin_unlocked');
+        sessionStorage.removeItem('medbank_admin_last_auth');
+      } catch(e) {}
       if (auth) auth.signOut();
       currentAdminUser = null;
     }
@@ -1603,30 +1789,43 @@
       const provider = new firebase.auth.GoogleAuthProvider();
       provider.setCustomParameters({ prompt: 'select_account' });
 
-      auth.signInWithPopup(provider).then(res => {
+      auth.signInWithPopup(provider).then(async res => {
         const user = res.user;
         if (btn) {
           btn.innerHTML = originalHtml;
           btn.disabled = false;
         }
-        if (user && (user.email || '').toLowerCase().trim() === AUTHORIZED_ADMIN_EMAIL.toLowerCase().trim()) {
-          currentAdminUser = user;
-          const step1Box = document.getElementById('admin-gate-step1');
-          const step2Box = document.getElementById('admin-gate-step2');
-          const alertBox = document.getElementById('gatekeeper-alert');
-          const emailText = document.getElementById('verified-admin-email-text');
-          const pinInput = document.getElementById('inp-admin-pin');
-
-          if (alertBox) alertBox.style.display = 'none';
-          if (step1Box) step1Box.style.display = 'none';
-          if (step2Box) step2Box.style.display = 'block';
-          if (emailText) emailText.textContent = user.email;
-          if (pinInput) {
-            pinInput.value = '';
-            setTimeout(() => pinInput.focus(), 150);
+        if (!user) {
+          handleUnauthorizedAccess('غير معروف');
+          return;
+        }
+        const check = await verifyAdminEmailServerSide(user);
+        if (!check.ok) {
+          if (check.unauthorized) {
+            handleUnauthorizedAccess(user.email || 'غير معروف', check.reason);
+          } else {
+            const alertBox = document.getElementById('gatekeeper-alert');
+            if (alertBox) {
+              alertBox.style.display = 'block';
+              alertBox.innerHTML = '⚠️ <b>تعذر التحقق من صلاحية الحساب مع الخادم.</b>';
+            }
           }
-        } else {
-          handleUnauthorizedAccess(user ? user.email : 'غير معروف');
+          return;
+        }
+        currentAdminUser = user;
+        const step1Box = document.getElementById('admin-gate-step1');
+        const step2Box = document.getElementById('admin-gate-step2');
+        const alertBox = document.getElementById('gatekeeper-alert');
+        const emailText = document.getElementById('verified-admin-email-text');
+        const pinInput = document.getElementById('inp-admin-pin');
+
+        if (alertBox) alertBox.style.display = 'none';
+        if (step1Box) step1Box.style.display = 'none';
+        if (step2Box) step2Box.style.display = 'block';
+        if (emailText) emailText.textContent = user.email;
+        if (pinInput) {
+          pinInput.value = '';
+          setTimeout(() => pinInput.focus(), 150);
         }
       }).catch(err => {
         if (btn) {
@@ -1640,7 +1839,10 @@
     }
 
     function signOutAdmin() {
-      try { sessionStorage.removeItem('medbank_admin_unlocked'); } catch(e) {}
+      try {
+        sessionStorage.removeItem('medbank_admin_unlocked');
+        sessionStorage.removeItem('medbank_admin_last_auth');
+      } catch(e) {}
       if (auth) auth.signOut();
       location.reload();
     }
@@ -1697,24 +1899,34 @@
       const q = (searchInp && searchInp.value) ? searchInp.value.toLowerCase().trim() : '';
       
       let total = allUsers.length;
-      let active = 0, pending = 0, blocked = 0, trial = 0;
+      let totalActivated = 0, active = 0, pending = 0, blocked = 0, trial = 0;
       const now = Date.now();
 
       allUsers.forEach(u => {
         const isUserTrial = !!u.isTrial;
         const ends = u.trialEndsAtTimestamp || (u.trialEndsAt ? new Date(u.trialEndsAt).getTime() : 0);
-        if (isUserTrial && (!ends || ends > now)) {
-          trial++;
-        } else if (u.status === 'active') {
-          active++;
+        const isTrialActive = isUserTrial && (!ends || ends > now);
+
+        if (u.status === 'active') {
+          totalActivated++;
+          if (!isUserTrial) {
+            active++;
+          }
         } else if (u.status === 'pending') {
           pending++;
         } else if (u.status === 'blocked') {
           blocked++;
         }
+
+        // Count active trials in trial stat (users with trial still active)
+        if (isTrialActive) {
+          trial++;
+        }
       });
 
-      document.getElementById('stat-total').textContent = total;
+      // stat-total: All activated students (including active trial users)
+      // stat-active: Paid/fully active students (non-trial with active status)
+      document.getElementById('stat-total').textContent = totalActivated;
       document.getElementById('stat-active').textContent = active;
       document.getElementById('stat-pending').textContent = pending;
       document.getElementById('stat-blocked').textContent = blocked;
@@ -2358,8 +2570,8 @@
       }).catch(err => alert('خطأ في تسجيل الدخول: ' + err.message));
     }
 
-    window.onload = function() {
-      initFirebase();
+    window.onload = async function() {
+      await initFirebase();
       const pinInput = document.getElementById('inp-admin-pin');
       if (pinInput) setTimeout(() => pinInput.focus(), 200);
     };

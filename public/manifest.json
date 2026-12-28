@@ -1,15 +1,17 @@
 {
   "name": "MedBank Pro",
   "short_name": "MedBank",
-  "description": "منصة بنك الأسئلة الطبية الذكية المعتمدة • CVS & Renal (4,462 سؤال)",
+  "description": "منصة طلاب الطب للأسئلة والامتحانات والمذاكرة",
+  "id": "/index.html",
   "start_url": "./index.html",
-  "scope": "./",
+  "scope": ".",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#0a0f1d",
-  "theme_color": "#0a0f1d",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
   "lang": "ar",
   "dir": "rtl",
+  "precomposed": true,
   "categories": [
     "education",
     "medical"

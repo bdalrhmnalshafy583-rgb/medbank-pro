@@ -1,9 +1,16 @@
-// MedBank Pro — Production PWA Service Worker (v60.4)
-const CACHE_NAME = 'medbank-pro-v60.4';
+// MedBank Pro — Production PWA Service Worker (v60.19)
+const CACHE_NAME = 'medbank-pro-v60.19';
 const CORE_SHELL_ASSETS = [
   './',
   './index.html',
   './manifest.json',
+  './js/study-bank.js?v=1',
+  './modules.js?v=1',
+  './student-nav.js?v=6',
+  './student-theme.css?v=4',
+  './css/medbank-v2.css?v=6',
+  './js/medbank-v2-core.js?v=5',
+  './js/medbank-v2-shell.js?v=8',
   './icon-192.png',
   './icon-512.png',
   './icon-maskable-192.png',
@@ -29,11 +36,10 @@ self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys().then(keys => {
       return Promise.all(
-        keys.map(key => {
-          if ((key.startsWith('medbank-pro-v') && key !== CACHE_NAME) || key.startsWith('medbank-vault-cache-')) {
-            console.log('[SW] Purging outdated cache:', key);
-            return caches.delete(key);
-          }
+        keys.filter(key => key.startsWith('medbank-pro-v') && key !== CACHE_NAME).map(key => {
+          // Auto-delete all old caches and outdated versions
+          console.log('[SW] Purging old cache:', key);
+          return caches.delete(key);
         })
       );
     }).then(() => self.clients.claim())
@@ -82,6 +88,15 @@ self.addEventListener('push', event => {
 self.addEventListener('fetch', event => {
   const url = new URL(event.request.url);
 
+  // Only cache public shell assets. Never store signed URLs or private responses.
+  if (url.origin !== self.location.origin || event.request.headers.has('Authorization')) return;
+  const allowed = CORE_SHELL_ASSETS.some(asset => new URL(asset, self.registration.scope).pathname === url.pathname)
+    || /^\/(?:modules|student-nav|student-theme|study|discussion|book-references|question-tutor|reference-ui|sample-quiz)\.(?:css|js)$/.test(url.pathname)
+    || /^\/js\/firebase-10[.]8[.]0\/[\w.-]+[.]js$/.test(url.pathname);
+  if (!allowed || [...url.searchParams.keys()].some(k => !['v', 'mode'].includes(k))) return;
+  const cacheable = response => response && response.status === 200 && !response.redirected &&
+    !/private|no-store/i.test(response.headers.get('Cache-Control') || '');
+
   // ⚡ NEVER INTERCEPT CHROME EXTENSION URLS: Cannot cache chrome-extension:// URLs
   if (url.protocol === 'chrome-extension:') {
     return;
@@ -95,7 +110,7 @@ self.addEventListener('fetch', event => {
   if (url.pathname.startsWith('/api/') || url.pathname.startsWith('/data/')) return;
 
   // Never intercept APK, EXE, or MobileConfig installation files
-  if (url.pathname.endsWith('.apk') || url.pathname.endsWith('.exe') || url.pathname.endsWith('.mobileconfig')) {
+  if (url.pathname==='/releases.json' || url.pathname.endsWith('.apk') || url.pathname.endsWith('.exe') || url.pathname.endsWith('.mobileconfig')) {
     return;
   }
 
@@ -117,9 +132,9 @@ self.addEventListener('fetch', event => {
   // 3. Navigation requests: STRICT NETWORK-FIRST (fetch latest from edge server, fallback to cache offline)
   if (event.request.mode === 'navigate' || url.pathname.endsWith('.html') || url.pathname.endsWith('/')) {
     event.respondWith(
-      fetch(event.request)
+      fetch(event.request, {cache: "no-cache"})
         .then(networkResponse => {
-          if (networkResponse && networkResponse.status === 200) {
+          if (cacheable(networkResponse)) {
             const copy = networkResponse.clone();
             caches.open(CACHE_NAME).then(cache => cache.put(event.request, copy));
           }
@@ -138,7 +153,7 @@ self.addEventListener('fetch', event => {
   event.respondWith(
     fetch(event.request)
       .then(networkResponse => {
-        if (networkResponse && networkResponse.status === 200) {
+        if (cacheable(networkResponse)) {
           const responseToCache = networkResponse.clone();
           caches.open(CACHE_NAME).then(cache => {
             cache.put(event.request, responseToCache);
