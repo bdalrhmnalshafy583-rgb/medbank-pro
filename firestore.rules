@@ -25,7 +25,7 @@ match /question_threads/{thread}/messages/{message} {
 
     function isAdmin() {
       return isAuthenticated() &&
-        ((request.auth.token.get('email', '') == 'bdalrhmnalshafy583@gmail.com' &&
+        ((request.auth.token.get('email', '') == 'demo@example.invalid' &&
           request.auth.token.get('email_verified', false)) || request.auth.token.get('admin', false) == true);
     }
 
@@ -261,6 +261,15 @@ match /question_threads/{thread}/messages/{message} {
         (!daily() || dailySettings(request.resource.data));
       allow update: if isAuthenticated() && selfChange(resource.data, request.resource.data);
       allow delete: if !daily() && ownsExisting();
+    }
+
+    // Semester-2 global switches: any signed-in student may read which modules
+    // the admin has enabled (config/semester2.enabledModules); only the admin
+    // writes. Per-student grants live in users/{uid}.semester2Modules, which the
+    // users create/update/redemption allowlists above never let a student set.
+    match /config/semester2 {
+      allow get: if isAuthenticated();
+      allow write: if isAdmin();
     }
 
     // Block all other collections by default

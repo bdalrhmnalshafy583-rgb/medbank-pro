@@ -1,0 +1,228 @@
+{
+ "comment": "Folder/tool layout synced to web, Android and iOS. Layout never grants access: semester-2 modules stay hidden until the admin enables them globally (Firestore config/semester2.enabledModules) or per student (users/{uid}.semester2Modules); cloudflare/access.mjs enforces it server-side. Sync must keep the last good layout offline and must not override subscription access.",
+ "modes": [
+  "practice",
+  "exam",
+  "revision",
+  "flashcard",
+  "lesson",
+  "mastery"
+ ],
+ "modules": [
+  {
+   "enabled": true,
+   "icon": "🫀",
+   "id": "cvs",
+   "name": "CVS",
+   "semester": 1
+  },
+  {
+   "enabled": true,
+   "icon": "💧",
+   "id": "renal",
+   "name": "Renal",
+   "semester": 1
+  },
+  {
+   "enabled": false,
+   "folders": [
+    {
+     "id": "past_exams",
+     "title": "أسئلة امتحانات سنين سابقة"
+    },
+    {
+     "id": "department_book_questions",
+     "title": "أسئلة كتب القسم ومجمعة"
+    },
+    {
+     "id": "department_books_pdf",
+     "title": "كتب الأقسام PDF"
+    },
+    {
+     "id": "lecture_questions",
+     "title": "أسئلة كل محاضرة وإجاباتها"
+    },
+    {
+     "id": "doctor_collections",
+     "title": "تجميعات دكاترة"
+    },
+    {
+     "id": "error_correction",
+     "personal": true,
+     "title": "تصحيح الأخطاء"
+    },
+    {
+     "id": "favorites",
+     "personal": true,
+     "title": "الأسئلة المفضلة"
+    }
+   ],
+   "icon": "🍽️",
+   "id": "git",
+   "name": "GIT",
+   "semester": 2,
+   "soon": true
+  },
+  {
+   "enabled": false,
+   "folders": [
+    {
+     "id": "past_exams",
+     "title": "أسئلة امتحانات سنين سابقة"
+    },
+    {
+     "id": "department_book_questions",
+     "title": "أسئلة كتب القسم ومجمعة"
+    },
+    {
+     "id": "department_books_pdf",
+     "title": "كتب الأقسام PDF"
+    },
+    {
+     "id": "lecture_questions",
+     "title": "أسئلة كل محاضرة وإجاباتها"
+    },
+    {
+     "id": "doctor_collections",
+     "title": "تجميعات دكاترة"
+    },
+    {
+     "id": "error_correction",
+     "personal": true,
+     "title": "تصحيح الأخطاء"
+    },
+    {
+     "id": "favorites",
+     "personal": true,
+     "title": "الأسئلة المفضلة"
+    }
+   ],
+   "icon": "⚡",
+   "id": "metabolism",
+   "name": "Metabolism",
+   "semester": 2,
+   "soon": true
+  },
+  {
+   "enabled": false,
+   "folders": [
+    {
+     "id": "past_exams",
+     "title": "أسئلة امتحانات سنين سابقة"
+    },
+    {
+     "id": "department_book_questions",
+     "title": "أسئلة كتب القسم ومجمعة"
+    },
+    {
+     "id": "department_books_pdf",
+     "title": "كتب الأقسام PDF"
+    },
+    {
+     "id": "lecture_questions",
+     "title": "أسئلة كل محاضرة وإجاباتها"
+    },
+    {
+     "id": "doctor_collections",
+     "title": "تجميعات دكاترة"
+    },
+    {
+     "id": "error_correction",
+     "personal": true,
+     "title": "تصحيح الأخطاء"
+    },
+    {
+     "id": "favorites",
+     "personal": true,
+     "title": "الأسئلة المفضلة"
+    }
+   ],
+   "icon": "🦋",
+   "id": "endocrine",
+   "name": "Endocrine",
+   "semester": 2,
+   "soon": true
+  },
+  {
+   "enabled": false,
+   "folders": [
+    {
+     "id": "past_exams",
+     "title": "أسئلة امتحانات سنين سابقة"
+    },
+    {
+     "id": "department_book_questions",
+     "title": "أسئلة كتب القسم ومجمعة"
+    },
+    {
+     "id": "department_books_pdf",
+     "title": "كتب الأقسام PDF"
+    },
+    {
+     "id": "lecture_questions",
+     "title": "أسئلة كل محاضرة وإجاباتها"
+    },
+    {
+     "id": "doctor_collections",
+     "title": "تجميعات دكاترة"
+    },
+    {
+     "id": "error_correction",
+     "personal": true,
+     "title": "تصحيح الأخطاء"
+    },
+    {
+     "id": "favorites",
+     "personal": true,
+     "title": "الأسئلة المفضلة"
+    }
+   ],
+   "icon": "🧬",
+   "id": "reproductive",
+   "name": "Reproductive",
+   "semester": 2,
+   "soon": true
+  },
+  {
+   "enabled": false,
+   "folders": [
+    {
+     "id": "past_exams",
+     "title": "أسئلة امتحانات سنين سابقة"
+    },
+    {
+     "id": "department_book_questions",
+     "title": "أسئلة كتب القسم ومجمعة"
+    },
+    {
+     "id": "department_books_pdf",
+     "title": "كتب الأقسام PDF"
+    },
+    {
+     "id": "lecture_questions",
+     "title": "أسئلة كل محاضرة وإجاباتها"
+    },
+    {
+     "id": "doctor_collections",
+     "title": "تجميعات دكاترة"
+    },
+    {
+     "id": "error_correction",
+     "personal": true,
+     "title": "تصحيح الأخطاء"
+    },
+    {
+     "id": "favorites",
+     "personal": true,
+     "title": "الأسئلة المفضلة"
+    }
+   ],
+   "icon": "📚",
+   "id": "others",
+   "name": "Others",
+   "semester": 2,
+   "soon": true
+  }
+ ],
+ "schema": 1
+}
