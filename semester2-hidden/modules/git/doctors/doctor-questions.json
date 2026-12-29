@@ -1,0 +1,858 @@
+{
+ "schema": 1,
+ "visibility": "hidden",
+ "status": "staging-not-published",
+ "module": "git",
+ "title": "تجميعات دكاترة",
+ "modes": [
+  "practice",
+  "exam",
+  "revision",
+  "flashcard",
+  "lesson",
+  "mastery"
+ ],
+ "items_total": 3,
+ "items_included": 3,
+ "items": [
+  {
+   "index": 1,
+   "module": "GIT",
+   "subject": "Pharmacology",
+   "doctor_name_as_written": "د حسين",
+   "name_evidence": "stored+source filename: اسئله د حسين ف اخر محاضره الفارما.pdf",
+   "source_type": "Telegram file",
+   "status": "included",
+   "stored_file_name": "اسئله د حسين ف اخر محاضره الفارما.pdf",
+   "stored_path": "files/4th Semester/GIT/Pharmacology/اسئله د حسين ف اخر محاضره الفارما.pdf",
+   "source_file_name_telegram": "اسئله د حسين ف اخر محاضره الفارما.pdf",
+   "telegram_url": "https://t.me/DocReader_Guide_Data/3442",
+   "quiz_id": "",
+   "quiz_url": "",
+   "questions_in_file_documented": "9",
+   "unique_counted_questions_documented": "6",
+   "matched_count": 6,
+   "question_ids": [
+    "GIT-PHAR-000259",
+    "GIT-PHAR-000260",
+    "GIT-PHAR-000261",
+    "GIT-PHAR-000262",
+    "GIT-PHAR-000263",
+    "GIT-PHAR-000264"
+   ],
+   "extracted_questions": [
+    {
+     "id": "GIT-PHAR-000259",
+     "format": "mcq",
+     "type_raw": "MCQ — حالة (Q17)",
+     "module": "git",
+     "subject": "Pharmacology",
+     "q": "An 18-year-old man traveling on vacation in Mexico noted some mild abdominal cramps and three or four unformed stools over the past 24 hours. No blood was seen in the stool. Which of the following drugs would be appropriate to treat the patient's diarrhea?",
+     "options": "A. Magnesium sulfate — B. Bismuth subsalicylate — C. Vancomycin — D. Erythromycin — E. Metoclopramide — F. Sucralfate",
+     "answer": "B. Bismuth subsalicylate.",
+     "explanation": "إسهال مسافرين خفيف مائي غير دموي: الأساس الإماهة، وبزموت سبساليسيلات مضاد إفراز/التهاب ومغطٍّ يقلل عدد مرات البراز. كبريتات المغنيسيوم ملين، والفانكوميسين/الإريثروميسين بلا استطباب، والميتوكلوبراميد محرك يفاقم الإسهال. حذر: ساليسيلات (حساسية أسبرين، أطفال بعد عدوى فيروسية، مضادات تخثر) وبراز/لسان أسود.",
+     "lesson": "Lecture 1503 — Antidiarrheals — traveler's diarrhea / bismuth subsalicylate",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "اسئله د حسين ف اخر محاضره الفارما.pdf",
+       "raw": "اسئله د حسين ف اخر محاضره الفارما.pdf — Telegram https://t.me/DocReader_Guide_Data/3442 — صفحة PDF 4 — Q17"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-PHAR-000260",
+     "format": "mcq",
+     "type_raw": "MCQ — حالة (Q30)",
+     "module": "git",
+     "subject": "Pharmacology",
+     "q": "A 71-year-old man with terminal metastatic lung cancer had been hospitalized for 3 months. His renal function had deteriorated, and laboratory results showed serum creatinine 4.5 mg/dL (normal 0.9–1.2 mg/dL) and blood urea nitrogen (BUN) 75 mg/dL (normal 6–20 mg/dL). Because of poor food intake, immobility, and requirement for an opioid analgesia, the patient was severely constipated and required daily laxative therapy. Which of the following would be a suitable laxative for this patient?",
+     "options": "A. Lactulose — B. Castor oil — C. Magnesium hydroxide — D. Sodium phosphate — E. Mineral oil",
+     "answer": "A. Lactulose.",
+     "explanation": "في قصور كلوي شديد تُتجنب أملاح المغنيسيوم (hypermagnesemia) وفوسفات الصوديوم (hyperphosphatemia/hypocalcemia وعبء صوديوم)، والزيت المعدني خطر استنشاق رئوي خاصة عند وهن/استلقاء، وزيت الخروع مغص وإسهال قاسٍ. اللاكتولوز لا يُمتص تقريبًا وآمن كلويًا، وإن سبب غازات. عمليًا PEG غالبًا ألطف لكنه غائب من الخيارات.",
+     "lesson": "Lecture 1503 — Laxatives — renal failure / opioid-induced constipation",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "اسئله د حسين ف اخر محاضره الفارما.pdf",
+       "raw": "اسئله د حسين ف اخر محاضره الفارما.pdf — Telegram https://t.me/DocReader_Guide_Data/3442 — صفحة PDF 5 — Q30"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-PHAR-000261",
+     "format": "mcq",
+     "type_raw": "MCQ — حالة (Q31)",
+     "module": "git",
+     "subject": "Pharmacology",
+     "q": "A 74-year-old patient suffering from chronic constipation complained of very loose stools after a treatment with bisacodyl, one tablet daily for 1 week. Which of the following would be the best advice to give to this patient?",
+     "options": "A. There is no cause for alarm; the situation is self-limiting. — B. Continue bisacodyl, but take the medication with a small snack. — C. Continue bisacodyl and add lactulose. — D. Discontinue bisacodyl and increase fiber and fluid intake. — E. Discontinue bisacodyl and switch to castor oil.",
+     "answer": "D. Discontinue bisacodyl and increase fiber and fluid intake.",
+     "explanation": "براز سائل جدًا بعد منبه يومي أسبوعًا يعني جرعة زائدة على حاجته؛ يُوقف/يُخفف المنبه ويُبنى نظام ألياف وسوائل (ويمكن ملين ألطف مثل PEG/ألياف عند الحاجة). الاستمرار أو إضافة لاكتولوز أو التبديل لزيت خروع يفاقم الإسهال والجفاف عند مسن.",
+     "lesson": "Lecture 1503 — Laxatives — bisacodyl overuse advice",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "اسئله د حسين ف اخر محاضره الفارما.pdf",
+       "raw": "اسئله د حسين ف اخر محاضره الفارما.pdf — Telegram https://t.me/DocReader_Guide_Data/3442 — صفحة PDF 6 — Q31"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-PHAR-000262",
+     "format": "mcq",
+     "type_raw": "MCQ — حالة (Q35)",
+     "module": "git",
+     "subject": "Pharmacology",
+     "q": "A 59-year-old woman suffering from chronic constipation routinely self-administered milk of magnesia (magnesium hydroxide) daily. Which of the following actions most likely mediated the laxative effect of the drug?",
+     "options": "A. Inhibition of cholecystokinin release — B. Retention of water in the vessels by osmosis — C. Lubrication of fecal material — D. Stretching of the intestinal wall — E. Formation of a bulky emollient gel",
+     "answer": "B. Retention of water by osmosis — في تجويف الأمعاء (intestinal lumen)، لا في الأوعية كما طُبع الخيار.",
+     "explanation": "هيدروكسيد المغنيسيوم ملين أسموزي/ملحي يحتفظ بالماء في لمعة القولون فيلين البراز ويحفز التمعج؛ تمدد الجدار أثر ثانوي. نفس عيب صياغة سؤال 15 (لاكتولوز) لكن الدواء هنا مغنيسيوم.",
+     "lesson": "Lecture 1503 — Laxatives — osmotic / magnesium hydroxide mechanism",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "اسئله د حسين ف اخر محاضره الفارما.pdf",
+       "raw": "اسئله د حسين ف اخر محاضره الفارما.pdf — Telegram https://t.me/DocReader_Guide_Data/3442 — صفحة PDF 7 — Q35"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-PHAR-000263",
+     "format": "mcq",
+     "type_raw": "MCQ — حالة (Q36)",
+     "module": "git",
+     "subject": "Pharmacology",
+     "q": "A 41-year-old woman complained to her physician of increasing frequency and urgency of bowel movements that she attributed to increased stress at work. The woman was diagnosed with spastic colon 4 years ago but was able to tolerate the symptoms until recently, when she noted the increasing frequency of bowel movements. A drug from which of the following classes could be appropriate to treat the patient's disorder?",
+     "options": "A. Opioid agonists — B. Serotonergic agonists — C. Muscarinic agonists — D. H1 agonists — E. Adrenergic antagonists — F. GABAergic antagonists",
+     "answer": "A. Opioid agonists (مثل loperamide طرفيًا).",
+     "explanation": "«القولون التشنجي» مصطلح قديم لـIBS المصحوب بإسهال؛ ناهضات μ الأفيونية الطرفية كاللوبراميد تقلل التمعج والإلحاح. ناهضات السيروتونين تزيد الحركة (المفيدة مضادات 5-HT3 مختارة لا ناهضات)، وناهضات المسكارين/H1 تفاقم الإسهال. لا يُقصد أفيونات جهازية مسببة للاعتماد.",
+     "lesson": "Lecture 1503 — Antidiarrheals — IBS with diarrhea / opioid agonists",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "اسئله د حسين ف اخر محاضره الفارما.pdf",
+       "raw": "اسئله د حسين ف اخر محاضره الفارما.pdf — Telegram https://t.me/DocReader_Guide_Data/3442 — صفحة PDF 8 — Q36"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-PHAR-000264",
+     "format": "mcq",
+     "type_raw": "MCQ — حالة (Q38)",
+     "module": "git",
+     "subject": "Pharmacology",
+     "q": "A 24-year-old woman in her second trimester of pregnancy complained of constipation at a routine prenatal visit. The physician instructed the woman to maintain bowel function by drinking plenty of water, increasing bulk in the diet with vegetables, and taking a laxative daily. Which of the following laxatives would be most appropriate for this patient?",
+     "options": "A. Castor oil — B. Senna — C. Docusate — D. Magnesium hydroxide — E. Sodium sulfate",
+     "answer": "C. Docusate (المقصودة امتحانيًا بين الخيارات).",
+     "explanation": "الدوكوسات مطرٍّ للبراز قليل الامتصاص ويُعد آمنًا في الحمل، وزيت الخروع ممنوع لانقباض الرحم، وكبريتات الصوديوم عبء أملاح غير مناسب يوميًا. تحديث: فعالية الدوكوسات ضعيفة بالأدلة، والأفضل عمليًا ألياف/PEG/لاكتولوز؛ وهيدروكسيد المغنيسيوم قصير الأمد والسنا قصير الأمد مقبولان عمومًا في الحمل عند الحاجة، فلا إجابة وحيدة نظيفة بصياغة «daily».",
+     "lesson": "Lecture 1503 — Laxatives in pregnancy — docusate",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "اسئله د حسين ف اخر محاضره الفارما.pdf",
+       "raw": "اسئله د حسين ف اخر محاضره الفارما.pdf — Telegram https://t.me/DocReader_Guide_Data/3442 — صفحة PDF 9 — Q38"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Q12 already existing; Q13/Q15 documented variants/duplicates"
+  },
+  {
+   "index": 2,
+   "module": "GIT",
+   "subject": "Pharmacology",
+   "doctor_name_as_written": "د.محمد هشام",
+   "name_evidence": "stored+source filename: حل أسئلة د.محمد هشام_نسخة.pdf",
+   "source_type": "Telegram file",
+   "status": "included",
+   "stored_file_name": "حل أسئلة د.محمد هشام_نسخة.pdf",
+   "stored_path": "files/4th Semester/GIT/Pharmacology/حل أسئلة د.محمد هشام_نسخة.pdf",
+   "source_file_name_telegram": "حل أسئلة د.محمد هشام_نسخة.pdf",
+   "telegram_url": "https://t.me/DocReader_Guide_Data/3444",
+   "quiz_id": "",
+   "quiz_url": "",
+   "questions_in_file_documented": "13",
+   "unique_counted_questions_documented": "4",
+   "matched_count": 4,
+   "question_ids": [
+    "GIT-PHAR-000265",
+    "GIT-PHAR-000266",
+    "GIT-PHAR-000267",
+    "GIT-PHAR-000268"
+   ],
+   "extracted_questions": [
+    {
+     "id": "GIT-PHAR-000265",
+     "format": "mcq",
+     "type_raw": "MCQ (Q5)",
+     "module": "git",
+     "subject": "Pharmacology",
+     "q": "Drug useful in hepatic encephalopathy is:",
+     "options": "(a) Magnesium sulphate — (b) Lactulose — (c) Bisacodyl — (d) Biphosphonates [bisphosphonates]",
+     "answer": "(b) Lactulose.",
+     "explanation": "اللاكتولوز يحمّض القولون فيحبس الأمونيا NH4+ غير الممتصة ويُخرجها ملينًا أسموزيًا. كبريتات المغنيسيوم والبيساكوديل ملينان لا يعالجان الأمونيا، والبيسفوسفونات للعظام. نظير مباشر لأسئلة 16/74/171/208 لكنه جذع MCQ جديد في هذا المصدر.",
+     "lesson": "Lecture 1507 — Hepatic encephalopathy — lactulose",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "حل أسئلة د.محمد هشام_نسخة.pdf",
+       "raw": "حل أسئلة د.محمد هشام_نسخة.pdf — Telegram https://t.me/DocReader_Guide_Data/3444 — صفحة PDF 6 — Q5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-PHAR-000266",
+     "format": "mcq",
+     "type_raw": "MCQ (Q6)",
+     "module": "git",
+     "subject": "Pharmacology",
+     "q": "The success of oral rehydration therapy of diarrhea depends upon which of the following processes in the intestinal mucosa?",
+     "options": "(a) Sodium pump mediated Na+ absorption — (b) Glucose coupled Na+ absorption — (c) Bicarbonate coupled Na+ absorption — (d) Passive Na+ diffusion secondary to nutrient absorption",
+     "answer": "(b) Glucose coupled Na+ absorption.",
+     "explanation": "ناقل SGLT1 يقترن امتصاص الجلوكوز بالصوديوم ويبقى سليمًا في معظم الإسهالات الإفرازية، فيسحب الماء أسموزيًا ويعوض الجفاف؛ لذلك يحتوي ORS على جلوكوز وصوديوم بنسبة محسوبة.",
+     "lesson": "Lecture 1503 — Antidiarrheals / diarrhea — oral rehydration therapy mechanism",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "حل أسئلة د.محمد هشام_نسخة.pdf",
+       "raw": "حل أسئلة د.محمد هشام_نسخة.pdf — Telegram https://t.me/DocReader_Guide_Data/3444 — صفحة PDF 7 — Q6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-PHAR-000267",
+     "format": "mcq",
+     "type_raw": "MCQ (Q7)",
+     "module": "git",
+     "subject": "Pharmacology",
+     "q": "A small amount of atropine is added to diphenoxylate in order to:",
+     "options": "(a) Suppress associated vomiting of gastroenteritis — (b) Augment the anti-motility action of diphenoxylate — (c) Block side effects of diphenoxylate — (d) Discourage overdose and abuse of diphenoxylate",
+     "answer": "(d) Discourage overdose and abuse of diphenoxylate.",
+     "explanation": "كمية الأتروبين دون علاجية للإسهال، لكنها عند الإفراط تسبب جفافًا وتسرع قلب وارتباكًا مزعجًا يردع إساءة استعمال الديفينوكسيلات الأفيوني. نظير سؤال 190 وبند Lomotil في مصدر 4542، بصياغة MCQ جديدة.",
+     "lesson": "Lecture 1503 — Antidiarrheals — diphenoxylate/atropine",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "حل أسئلة د.محمد هشام_نسخة.pdf",
+       "raw": "حل أسئلة د.محمد هشام_نسخة.pdf — Telegram https://t.me/DocReader_Guide_Data/3444 — صفحة PDF 8 — Q7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-PHAR-000268",
+     "format": "mcq",
+     "type_raw": "MCQ (Q8)",
+     "module": "git",
+     "subject": "Pharmacology",
+     "q": "Bisacodyl is classified as which one of the following types of laxatives?",
+     "options": "(a) Bulk forming — (b) Stool softner [softener] — (c) Stimulant purgative — (d) Osmotic purgative",
+     "answer": "(c) Stimulant purgative.",
+     "explanation": "البيساكوديل منبه معوي يزيد حركة القولون وإفرازه بعد تحوله لصيغته الفعالة، وليس مكوّن كتلة ولا مطريًا ولا أسموزيًا. نظير سؤال 71 بصياغة تصنيف مباشرة جديدة.",
+     "lesson": "Lecture 1503 — Laxatives — bisacodyl classification",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "حل أسئلة د.محمد هشام_نسخة.pdf",
+       "raw": "حل أسئلة د.محمد هشام_نسخة.pdf — Telegram https://t.me/DocReader_Guide_Data/3444 — صفحة PDF 9 — Q8"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "remaining MCQ documented duplicates/overlap"
+  },
+  {
+   "index": 9,
+   "module": "GIT",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Dr Aml",
+   "name_evidence": "DocReader item title as shown: Dr Aml | Urea",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "1206",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/1206",
+   "questions_in_file_documented": "26",
+   "unique_counted_questions_documented": "25",
+   "matched_count": 25,
+   "question_ids": [
+    "GIT-BIOC-000029",
+    "GIT-BIOC-000030",
+    "GIT-BIOC-000031",
+    "GIT-BIOC-000032",
+    "GIT-BIOC-000033",
+    "GIT-BIOC-000034",
+    "GIT-BIOC-000035",
+    "GIT-BIOC-000036",
+    "GIT-BIOC-000037",
+    "GIT-BIOC-000038",
+    "GIT-BIOC-000039",
+    "GIT-BIOC-000040",
+    "GIT-BIOC-000041",
+    "GIT-BIOC-000042",
+    "GIT-BIOC-000043",
+    "GIT-BIOC-000044",
+    "GIT-BIOC-000045",
+    "GIT-BIOC-000046",
+    "GIT-BIOC-000047",
+    "GIT-BIOC-000048",
+    "GIT-BIOC-000049",
+    "GIT-BIOC-000050",
+    "GIT-BIOC-000051",
+    "GIT-BIOC-000052",
+    "GIT-BIOC-000054"
+   ],
+   "extracted_questions": [
+    {
+     "id": "GIT-BIOC-000029",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "Urea has two amino groups, one derived from ammonia and the other from ________.",
+     "options": "A. Fumarate\nB. Aspartate\nC. Succinate\nD. Oxaloacetate",
+     "answer": "B",
+     "explanation": "النيتروجين الثاني يدخل مع aspartate في خطوة argininosuccinate synthetase.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 4 (Urea cycle Q1)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000030",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "The carbon atom of urea is supplied by ________.",
+     "options": "A. Carbon dioxide\nB. Aspartate\nC. Carboxylic acid\nD. Oxalic acid",
+     "answer": "A",
+     "explanation": "يدخل CO2 (بيكربونات) في تكوين carbamoyl phosphate.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 4 (Q2)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000031",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "The first two enzymes of the urea cycle are present in:",
+     "options": "A. Cytosol\nB. Chloroplast\nC. Mitochondria\nD. Lysosomes",
+     "answer": "C",
+     "explanation": "CPS I وornithine transcarbamoylase في مصفوفة الميتوكوندريا، وباقي الإنزيمات سيتوسولية.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 4 (Q3)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000032",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "CPS I of mitochondria catalyzes condensation of ammonia and carbon dioxide to form:",
+     "options": "A. Urea\nB. Citrulline\nC. Ornithine\nD. Carbamoyl phosphate",
+     "answer": "D",
+     "explanation": "هي الخطوة الأولى والمحددة لمعدل الدورة.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 4 (Q4)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000033",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "________ produced in the 4th step of the urea cycle enters the TCA cycle.",
+     "options": "A. Fumarate\nB. Arginine (مكتوبة Arginite في المصدر)\nC. Aspartate\nD. Urea",
+     "answer": "A",
+     "explanation": "شطر argininosuccinate يعطي arginine وfumarate الذي يدخل Krebs (Krebs bicycle).",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 4-5 (Q5)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000034",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "________ is the immediate precursor of urea.",
+     "options": "A. Aspartate\nB. Ammonia\nC. Fumarate\nD. Arginine",
+     "answer": "D",
+     "explanation": "arginase يشطر arginine إلى urea وornithine.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 5 (Q6)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000035",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "Which enzyme is responsible for regeneration of ornithine?",
+     "options": "A. Asparaginase\nB. Ornithase\nC. Arginase\nD. Argininosuccinase",
+     "answer": "C",
+     "explanation": "arginase يعيد توليد ornithine لبدء دورة جديدة.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 5 (Q7)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000036",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "What is the cofactor/activator of CPS I?",
+     "options": "A. NAC\nB. NAG\nC. NAD",
+     "answer": "B",
+     "explanation": "N-acetylglutamate منشّط ألوستيري إجباري لـCPS I. ملحوظة: المصدر يعرض ثلاثة اختيارات فقط.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 5 (Q8)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000037",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "The number of high-energy phosphates used in formation of one molecule of urea is:",
+     "options": "A. 3 ATP\nB. 4 ATP\nC. 2 ATP\nD. 5 ATP",
+     "answer": "B",
+     "explanation": "تُستهلك 3 جزيئات ATP لكن 4 روابط عالية الطاقة لأن ATP يتحول إلى AMP + PPi في خطوة argininosuccinate synthetase.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 5 (Q8 مكرر الترقيم في المصدر)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000038",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "A compound serving as a link between the citric acid cycle and urea cycle is:",
+     "options": "A. Malate\nB. Citrate\nC. Succinate\nD. Fumarate",
+     "answer": "D",
+     "explanation": "fumarate الناتج من الدورة يدخل Krebs ويتحول إلى oxaloacetate ثم aspartate.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 5-6 (Q9)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000039",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "The two nitrogen atoms in urea are contributed by:",
+     "options": "A. Ammonia and glutamate\nB. Glutamine and glutamate\nC. Ammonia and aspartate\nD. Ammonia and alanine",
+     "answer": "C",
+     "explanation": "نيتروجين من الأمونيا الحرة ونيتروجين من aspartate.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 6 (Q10)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000040",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "The major end product of protein nitrogen metabolism in man is:",
+     "options": "A. Glycine\nB. Uric acid\nC. Urea\nD. NH3",
+     "answer": "C",
+     "explanation": "الإنسان ureotelic؛ اليوريا هي صورة إفراز النيتروجين الرئيسة.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 6 (Q11)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000041",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "The main site of urea synthesis in mammals is:",
+     "options": "A. Liver\nB. Skin\nC. Intestine\nD. Kidney",
+     "answer": "A",
+     "explanation": "الدورة الكاملة تعمل في خلايا الكبد فقط.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 6 (Q12)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000042",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "The enzymes of urea synthesis are found in:",
+     "options": "A. Mitochondria only\nB. Cytosol only\nC. Both mitochondria and cytosol\nD. Nucleus",
+     "answer": "C",
+     "explanation": "إنزيمان ميتوكوندريان وثلاثة سيتوسولية.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 6 (Q13)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000043",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "Control of the urea cycle involves the enzyme:",
+     "options": "A. Carbamoyl phosphate synthetase\nB. Ornithine transcarbamoylase\nC. Argininosuccinase\nD. Arginase",
+     "answer": "A",
+     "explanation": "CPS I هي الخطوة المحددة للمعدل وتُنشَّط بـNAG.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 6 (Q14)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000044",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "An organ extremely sensitive to ammonia toxicity is:",
+     "options": "A. Liver\nB. Brain\nC. Kidney\nD. Heart",
+     "answer": "B",
+     "explanation": "الدماغ يفتقر دورة يوريا كاملة ويتأثر باستنزاف α-ketoglutarate ووذمة glutamine.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 6 (Q15)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000045",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "In humans, NH3 is detoxified in the liver as:",
+     "options": "A. Creatinine\nB. Uric acid\nC. Urea\nD. Uronic acid",
+     "answer": "C",
+     "explanation": "تحويل الأمونيا السامة إلى يوريا ذوّابة غير سامة نسبيًا.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 7 (Q16)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000046",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "NAG is an allosteric activator of:",
+     "options": "A. CPS I\nB. CPS II\nC. Ornithine transcarbamoylase\nD. Arginase",
+     "answer": "A",
+     "explanation": "N-acetylglutamate ينشّط CPS I الميتوكوندرية لا CPS II السيتوسولية لبناء البيريميدينات.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 7 (Q17)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000047",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "The amino acid continuously regenerated in the urea cycle is:",
+     "options": "A. Arginine\nB. Ornithine\nC. Citrulline\nD. Aspartate",
+     "answer": "B",
+     "explanation": "ornithine حامل يتجدد في نهاية كل دورة.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 7 (Q18)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000048",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "Which mitochondrial urea-cycle enzyme catalyzes formation of citrulline from ornithine and carbamoyl phosphate?",
+     "options": "A. Carbamoyl phosphate synthetase I.\nB. Ornithine transcarbamoylase.\nC. Argininosuccinate lyase.\nD. Arginase.",
+     "answer": "B. Ornithine transcarbamoylase.",
+     "explanation": "ينقل ornithine transcarbamoylase مجموعة الكاربامويل من carbamoyl phosphate إلى الأورنيثين مكوّنًا السيترولين داخل ميتوكوندريا خلايا الكبد.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 7 (Q19)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000049",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "Urea is formed from which toxic material?",
+     "options": "A. CO2\nB. Ammonia\nC. Uric acid\nD. All of the above",
+     "answer": "B",
+     "explanation": "المادة السامة المقصودة هي الأمونيا.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 7 (Q20)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000050",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "The urea cycle provides an intermediate for which pathway?",
+     "options": "A. Glycolysis\nB. HMP shunt\nC. TCA cycle\nD. Gluconeogenesis",
+     "answer": "C",
+     "explanation": "fumarate يربط الدورتين.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 7-8 (Q21)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000051",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "Which of the following is the rate-limiting step of the urea cycle?",
+     "options": "A. Synthesis of citrulline\nB. Synthesis of carbamoyl phosphate\nC. Synthesis of arginine\nD. Synthesis of ornithine",
+     "answer": "B",
+     "explanation": "خطوة CPS I هي المحددة للمعدل.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 8 (Q22)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000052",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "How many ATP are required for formation of carbamoyl phosphate?",
+     "options": "A. 2\nB. 3\nC. 4\nD. 1",
+     "answer": "A",
+     "explanation": "CPS I تستهلك جزيئي ATP.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 8 (Q23)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "GIT-BIOC-000054",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "git",
+     "subject": "Biochemistry",
+     "q": "Which of the following compounds are formed in the urea cycle?",
+     "options": "A. Argininosuccinate\nB. Ornithine\nC. Fumarate\nD. All of the above",
+     "answer": "D",
+     "explanation": "الثلاثة وسائط/نواتج في الدورة.",
+     "lesson": "Urea Cycle",
+     "image": "",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Biochemistry GIT Questions March 2025.pdf",
+       "raw": "Biochemistry GIT Questions March 2025.pdf — صفحة 8-9 (Q25)"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Urea"
+  }
+ ]
+}

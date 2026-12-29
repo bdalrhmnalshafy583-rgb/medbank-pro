@@ -1,0 +1,2873 @@
+{
+ "schema": 1,
+ "visibility": "hidden",
+ "status": "staging-not-published",
+ "module": "others",
+ "title": "تجميعات دكاترة",
+ "modes": [
+  "practice",
+  "exam",
+  "revision",
+  "flashcard",
+  "lesson",
+  "mastery"
+ ],
+ "items_total": 2,
+ "items_included": 1,
+ "items": [
+  {
+   "index": 7,
+   "module": "Others",
+   "subject": "Patient Safety",
+   "doctor_name_as_written": "Dr. M. Morshdy",
+   "name_evidence": "source filename: answered patient safety mcq bank Dr. M. Morshdy 2025.pdf",
+   "source_type": "Telegram file",
+   "status": "included",
+   "stored_file_name": "Answered Patient Safety MCQ Bank 2025.pdf",
+   "stored_path": "files/4th Semester/Patient Safety/Answered Patient Safety MCQ Bank 2025.pdf",
+   "source_file_name_telegram": "answered patient safety mcq bank Dr. M. Morshdy 2025.pdf",
+   "telegram_url": "",
+   "quiz_id": "",
+   "quiz_url": "",
+   "questions_in_file_documented": "112",
+   "unique_counted_questions_documented": "95",
+   "matched_count": 95,
+   "question_ids": [
+    "PS-QUES-000001",
+    "PS-QUES-000002",
+    "PS-QUES-000003",
+    "PS-QUES-000004",
+    "PS-QUES-000005",
+    "PS-QUES-000006",
+    "PS-QUES-000007",
+    "PS-QUES-000008",
+    "PS-QUES-000009",
+    "PS-QUES-000010",
+    "PS-QUES-000011",
+    "PS-QUES-000012",
+    "PS-QUES-000013",
+    "PS-QUES-000014",
+    "PS-QUES-000015",
+    "PS-QUES-000016",
+    "PS-QUES-000017",
+    "PS-QUES-000018",
+    "PS-QUES-000019",
+    "PS-QUES-000020",
+    "PS-QUES-000021",
+    "PS-QUES-000022",
+    "PS-QUES-000023",
+    "PS-QUES-000024",
+    "PS-QUES-000025",
+    "PS-QUES-000026",
+    "PS-QUES-000027",
+    "PS-QUES-000028",
+    "PS-QUES-000029",
+    "PS-QUES-000030",
+    "PS-QUES-000031",
+    "PS-QUES-000032",
+    "PS-QUES-000033",
+    "PS-QUES-000034",
+    "PS-QUES-000035",
+    "PS-QUES-000036",
+    "PS-QUES-000037",
+    "PS-QUES-000038",
+    "PS-QUES-000039",
+    "PS-QUES-000040",
+    "PS-QUES-000041",
+    "PS-QUES-000042",
+    "PS-QUES-000043",
+    "PS-QUES-000044",
+    "PS-QUES-000045",
+    "PS-QUES-000046",
+    "PS-QUES-000047",
+    "PS-QUES-000048",
+    "PS-QUES-000050",
+    "PS-QUES-000051",
+    "PS-QUES-000052",
+    "PS-QUES-000053",
+    "PS-QUES-000054",
+    "PS-QUES-000055",
+    "PS-QUES-000056",
+    "PS-QUES-000057",
+    "PS-QUES-000058",
+    "PS-QUES-000059",
+    "PS-QUES-000060",
+    "PS-QUES-000061",
+    "PS-QUES-000062",
+    "PS-QUES-000063",
+    "PS-QUES-000064",
+    "PS-QUES-000065",
+    "PS-QUES-000066",
+    "PS-QUES-000067",
+    "PS-QUES-000068",
+    "PS-QUES-000069",
+    "PS-QUES-000070",
+    "PS-QUES-000071",
+    "PS-QUES-000072",
+    "PS-QUES-000073",
+    "PS-QUES-000074",
+    "PS-QUES-000075",
+    "PS-QUES-000076",
+    "PS-QUES-000077",
+    "PS-QUES-000078",
+    "PS-QUES-000079",
+    "PS-QUES-000080",
+    "PS-QUES-000081",
+    "PS-QUES-000082",
+    "PS-QUES-000083",
+    "PS-QUES-000084",
+    "PS-QUES-000085",
+    "PS-QUES-000086",
+    "PS-QUES-000087",
+    "PS-QUES-000088",
+    "PS-QUES-000089",
+    "PS-QUES-000090",
+    "PS-QUES-000091",
+    "PS-QUES-000092",
+    "PS-QUES-000093",
+    "PS-QUES-000094",
+    "PS-QUES-000095",
+    "PS-QUES-000096"
+   ],
+   "extracted_questions": [
+    {
+     "id": "PS-QUES-000001",
+     "format": "written",
+     "type_raw": "مصطلح علمي (Written)",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Write the scientific term: The absence of preventable harm to a patient during the process of health care and reduction of risk of unnecessary harm associated with healthcare to an acceptable minimum.",
+     "options": "لا يوجد (مقالي/مصطلح علمي)",
+     "answer": "Patient safety (سلامة المريض).",
+     "explanation": "هذا هو تعريف منظمة الصحة العالمية لسلامة المريض: غياب الضرر الذي يمكن الوقاية منه وتقليل خطر الضرر غير الضروري إلى حد مقبول، لا إلغاء كل خطر مطلقًا.",
+     "lesson": "تعريف سلامة المريض",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 39، Q1 (الإجابة النموذجية صفحة 40)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000002",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "All the following are wrong as regard patient safety EXCEPT:",
+     "options": "a) It is the absence of preventable harm to a patient during primary health care.\nb) It targets to every patient receives safe health care, without risks and harm, at specific time and places.\nc) Hippocrates says “first do harm”\nd) To encourages confession and exchange of information in the event of errors.",
+     "answer": "d) To encourages confession and exchange of information in the event of errors.",
+     "explanation": "سلامة المريض تشمل كل مستويات الرعاية لا الرعاية الأولية فقط، ولا تعني انعدام الخطر مطلقًا، ومبدأ أبقراط «أولًا لا تضر»؛ أما تشجيع الإبلاغ وتبادل المعلومات عند الخطأ فهو الصحيح.",
+     "lesson": "تعريف سلامة المريض وثقافة الإبلاغ",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 40، Q7 (الإجابة النموذجية في الصفحة نفسها)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000003",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "In healthcare what is patient safety referring to?",
+     "options": "a) The nursing care plan and physician orders\nb) Prevention of actual or potential harm\nc) Detailed reports of staff performance\nd) Regulations regarding staffing of hospitals",
+     "answer": "b) Prevention of actual or potential harm.",
+     "explanation": "جوهر سلامة المريض منع الضرر الفعلي والمحتمل المرتبط بالرعاية، وليست مجرد خطط تمريض أو تقارير أداء أو لوائح توظيف.",
+     "lesson": "تعريف سلامة المريض",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 28، سؤال 71"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 6، سؤال 22 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000004",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Healthcare safety culture:",
+     "options": "a) medical staff only\nb) developed performance only\nc) improvement measures surrounding safety outcomes only\nd) all of above",
+     "answer": "d) all of above (حسب مفتاح المصدر).",
+     "explanation": "تنبيه صياغة: الاختيارات مبتورة و«all of above» لا يستقيم حرفيًا مع كلمة only في كل اختيار؛ المقصود في المقرر أن ثقافة السلامة تشمل الطاقم وتطوير الأداء وقياس نتائج السلامة معًا، لا عنصرًا واحدًا. علّمتها غير مؤكدة الصياغة.",
+     "lesson": "ثقافة سلامة الرعاية الصحية",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 12، سؤال 26"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحة 4، سؤال 12"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 2 2022.pdf",
+       "raw": "Patient Safety Formative 2 2022.pdf — صفحتا 3-4، سؤال 10"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحة 4، سؤال 12"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحتا 4-5، سؤال 12 (بلا مفتاح)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000005",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "The importance of Healthcare safety culture is to:",
+     "options": "a) reduced patient harm\nb) increase Healthcare facilities\nc) decrease Healthcare cost\nd) increase Healthcare outcome",
+     "answer": "a) reduced patient harm.",
+     "explanation": "الهدف الأول لثقافة السلامة تقليل ضرر المرضى؛ تحسين النتائج وخفض التكلفة آثار تبعية لا الغاية المباشرة في صياغة السؤال.",
+     "lesson": "ثقافة سلامة الرعاية الصحية",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 13، سؤال 27"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحة 5، سؤال 13"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحة 4، سؤال 13"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحتا 6-7، سؤال 17 (بلا مفتاح)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 1، سؤال 2 (علامة على a)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 2، سؤال 5 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000006",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Just culture means:",
+     "options": "a) recognizes errors as individual failures rather than system failures\nb) recognizes errors as system failures rather than individual failures\nc) instead of incident reporting data\nd) only punishment to individual only",
+     "answer": "b) recognizes errors as system failures rather than individual failures.",
+     "explanation": "الثقافة العادلة تنظر للخطأ غالبًا كفشل نظام وتشجع الإبلاغ والتعلم، مع مساءلة متناسبة عن السلوك المتهور؛ ليست لومًا فرديًا ولا عقابًا فقط. صياغة المصدر مبسطة.",
+     "lesson": "Just culture",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 13، سؤال 28"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 2، سؤال 6 (علامة على b)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000007",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "What is a culture of patient safety?",
+     "options": "a) culture where the group has similar beliefs\nb) culture that defines who you are as a person\nc) culture where the staff are identify issues before they happen\nd) culture of happy well paid employees",
+     "answer": "c) culture where the staff identify issues before they happen.",
+     "explanation": "ثقافة السلامة استباقية: يرصد العاملون المخاطر ويبلغون عنها قبل وقوع الضرر، في بيئة لا تخيف المُبلِّغ.",
+     "lesson": "ثقافة سلامة المريض",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 31، سؤال 78"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000008",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "The largest influences on safety culture EXCEPT:",
+     "options": "a) Evidence-based\nb) Communication\nc) Just culture\nd) Blamed and punitive",
+     "answer": "d) Blamed and punitive.",
+     "explanation": "الممارسة المبنية على الدليل والتواصل والثقافة العادلة تدعم ثقافة السلامة، أما اللوم والعقاب فيقمعان الإبلاغ ويضعفانها.",
+     "lesson": "مؤثرات ثقافة السلامة",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 32، سؤال 80"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000009",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "The following has positive effect in patient safety EXCEPT:",
+     "options": "a) Proper team communications\nb) Situation awareness\nc) Inadequate work environment\nd) Safety tools",
+     "answer": "c) Inadequate work environment.",
+     "explanation": "التواصل الجيد والوعي بالموقف وأدوات السلامة تحسّن السلامة، بينما بيئة العمل غير الملائمة (ازدحام، نقص طاقم، إرهاق) تزيد الخطأ.",
+     "lesson": "عوامل مؤثرة في سلامة المريض",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 20، سؤال 46، وصفحة 32، سؤال 82 (تكرار)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحتا 8-9، سؤال 24"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 2 2022.pdf",
+       "raw": "Patient Safety Formative 2 2022.pdf — صفحة 6، سؤال 19"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحة 8، سؤال 24"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحة 10، سؤال 27 (بلا مفتاح)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000010",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Who is responsible for patient safety?",
+     "options": "a) Doctors\nb) Nurses\nc) Patients\nd) Everyone",
+     "answer": "d) Everyone.",
+     "explanation": "سلامة المريض مسؤولية مشتركة: الأطباء والتمريض والإدارة والخدمات المساندة والمريض نفسه شريك فيها.",
+     "lesson": "المسؤولية عن سلامة المريض",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 28، سؤال 70"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 4، سؤال 15 (علامة على d)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000011",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Choose from the following, who is responsible for Patient safety?",
+     "options": "a) Physicians\nb) Administrators\nc) Financial counters\nd) Health care givers",
+     "answer": "d) Health care givers.",
+     "explanation": "بين هذه الاختيارات مقدمو الرعاية الصحية هم المسؤولون مباشرة؛ ولا يتعارض هذا مع أن السلامة مسؤولية الجميع في السؤال السابق، فالمحاسبون الماليون ليسوا فريق رعاية.",
+     "lesson": "المسؤولية عن سلامة المريض",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 38، سؤال 99"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 3، سؤال 9 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000012",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "A group of people working with common objectives or goals is known as a _________:",
+     "options": "a) Team\nb) Teamwork\nc) Group\nd) Club",
+     "answer": "a) Team.",
+     "explanation": "الفريق مجموعة تعمل لأهداف مشتركة؛ أما teamwork فهو سلوك/عمل الفريق التعاوني نفسه كما في السؤال التالي.",
+     "lesson": "الفريق والعمل الجماعي",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 26، سؤال 64"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 5، سؤال 20 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000013",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "The cumulative action of a team in which an individual member keeps aside his/her interests and opinions to fulfill the objectives or goal of the group is known as _________:",
+     "options": "a) Team\nb) Teamwork\nc) Group\nd) Club",
+     "answer": "b) Teamwork.",
+     "explanation": "العمل الجماعي هو الجهد التراكمي التعاوني الذي يقدّم فيه العضو هدف الفريق على مصلحته الفردية.",
+     "lesson": "الفريق والعمل الجماعي",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 26، سؤال 65"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 4، سؤال 14 (صياغة group of peoples، علامة على b)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000014",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Which of the following is not a benefit of teamwork?",
+     "options": "a) Improved solutions to quality problems\nb) Improved ownership of solutions\nc) Improved communications\nd) Decline in integration",
+     "answer": "d) Decline in integration.",
+     "explanation": "العمل الجماعي يحسّن الحلول والشعور بالملكية والتواصل والتكامل، لا يقلل التكامل.",
+     "lesson": "فوائد العمل الجماعي",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 27، سؤال 66"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000015",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Not Characteristics for successful teams:",
+     "options": "a) Measurable\nb) Effective\nc) leadership\nd) Mendacious",
+     "answer": "d) Mendacious (كاذب/مخادع).",
+     "explanation": "الفريق الناجح له قيادة فعالة وأهداف قابلة للقياس وصدق وشفافية؛ الكذب يناقض الثقة اللازمة للسلامة.",
+     "lesson": "خصائص الفريق الناجح",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 27، سؤال 67"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000016",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "In dealing with patient safety, which one of the following can be excluded from the team of patient safety?",
+     "options": "a) Patients\nb) Doctors\nc) Nurses\nd) Managers",
+     "answer": "a) Patients (حسب مفتاح المصدر وعلامة Final).",
+     "explanation": "تنبيه مهم: هذا مفتاح المقرر بمعنى الفريق الرسمي العامل بالمستشفى، لكنه يتوتر مع مبدأ مشاركة المريض شريكًا في سلامته (انظر سؤالَي «مسؤولية الجميع» و«تحدث واسأل مقدم الرعاية»)؛ احفظ مفتاح الامتحان وافهم أن المريض شريك لا عضو طاقم.",
+     "lesson": "فريق سلامة المريض",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 38، سؤال 102"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 2، سؤال 4 (علامة على a)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 3، سؤال 10 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000017",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "In foundation of patient safety team we consider:",
+     "options": "a) Implementation of all hospital departments\nb) Implementation of medical staff\nc) Implementation of administration\nd) Implementation of community presenters",
+     "answer": "a) Implementation of all hospital departments.",
+     "explanation": "فريق/برنامج سلامة المريض يشمل كل أقسام المستشفى لا الطاقم الطبي أو الإدارة وحدهما. في Final 2025 الاختيار d هو Implementation of patients بدل community presenters، والإجابة a نفسها.",
+     "lesson": "تأسيس فريق سلامة المريض",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 39، سؤال 103"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 5، سؤال 19 (علامة على a، باختلاف الاختيار d)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000018",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Paramedical services in hospitals as kitchens and laundries:",
+     "options": "a) Have no roles in patient safety issues\nb) Have the highest roles in patient safety issues\nc) Have a minimal roles in patient safety issues\nd) have an important roles in patient safety issues",
+     "answer": "d) have an important roles in patient safety issues.",
+     "explanation": "المطابخ والمغاسل تؤثر في سلامة الغذاء ومكافحة العدوى ونظافة البيئة، فلها دور مهم وإن لم تكن رعاية سريرية مباشرة.",
+     "lesson": "الخدمات المساندة وسلامة المريض",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 38، سؤال 101"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 4، سؤال 18 (علامة على d)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000019",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "In construction of medical care program we must give all the effort for which of the following:",
+     "options": "a) Patient\nb) Medical staff\nc) Community prevention\nd) None of the above",
+     "answer": "a) Patient.",
+     "explanation": "تصحيح: مفتاح المصدر الأحمر d) None of the above لا يستقيم؛ برنامج الرعاية يُبنى حول المريض أولًا (رعاية متمحورة حول المريض)، مع خدمة الطاقم والمجتمع تبعًا لذلك.",
+     "lesson": "الرعاية المتمحورة حول المريض",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 38، سؤال 100"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000020",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "In quality improvement, the types of measures including the following EXCEPT:",
+     "options": "a) Outcome measures\nb) Process measures\nc) Balancing measure\nd) Basic measures",
+     "answer": "d) Basic measures.",
+     "explanation": "مقاييس تحسين الجودة ثلاثة: مقاييس نتيجة (outcome) وعملية (process) وموازنة (balancing) لرصد الآثار الجانبية للتغيير؛ لا يوجد نوع اسمه basic measures.",
+     "lesson": "مقاييس تحسين الجودة",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 27، سؤال 68"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 5، سؤال 21 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000021",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "What is meant by P, D, S and A in PDSA cycle?",
+     "options": "a) Progress Development Study Act\nb) Plan Do Study Act\nc) Project Development Study Act\nd) Prevention Do Study Act",
+     "answer": "2) Plan Do Study Act.",
+     "explanation": "دورة PDSA: خطط، نفّذ على نطاق صغير، ادرس النتائج، ثم تصرف (اعتمد/عدّل/أعد)؛ وهي قلب التحسين المستمر.",
+     "lesson": "دورة PDSA",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 28، سؤال 69"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000022",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Quality measures in healthcare are meant to assess three areas for improvements: processes, outcomes, and _____.",
+     "options": "a) analyzing\nb) retrieving\nc) organizational\nd) balancing",
+     "answer": "4) balancing.",
+     "explanation": "المجال الثالث مقاييس الموازنة التي تكشف إن كان تحسين عملية ما قد أضر بجزء آخر من النظام.",
+     "lesson": "مقاييس تحسين الجودة",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 31، سؤال 77"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000023",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "others",
+     "subject": "Questions",
+     "q": "All of the following are International Patient Safety Goals EXCEPT:",
+     "options": "A. Identify patients correctly\nB. Reduce the risk of patient harm from falls\nC. Reduce the risk of health care-associated infections\nD. Maximize hospital bed occupancy",
+     "answer": "D. Maximize hospital bed occupancy",
+     "explanation": "التعريف الصحيح بالمريض وتقليل أذى السقوط وتقليل العدوى المرتبطة بالرعاية أهداف دولية لسلامة المرضى، أما تعظيم إشغال الأسرة فهدف إداري ليس منها.",
+     "lesson": "الأهداف الدولية لسلامة المريض IPSG",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 36، سؤال 93"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000024",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "“Doing the wrong thing when meaning to do the right thing” is a simple definition of:",
+     "options": "a) Error\nb) problem\nc) incidence\nd) Inexperience",
+     "answer": "a) Error.",
+     "explanation": "الخطأ فعل غير مقصود يخالف النية الصحيحة؛ نقص الخبرة عامل مساهم محتمل لا تعريف الخطأ نفسه.",
+     "lesson": "تعريف الخطأ",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 4، سؤال 8"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحتا 1-2، سؤال 4"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 2 2022.pdf",
+       "raw": "Patient Safety Formative 2 2022.pdf — صفحة 2، سؤال 6"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحة 2، سؤال 5"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 6، سؤال 23 (علامة على a)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000025",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Planned sequences of activities that fail to achieve their intended outcomes, is a definition of:",
+     "options": "a) Error\nb) problem\nc) incidence\nd) Inexperience",
+     "answer": "a) Error.",
+     "explanation": "حين تفشل سلسلة أنشطة مخططة في تحقيق نتيجتها المقصودة فهذا خطأ (تعريف Reason الكلاسيكي)، سواء كان الخلل في التخطيط أو التنفيذ.",
+     "lesson": "تعريف الخطأ",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 4، سؤال 9"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 2، سؤال 3 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000026",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Situation/s associated with an increase in risk of error:",
+     "options": "a) Good experience\nb) Adequate Time allowed\nc) Adequate checking\nd) lack of supervision",
+     "answer": "d) lack of supervision.",
+     "explanation": "غياب الإشراف يزيد خطر الخطأ، بينما الخبرة والوقت الكافي والمراجعة الكافية عوامل حماية.",
+     "lesson": "عوامل خطر الخطأ",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 4، سؤال 10"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 2 2022.pdf",
+       "raw": "Patient Safety Formative 2 2022.pdf — صفحتا 2-3، سؤال 7"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 6، سؤال 24 (علامة على d)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000027",
+     "format": "mcq",
+     "type_raw": "MCQ (حالة)",
+     "module": "others",
+     "subject": "Questions",
+     "q": "A 9-year-old boy is admitted to the pediatric oncology service for the treatment of a hemolytic malignancy, and is started on chemotherapy ordered from the pharmacy. The hospital pharmacist is working a double shift because 2 other pharmacists called in sick. The hospital is particularly busy and the pharmacist has not had a break all day. He accidentally sends the wrong dose of chemotherapy, after which the patient develops a hypotensive reaction. The patient is successfully resuscitated with fluids and supportive care. What factors likely contributed to this adverse patient event?",
+     "options": "a) Poor working conditions and fatigue\nb) Limited memory capacity\nc) language factors defect\nd) cultural factors defect",
+     "answer": "a) Poor working conditions and fatigue.",
+     "explanation": "الوردية المزدوجة ونقص الطاقم والازدحام وغياب الراحة عوامل نظام/بيئة عمل أضعفت الانتباه؛ العلاج الناجح للهبوط لا يلغي أن الحدث ضار وقع فعلًا.",
+     "lesson": "العوامل المساهمة في الخطأ — بيئة العمل والإرهاق",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 5، سؤال 11"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 6، سؤال 25 (علامة على a)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000028",
+     "format": "mcq",
+     "type_raw": "MCQ (حالة)",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Indian female, 20 years old, came to Egypt as a tourist. She suffered from abdominal pain and she has been admitted to the hospital. Doctor try to ask about past medical history or if she take any medication but fail to obtain any information. What factors likely contributed to this adverse patient event?",
+     "options": "a) Poor working conditions and fatigue\nb) Limited memory capacity\nc) language factors defect\nd) cultural factors defect",
+     "answer": "c) language factors defect.",
+     "explanation": "العائق المباشر عدم القدرة على أخذ التاريخ المرضي والأدوية لاختلاف اللغة؛ الحل مترجم طبي لا الاعتماد على التخمين.",
+     "lesson": "العوامل المساهمة — حاجز اللغة",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 6، سؤال 12"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحة 2، سؤال 5"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحة 2، سؤال 6"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 5، سؤال 21 (علامة على c)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000029",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Which comment best suggests that a healthcare professional is culturally competent?",
+     "options": "A. \"I must agree with all of a patient's cultural beliefs before I can care for them.\"\nB. \"I respect patients' cultural beliefs, ask about their individual needs and values, and provide equitable care.\"\nC. \"I memorize stereotypes of migrant groups so I never need to ask individuals about their needs.\"\nD. \"Migrants should adapt to our way of doing things and not expect special consideration.\"",
+     "answer": "B. \"I respect patients' cultural beliefs, ask about their individual needs and values, and provide equitable care.\"",
+     "explanation": "الكفاءة الثقافية احترام معتقدات المريض وسؤاله عن احتياجاته الفردية وتقديم رعاية عادلة دون تنميط أو إقصاء.",
+     "lesson": "الكفاءة الثقافية",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 6، سؤال 13"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 6، سؤال 25 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000030",
+     "format": "mcq",
+     "type_raw": "MCQ (حالة)",
+     "module": "others",
+     "subject": "Questions",
+     "q": "A 36-year-old woman with HIV/AIDS and B-cell lymphoma is hospitalized for Clostridium difficile–associated diarrhea. Following treatment, the patient is discharged home with a prescription for a 14-day course of oral vancomycin. She is unable to fill the prescription at her local pharmacy because of a problem with her insurance coverage. While awaiting coverage approval, she receives no treatment. Her symptoms soon return, prompting an emergency department visit where she is diagnosed with toxic megacolon. Which of the following should be addressed in order to bring about changes that improve patient safety?",
+     "options": "a) Prescribing physician\nb) Pharmacist\nc) Insurance company\nd) Patient\ne) Discontinuity of care",
+     "answer": "e) Discontinuity of care.",
+     "explanation": "الخلل انقطاع استمرارية الرعاية عند الخروج: لم يُضمن حصول المريضة على الدواء فتوقفت المعالجة وتدهورت؛ الإصلاح نظامي (تنسيق خروج ومتابعة وتأكد من الصرف) لا لوم فرد.",
+     "lesson": "استمرارية الرعاية والانتقالات",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 8، سؤال 15"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000031",
+     "format": "mcq",
+     "type_raw": "MCQ (حالة)",
+     "module": "others",
+     "subject": "Questions",
+     "q": "An 85-year-old woman is being transferred to an acute rehabilitation facility following a hospital admission for hip replacement surgery. Postoperatively during her hospital stay, she is started on deep vein thrombosis (DVT) prophylaxis medication with plans to continue the medication upon discharge. The intern and nurse who are discharging the patient fail to convey this new medication to the receiving treatment team at the rehabilitation center. The patient is not continued on her anticoagulation medication and sustains a DVT, leading to a fatal pulmonary embolus 3 weeks after transfer. Which of the following actions will facilitate quality improvement and the prevention of a similar error in the future?",
+     "options": "a) Determine which staff member(s) failed to order the medication\nb) Develop a process to increase the use of medication reconciliation\nc) Send a memo to all staff about the importance of DVT prophylaxis\nd) Educate patients about the dangers of DVT following hip surgery\ne) Conduct monthly audits to monitor medication errors at transitions of care",
+     "answer": "b) Develop a process to increase the use of medication reconciliation.",
+     "explanation": "مطابقة الأدوية (medication reconciliation) عند كل انتقال تمنع سقوط دواء جديد من القائمة؛ تحديد المخطئ أو مذكرة عامة لا يصلحان النظام.",
+     "lesson": "مطابقة الأدوية عند الانتقال",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 9، سؤال 16"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000032",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "An event or circumstance where the incident did not result in harm, loss or damage, but could have, this is referred to as:",
+     "options": "a) Near Miss\nb) Adverse Events\nc) Never Event\nd) Sentinal Events",
+     "answer": "a) Near Miss.",
+     "explanation": "الحدث كاد يسبب ضررًا لكنه لم يصل للمريض أو لم ينتج ضررًا؛ قيمته أنه إنذار مجاني لثغرة نظام قبل إصابة حقيقية. (إملاء المصدر Sentinal والصواب Sentinel.)",
+     "lesson": "Near miss",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 10، سؤال 18"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحة 3، سؤال 9"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحة 3، سؤال 9"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحتا 3-4، سؤال 9 (بلا مفتاح)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000033",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Near miss should be:",
+     "options": "a) reported within 24hrs of working days\nb) Not reported as no harm to patient occur\nc) reported immediately\nd) reported within 2 hrs of working days",
+     "answer": "a) reported within 24hrs of working days.",
+     "explanation": "حسب سياسة المقرر المحلية: يُبلَّغ عن near miss خلال 24 ساعة عمل رغم غياب الضرر، لأن الإبلاغ عنه هو وسيلة التعلم الوقائي. المواعيد تختلف بين المؤسسات.",
+     "lesson": "الإبلاغ عن near miss",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 10، سؤال 17"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحة 3، سؤال 7"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحة 3، سؤال 8"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحة 2، سؤال 6 (بلا مفتاح)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 1، سؤال 1 (صياغة تجمع التعريف والإبلاغ، بلا علامة ظاهرة"
+      },
+      {
+       "type": "Other",
+       "file": "الإجابة c في ترتيب Final)",
+       "raw": "الإجابة c في ترتيب Final)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 2، سؤال 4 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000034",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "An event or circumstance arising during clinical care of a patient that could have or did lead to unexpected harm:",
+     "options": "a) Near Miss\nb) Adverse Events\nc) Sentinal Events\nd) Never Event",
+     "answer": "b) Adverse Events.",
+     "explanation": "الحدث الضار مرتبط بالرعاية وقد يؤدي أو أدى فعلًا لضرر غير متوقع؛ إن لم يحدث ضرر أصلًا فهو near miss.",
+     "lesson": "Adverse event",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 11، سؤال 20"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 2 2022.pdf",
+       "raw": "Patient Safety Formative 2 2022.pdf — صفحة 3، سؤال 8"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000035",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Adverse Events should be:",
+     "options": "a) reported within 24hrs of working days\nb) Not reported as no harm to patient occur\nc) reported immediately\nd) reported within 2 hrs",
+     "answer": "d) reported within 2 hrs.",
+     "explanation": "حسب سياسة المقرر المحلية: الحدث الضار يُبلَّغ خلال ساعتين، أسرع من near miss (24 ساعة) وأبطأ من sentinel (فورًا). هذه مواعيد مؤسسية لا قاعدة عالمية.",
+     "lesson": "الإبلاغ عن adverse event",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 10، سؤال 19"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحة 4، سؤال 10 (بلا مفتاح)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 1، سؤال 3 (صياغة did lead to unexpected harm، بلا علامة ظاهرة"
+      },
+      {
+       "type": "Other",
+       "file": "الإجابة b في ترتيب Final)",
+       "raw": "الإجابة b في ترتيب Final)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 3، سؤال 8 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000036",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Sentinal Events should be:",
+     "options": "a) reported within 24hrs of working days\nb) Not reported as no harm to patient occur\nc) reported immediately\nd) reported within 2 hrs",
+     "answer": "c) reported immediately.",
+     "explanation": "الحدث الجسيم (sentinel) يستوجب إبلاغًا فوريًا وتحليل سبب جذري؛ لا يُنتظر به موعد near miss أو adverse event في سياسة المقرر.",
+     "lesson": "الإبلاغ عن sentinel event",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 11، سؤال 21"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحة 4، سؤال 11"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحتا 3-4، سؤال 10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000037",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "According to the Joint Commission, a patient safety event that results in death, permanent or severe temporary harm, and intervention required to sustain life is referred to as a(an):",
+     "options": "a) Sentinel event\nb) Medical error\nc) Near miss\nd) Adverse event",
+     "answer": "a) Sentinel event.",
+     "explanation": "وفاة أو ضرر دائم أو ضرر مؤقت شديد يستلزم تدخلًا لإنقاذ الحياة = sentinel event يستدعي تحقيقًا فوريًا، لا مجرد خطأ أو near miss.",
+     "lesson": "تعريف sentinel event",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 24، سؤال 58"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 3، سؤال 13 (علامة على a)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000038",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "A form that is filled out in order to record details of an unusual event that occurs at the facility, such as an injury to a patient:",
+     "options": "a) Incident report\nb) Collecting report\nc) Never event\nd) Sentinal Events",
+     "answer": "a) Incident report.",
+     "explanation": "تقرير الحادث نموذج توثيق الحدث غير المعتاد وتفاصيله لغرض التعلم والتحسين، لا لإلقاء اللوم.",
+     "lesson": "Incident report",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 11، سؤال 22"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحة 4، سؤال 10"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 2 2022.pdf",
+       "raw": "Patient Safety Formative 2 2022.pdf — صفحة 3، سؤال 9"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحة 4، سؤال 11"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحة 4، سؤال 11 (بلا مفتاح)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000039",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Incident report should be write-up within:",
+     "options": "a) First 24hrs\nb) any time within week\nc) reported within 72 hs\nd) reported within 48 hrs",
+     "answer": "a) First 24hrs.",
+     "explanation": "يُحرَّر تقرير الحادث خلال أول 24 ساعة حتى تكون التفاصيل حاضرة؛ وهو غير مواعيد الإبلاغ الشفهي/الفوري عن sentinel وadverse event في سياسة المقرر.",
+     "lesson": "توقيت تقرير الحادث",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 12، سؤال 25"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000040",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Incident open-disclosure process should be:",
+     "options": "a) Shared by patient relative\nb) Recognize and achieve the expectations of the patient\nc) Documented and end the process totally\nd) Explore emotions and deliver empathy",
+     "answer": "d) Explore emotions and deliver empathy.",
+     "explanation": "الإفصاح المفتوح حوار صادق مع المريض: اعتراف واعتذار وشرح واستكشاف للمشاعر وتعاطف ومتابعة، لا مجرد توثيق وإغلاق للملف.",
+     "lesson": "Open disclosure",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 2، سؤال 5"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحة 3، سؤال 8"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 2 2022.pdf",
+       "raw": "Patient Safety Formative 2 2022.pdf — صفحة 1، سؤال 3"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحتا 2-3، سؤال 7"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحة 1، سؤال 3 (بلا مفتاح)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 5، سؤال 20 (علامة على d)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 1، سؤال 2 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000041",
+     "format": "mcq",
+     "type_raw": "MCQ (حالة)",
+     "module": "others",
+     "subject": "Questions",
+     "q": "A 23-year-old man with a history of depression is admitted to the inpatient psychiatry ward after his third attempt at suicide with an intentional drug overdose. The patient is stabilized medically; however, he is put under 24-hour monitoring by the nursing staff due to repeated attempts at self-harm. During a change of shift, there is a mistake in communication and no one is assigned to the patient. The mistake is noticed 15 minutes into the new shift, and a member of the nursing team is assigned to watch the patient. Fortunately, during that 15-minute period, the patient made no attempt to harm himself. Which of the following statements is correct about this event?",
+     "options": "a) This is a sentinel event and should be reported to the medical board.\nb) This is a sentinel event and should be reported to the hospital and family.\nc) This is a near-miss and should be reported to the hospital.\nd) This is a near-miss and should be reported to the patient and family.\ne) This is a near-miss and no reporting is required since the patient was not harmed",
+     "answer": "c) This is a near-miss and should be reported to the hospital.",
+     "explanation": "لم يقع ضرر لكن الخطر كان حقيقيًا، فهو near miss يُبلَّغ داخليًا لإصلاح تسليم الورديات؛ غياب الضرر لا يعفي من الإبلاغ.",
+     "lesson": "Near miss — تطبيق",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 7، سؤال 14"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000042",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "others",
+     "subject": "Questions",
+     "q": "A patient has received the wrong medication. All of the following should be done EXCEPT:",
+     "options": "A. Assess, treat and monitor the patient for harm\nB. Report the incident and look for system defects\nC. Investigate contributing factors without a blame-focused approach\nD. Avoid discussing the event in morbidity and mortality meetings",
+     "answer": "D. Avoid discussing the event in morbidity and mortality meetings",
+     "explanation": "عند إعطاء دواء خاطئ يجب علاج المريض ومراقبته والإبلاغ والبحث عن خلل النظام والتحقيق في العوامل المساهمة ومناقشة الحدث للتعلم، لا تجنب مناقشته أو التركيز على لوم الأفراد.",
+     "lesson": "التعامل مع خطأ دوائي والتعلم منه",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 39، Q2 (الإجابة النموذجية صفحة 40: d)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000043",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "What type of medication error is the use of unapproved abbreviations?",
+     "options": "a) Prescription error\nb) Transcription error\nc) Monitoring error\nd) Administration error",
+     "answer": "a) Prescription error.",
+     "explanation": "تصحيح: مفتاح المصدر b) Transcription error؛ الاختصار غير المعتمد ينشأ عند كتابة الأمر/الوصفة فيُصنف خطأ وصف (prescribing) في التصنيفات الشائعة، ولا يصبح خطأ نسخ إلا إذا أُدخل أثناء نسخ أمر صحيح أصلًا. احفظ التمييز وانتبه لاحتمال مفتاح المقرر.",
+     "lesson": "تصنيف الأخطاء الدوائية",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 1، سؤال 1، وصفحة 23، سؤال 56 (تكرار حرفي)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000044",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Hare lip induced by phenytoin as a malformation occurs during:",
+     "options": "a) 0-14 days of pregnancy\nb) 7-8 months of pregnancy\nc) 4-6 months of pregnancy\nd) 3-10 weeks of pregnancy",
+     "answer": "d) 3-10 weeks of pregnancy.",
+     "explanation": "التشوهات البنيوية الكبرى كالشفة المشقوقة تحدث في فترة تكون الأعضاء بالثلث الأول (نحو 3-10 أسابيع)؛ أول أسبوعين فترة الكل أو لا شيء غالبًا، والشهور المتأخرة نمو ووظيفة لا تكون أعضاء.",
+     "lesson": "المسخية وتوقيت الحمل",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 1، سؤال 2"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 5، سؤال 22 (الاختيارات معاد ترتيبها، علامة على 3-10 weeks)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000045",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Which of the following would be the most suitable course of action for a patient who refuses to take their prescribed medicine?",
+     "options": "a) Explain to the patient that the medicine should be taken as prescribed in order to get the benefit of treatment and that the risk of harm from licensed medicines is very low.\nb) Explore the reasons why they don't wish to take their medicine and explain the benefits and risks of taking the medicine and the implications of not taking the medicine to the patient.\nc) Explore the reasons why they don't wish to take their medicine and try to convince them that the benefits of treatment outweigh the risks.\nd) Explain the benefits of taking the medicine and the implications of not taking the medicine to the patient.",
+     "answer": "b) Explore the reasons why they don't wish to take their medicine and explain the benefits and risks of taking the medicine and the implications of not taking the medicine to the patient.",
+     "explanation": "الأكمل: استكشاف أسباب الرفض أولًا ثم شرح المنافع والمخاطر وعواقب الترك، احترامًا لاستقلالية المريض وقرار مستنير؛ الإقناع وحده أو الشرح دون استكشاف ناقصان.",
+     "lesson": "الالتزام بالدواء واحترام الاستقلالية",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحتا 2-3، سؤال 6"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 2 2022.pdf",
+       "raw": "Patient Safety Formative 2 2022.pdf — صفحتا 1-2، سؤال 4"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحة 3، سؤال 8 (بلا مفتاح)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 3، سؤال 7 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000046",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Mrs Y was prescribed medicine X at 20 mg three times daily for the first time last month. The usual dosage range is 30-120 mg daily. Her symptoms are not well controlled and she takes no other medication. Her prescriber asks your advice. What should you recommend first?",
+     "options": "A. Change the formulation to 60 mg modified-release once daily.\nB. Use therapeutic drug monitoring to determine the blood level.\nC. Increase her dose to 30 mg three times daily.\nD. Determine whether she has difficulties taking the medicine as prescribed.",
+     "answer": "D. Determine whether she has difficulties taking the medicine as prescribed.",
+     "explanation": "جرعتها الحالية 60 ملغ يوميًا وتقع داخل المدى المعتاد؛ وقبل زيادة الجرعة يجب التحقق من الالتزام وصعوبات التناول مثل النسيان أو صعوبة البلع أو الآثار الجانبية أو التكلفة.",
+     "lesson": "الالتزام بالدواء قبل تعديل الجرعة",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 3، سؤال 7 (مفتاح أحمر c)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 2 2022.pdf",
+       "raw": "Patient Safety Formative 2 2022.pdf — صفحة 2، سؤال 5 (علامة على d)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحتا 2-3، سؤال 7 (بلا مفتاح)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000047",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "For prevention of type A of adverse drug reactions:",
+     "options": "a) No need to take history for predisposing factors.\nb) Adjust dosage to toxic end-points\nc) Adjust dosage in relation to heart function\nd) Use as small a dose as possible",
+     "answer": "d) Use as small a dose as possible. (في المصدر مرقمة e سهوًا بدل d)",
+     "explanation": "تفاعلات النوع A متوقعة ومرتبطة بالجرعة (امتداد للأثر الدوائي)، فيقي منها أصغر جرعة فعالة وتعديلها حسب العمر ووظائف الكلى/الكبد وعوامل الاستعداد.",
+     "lesson": "ADR type A",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 12، سؤال 23"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحة 7، سؤال 19"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 2 2022.pdf",
+       "raw": "Patient Safety Formative 2 2022.pdf — صفحة 5، سؤال 14"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحة 8، سؤال 22 (بلا مفتاح)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 2، سؤال 6 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000048",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Type B of adverse drug reactions is characterized by:",
+     "options": "a) Dose-dependent\nb) High incidence\nc) Predictable\nd) Need to stop the drug",
+     "answer": "d) Need to stop the drug.",
+     "explanation": "النوع B غير متوقع وغير مرتبط بالجرعة غالبًا (مناعي/خصوصي) ونادر لكنه قد يكون خطيرًا، فيُوقف الدواء المسبب ويُوثق ولا يُعاد تحديه عادة.",
+     "lesson": "ADR type B",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 12، سؤال 24"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحة 7، سؤال 20"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 2 2022.pdf",
+       "raw": "Patient Safety Formative 2 2022.pdf — صفحة 5، سؤال 15"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحة 7، سؤال 20"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحة 9، سؤال 23 (بلا مفتاح)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 2، سؤال 5 (علامة على d)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000050",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "What type of medication error is a prescription for a patient with known allergy or intolerance?",
+     "options": "a) Prescription error\nb) Transcription error\nc) Dispensing error\nd) Administration error",
+     "answer": "a) Prescription error.",
+     "explanation": "وصف دواء لمريض معروف الحساسية منه خطأ في قرار الوصف نفسه، وإن كان يجب أن تلتقطه مراجعات الصيدلية والتمريض اللاحقة أيضًا.",
+     "lesson": "تصنيف الأخطاء الدوائية",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 23، سؤال 55"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000051",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "What type of medication error is incorrect formulation or dosage form?",
+     "options": "a) Documentation error\nb) Transcription error\nc) Dispensing error\nd) Administration error",
+     "answer": "c) Dispensing error.",
+     "explanation": "صرف تركيبة أو شكل دوائي غير الصحيح خطأ صرف (dispensing) في مرحلة تجهيز الدواء وتسليمه.",
+     "lesson": "تصنيف الأخطاء الدوائية",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 23، سؤال 57"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 3، سؤال 12 (علامة على c)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000052",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "All of the following are recommended strategies to help prevent medication administration errors, EXCEPT:",
+     "options": "a) Using “smart” infusion pumps for intravenous medications.\nb) Package design features that differentiate between look-alike drug names.\nc) Shaking all injectable medications before administration.\nd) Documenting accurately once a medication has been administered.",
+     "answer": "c) Shaking all injectable medications before administration.",
+     "explanation": "رجّ كل الحقن ليس قاعدة؛ بعض الأدوية تتلف بالرج وبعضها يحتاج إعادة تعليق حسب تعليماته. المضخات الذكية وتمييز العبوات المتشابهة والتوثيق الدقيق استراتيجيات وقاية حقيقية.",
+     "lesson": "الوقاية من أخطاء إعطاء الدواء",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 24، سؤال 59"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000053",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "A physician prescribes the wrong dose of amoxicillin for a pediatric patient, unaware of the patient's current bodyweight. The physician's action is an example of an error in:",
+     "options": "a) Administering.\nb) Ordering.\nc) Transcribing.\nd) Dispensing.",
+     "answer": "b) Ordering.",
+     "explanation": "الخطأ وقع عند طلب/وصف جرعة دون وزن الطفل الحالي، أي مرحلة ordering قبل النسخ والصرف والإعطاء.",
+     "lesson": "مراحل الخطأ الدوائي",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 25، سؤال 60"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000054",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Why should numbers / quantities for controlled substances be fully written?",
+     "options": "a) To prevent alterations by the patient\nb) To use up more space on the prescription form\nc) Numbers written out are more legible\nd) To help the pharmacist understand the prescription",
+     "answer": "a) To prevent alterations by the patient.",
+     "explanation": "كتابة الكمية بالأحرف تمنع تعديل الرقم وتزويره في الأدوية الخاضعة للرقابة، وهي إجراء ضد التلاعب لا مجرد وضوح خط.",
+     "lesson": "سلامة وصف الأدوية المراقبة",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 25، سؤال 61"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000055",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Which of the following is most important to check prior to administering a medication to a patient?",
+     "options": "a) Medical condition\nb) Vital signs\nc) Allergy status\nd) Other prescription medications\ne) Over-the-counter drugs being taken",
+     "answer": "c) Allergy status.",
+     "explanation": "بين الاختيارات حالة الحساسية أول ما يجب التحقق منه قبل الإعطاء لتجنب تفاعل قد يكون قاتلًا، مع بقية فحوص الحقوق الخمسة/الستة للإعطاء الآمن.",
+     "lesson": "التحقق قبل إعطاء الدواء",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 25، سؤال 62"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 5، سؤال 19 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000056",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "How many minutes should a medication prescribed “before meals” be administered prior to eating?",
+     "options": "a) 15 minutes\nb) 5 minutes\nc) 30 minutes\nd) 60 minutes",
+     "answer": "c) 30 minutes.",
+     "explanation": "القاعدة التعليمية الشائعة: «قبل الأكل» تعني نحو 30 دقيقة قبله ما لم تنص تعليمات دواء بعينه على غير ذلك.",
+     "lesson": "توقيت إعطاء الدواء",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 26، سؤال 63"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000057",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "The most effective way to prevent the spread of infection:",
+     "options": "a) Covering your mouth when you cough\nb) Washing your hands\nc) Wearing a face mask\nd) Avoiding sharing drinks or food",
+     "answer": "b) Washing your hands.",
+     "explanation": "نظافة اليدين أنجع إجراء منفرد لقطع انتقال العدوى، خصوصًا في الرعاية الصحية حيث الأيدي الطريق الأهم.",
+     "lesson": "نظافة اليدين",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 1، سؤال 3"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحة 1، سؤال 3"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحة 2، سؤال 5 (بلا مفتاح)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 1، سؤال 1 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000058",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "What is the water temperature you should wash your hands with?",
+     "options": "a) Hot\nb) Cold\nc) Warm\nd) Germ-x",
+     "answer": "c) Warm.",
+     "explanation": "الماء الفاتر مريح ويشجع الالتزام ولا يحرق الجلد كالساخن؛ حرارة الماء ليست هي القاتلة للميكروبات بل الصابون والفرك والمدة. Germ-x اسم منتج معقم لا حرارة ماء.",
+     "lesson": "نظافة اليدين",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 13، سؤال 29"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 2 2022.pdf",
+       "raw": "Patient Safety Formative 2 2022.pdf — صفحة 4، سؤال 12"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 2، سؤال 7 (علامة على c)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000059",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Hand Hygiene is a vital part of Infection Control because:",
+     "options": "a) The most common mode of transmission of germs is via hands.\nb) There is an increase in the number of infections acquired in health care.\nc) Anti-microbial resistance is increasing\nd) All of the above",
+     "answer": "d) All of the above.",
+     "explanation": "الأيدي الطريق الأهم لانتقال الجراثيم، والعدوى المرتبطة بالرعاية ومقاومة المضادات في ازدياد، فنظافة اليدين ركن مكافحة العدوى.",
+     "lesson": "نظافة اليدين ومكافحة العدوى",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 14، سؤال 30"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحة 5، سؤال 14"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحة 5، سؤال 14"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحة 7، سؤال 18 (بلا مفتاح)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000060",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Hand washing is to be done to decontaminate hands when:",
+     "options": "a) Hands are visibly soiled or dirty\nb) Working with patients with C Diff (Clostridium difficile)\nc) Working with patients with undiagnosed cause for their diarrhea\nd) All of the above",
+     "answer": "d) All of the above.",
+     "explanation": "الغسل بالماء والصابون واجب عند اتساخ اليدين ظاهريًا ومع C. difficile (أبواغه تقاوم الكحول) والإسهال غير المشخص.",
+     "lesson": "متى نغسل لا نعقم بالكحول",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 14، سؤال 31"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000061",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "The two most commonly used types of alcohol for disinfection and antisepsis are?",
+     "options": "a) Wood alcohol and ethanol\nb) Rubbing alcohol and wood alcohol\nc) Methyl alcohol and isopropyl alcohol\nd) Vodka and isopropyl alcohol\ne) Ethyl alcohol and isopropyl alcohol",
+     "answer": "e) Ethyl alcohol and isopropyl alcohol.",
+     "explanation": "الإيثانول والأيزوبروبانول هما الكحولان الطبيان الشائعان؛ الميثانول (كحول الخشب) سام ولا يستخدم مطهرًا جلديًا.",
+     "lesson": "الكحولات الطبية",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 14، سؤال 32"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 4، سؤال 14 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000062",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Alcohol that is used on the skin is a type of:",
+     "options": "a) Antiseptic\nb) Herbicide\nc) Skin culture\nd) Disinfectant\ne) Sterilant",
+     "answer": "a) Antiseptic.",
+     "explanation": "ما يوضع على الجلد الحي مطهر جلدي (antiseptic)؛ disinfectant للأسطح والأدوات الجامدة، وsterilant يقضي على كل الأشكال الميكروبية بما فيها الأبواغ. في Final الاختيارات أربعة وترتيبها مختلف والإجابة Antiseptics.",
+     "lesson": "Antiseptic مقابل disinfectant",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 15، سؤال 33"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحة 5، سؤال 15"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحة 5، سؤال 16"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 2، سؤال 8 (علامة على a)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000063",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "How long should it take to wash hands effectively?",
+     "options": "a) 2 minutes\nb) 10 seconds\nc) 1 min 20 sec\nd) 30 seconds",
+     "answer": "c) 1 min 20 sec (مفتاح المصدر) — غير مؤكد/متعارض مع الإرشادات.",
+     "explanation": "تنبيه: إرشادات WHO تجعل الغسل الكامل بالماء والصابون 40-60 ثانية والفرك الكحولي 20-30 ثانية، فلا اختيار يطابقها تمامًا و80 ثانية أطول من الموصى به؛ أبقيت مفتاح المقرر للامتحان وعلّمته غير مؤكد علميًا.",
+     "lesson": "مدة غسل اليدين",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 15، سؤال 34"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000064",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "When is hand hygiene necessary?",
+     "options": "a) After caring for a patient with CDIFF\nb) At the start of your shift\nc) After your lunch break\nd) All the above\ne) Only a and b",
+     "answer": "d) All the above.",
+     "explanation": "نظافة اليدين لازمة في كل هذه المواقف ضمن لحظات WHO الخمس؛ وبعد C. difficile يكون الغسل بالماء والصابون لا الكحول وحده.",
+     "lesson": "لحظات نظافة اليدين",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 15، سؤال 35"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحة 6، سؤال 16"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحة 5، سؤال 15"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحة 7، سؤال 19 (بلا مفتاح)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000065",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Protect yourself and your patient from antibiotic resistance by all the following EXCEPT:",
+     "options": "a) doing your best to stay healthy and keep others healthy,\nb) cleaning hands,\nc) give antibiotics for any fever\nd) Getting recommended vaccines, such as the flu vaccine.",
+     "answer": "c) give antibiotics for any fever.",
+     "explanation": "الحمى ليست دليل عدوى بكتيرية تستلزم مضادًا؛ إعطاؤه لكل حمى يغذي المقاومة. النظافة والتطعيم والحفاظ على الصحة يقللون الحاجة للمضادات.",
+     "lesson": "مقاومة المضادات الحيوية",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 16، سؤال 36، وصفحة 36، سؤال 94 (تكرار)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 2 2022.pdf",
+       "raw": "Patient Safety Formative 2 2022.pdf — صفحة 4، سؤال 11"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 3، سؤال 9 (علامة على c)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000066",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Antibiotic resistance means that bacteria:",
+     "options": "A. Become easier to kill with the same antibiotic\nB. Survive exposure to an antibiotic designed to kill them\nC. Turn into viruses\nD. Can no longer spread between people",
+     "answer": "B. Survive exposure to an antibiotic designed to kill them",
+     "explanation": "تعني مقاومة المضادات الحيوية أن البكتيريا طورت وسائل للبقاء رغم دواء كان يقتلها، مما يجعل العدوى أصعب علاجًا وقد تنتشر السلالات المقاومة.",
+     "lesson": "مقاومة المضادات الحيوية",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 16، سؤال 37، وصفحة 36، سؤال 95 (تكرار حرفي)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 4، سؤال 15 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000067",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Healthcare professionals can take the following steps to protect patients from drug-resistant infections EXCEPT:",
+     "options": "a) Prescribe Antibiotics for any infections.\nb) Educate Your Patients\nc) Wash Your Hands\nd) Get Vaccinated.",
+     "answer": "a) Prescribe Antibiotics for any infections.",
+     "explanation": "وصف المضاد لأي عدوى (فيروسية مثلًا) يزيد المقاومة؛ التثقيف وغسل اليدين والتطعيم خطوات حماية حقيقية.",
+     "lesson": "مقاومة المضادات الحيوية",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 16، سؤال 38، وصفحة 37، سؤال 96 (تكرار)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحة 6، سؤال 17"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحة 6، سؤال 17"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحتا 7-8، سؤال 20 (بلا مفتاح)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000068",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "To reducing risk of antibiotic resistance educate your patients about all of the following EXCEPT:",
+     "options": "a) The side effects of the drug.\nb) Risks associated with the antibiotics they are taking.\nc) Inform patients about antibiotic manufacturing.\nd) The dangers of misuse.",
+     "answer": "c) Inform patients about antibiotic manufacturing.",
+     "explanation": "تثقيف المريض يشمل الآثار الجانبية ومخاطر المضاد وخطورة سوء الاستخدام، لا كيفية تصنيعه. تنبيه: في البنك ص 17 وُسم c وd بالأحمر معًا وهو خطأ نسخ؛ وفي ص 37 سؤال 97 بصياغة بلا EXCEPT (educate about) وإجابته d) dangers of misuse، وفي Formative 2 كذلك.",
+     "lesson": "تثقيف المريض عن المضادات",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 17، سؤال 39، وصفحة 37، سؤال 97 (صياغة بلا EXCEPT، إجابتها d)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 2 2022.pdf",
+       "raw": "Patient Safety Formative 2 2022.pdf — صفحة 4، سؤال 13 (صياغة بلا EXCEPT، علامة على d)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000069",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "About learning of your patients the right ways to use antibiotics all of the following true EXCEPT:",
+     "options": "a) Not all infections need antibiotics.\nb) Work with your healthcare professional to make sure you are getting the right antibiotic, at the right dosage, for the right amount of time.\nc) Never demand antibiotics if your healthcare professional says they are unnecessary.\nd) The best antibiotics are the expensive one.",
+     "answer": "d) The best antibiotics are the expensive one.",
+     "explanation": "الأفضل هو المضاد المناسب للعدوى بالجرعة والمدة الصحيحتين لا الأغلى؛ وليست كل عدوى تحتاج مضادًا ولا يُطلب إلحاحًا.",
+     "lesson": "الاستخدام الرشيد للمضادات",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 17، سؤال 40، وصفحة 37، سؤال 98 (تكرار)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحتا 6-7، سؤال 18"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحة 6، سؤال 18"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحة 8، سؤال 21 (بلا مفتاح)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000070",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "What is the color of the Poster which is kept at the door of patient’s room when admitted with airborne infection?",
+     "options": "a) Yellow\nb) Pink\nc) Red\nd) Green",
+     "answer": "c) Red.",
+     "explanation": "حسب بروتوكول المقرر/المستشفى المحلي ملصق احتياطات الهواء أحمر؛ ألوان الملصقات ليست موحدة عالميًا فتحقق من سياسة منشأتك. في Final الاختيار b هو blue بدل Pink والعلامة على Red.",
+     "lesson": "احتياطات العزل الهوائي",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 29، سؤال 72 (بلا مفتاح ملوّن)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 4، سؤال 16 (علامة على c)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000071",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Development of an infection occurs in a cycle that depends on the presence of all the following elements EXCEPT:",
+     "options": "a) Causative agent, a portal of entry\nb) Source for pathogen growth\nc) Health care worker\nd) A portal of exit, a mode of transmission, a susceptible host",
+     "answer": "c) Health care worker.",
+     "explanation": "سلسلة العدوى: عامل مسبب ومستودع وبوابة خروج وطريقة انتقال وبوابة دخول وعائل قابل؛ العامل الصحي قد يكون ناقلًا في الانتقال لكنه ليس حلقة مستقلة في السلسلة.",
+     "lesson": "سلسلة العدوى",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 35، سؤال 91"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000072",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "The most difficult mode of transmission to prevent is:",
+     "options": "a) Person-to-person spread.\nb) Vector spread.\nc) Airborne spread.\nd) Contact spread",
+     "answer": "c) Airborne spread.",
+     "explanation": "الانتقال الهوائي أصعب منعًا لأن الجسيمات الدقيقة تبقى عالقة وتنتشر لمسافات وتحتاج تهوية وكمامات تنفسية وعزلًا خاصًا.",
+     "lesson": "طرق انتقال العدوى",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 22، سؤال 54، وصفحة 35، سؤال 90 (تكرار)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 2 2022.pdf",
+       "raw": "Patient Safety Formative 2 2022.pdf — صفحة 7، سؤال 21"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحة 9، سؤال 27"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 3، سؤال 11 (علامة على c)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 4، سؤال 16 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000073",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "All the following are regard patient safety are true EXCEPT:",
+     "options": "a) Patient safety can be defined as absence of preventable harm to a patient during the process of health care.\nb) Perioperative mortality still remains ten times higher in low and middle-income countries than in high-income countries.\nc) Complications after inpatient operations occur in up to 25% of patients.\nd) At least half of the cases in which surgery led to harm are considered to be preventable.",
+     "answer": "b) Perioperative mortality still remains ten times higher in low and middle-income countries than in high-income countries (حسب مفتاح المصدر).",
+     "explanation": "غير مؤكد إحصائيًا: بقية العبارات من حقائق WHO الشائعة عن سلامة الجراحة، أما نسبة «عشرة أضعاف» فلا أستطيع تأكيدها بصياغتها المطلقة من المصادر المتاحة هنا؛ أبقيت مفتاح المقرر وعلّمته للمراجعة من محاضرة الموديول.",
+     "lesson": "حقائق سلامة الجراحة",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 18، سؤال 41"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحتا 7-8، سؤال 21"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحة 7، سؤال 21"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحة 9، سؤال 24 (بلا مفتاح)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000074",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "The main types of adverse events associated with invasive procedural and surgical care:",
+     "options": "a) Poor infection control methods.\nb) Inadequate patient management.\nc) Failure by health-care providers to communicate effectively before, during and after operative procedures\nd) All of the above.",
+     "answer": "d) All of the above.",
+     "explanation": "أحداث الرعاية الجراحية الضارة تجمع ضعف مكافحة العدوى وسوء تدبير المريض وفشل التواصل حول العملية؛ كلها أهداف لقائمة السلامة الجراحية.",
+     "lesson": "أحداث ضارة جراحية",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 18، سؤال 42"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحة 8، سؤال 22"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 2 2022.pdf",
+       "raw": "Patient Safety Formative 2 2022.pdf — صفحة 5، سؤال 16"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحتا 7-8، سؤال 22"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحتا 9-10، سؤال 25 (بلا مفتاح)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000075",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "To improves surgical safety, all the following are true EXCEPT:",
+     "options": "a) Before skin incision, be sure that, has antibiotic prophylaxis been given within the last 60 minutes?\nb) Confirm all team members have introduced themselves by name and role before skin incision.\nc) Before patient leaves operating room, be sure that patient consent was obtained.\nd) Nurse verbally confirms with the team that instruments, sponge and needles counts are correct, before patient leaves operating room.",
+     "answer": "c) Before patient leaves operating room, be sure that patient consent was obtained.",
+     "explanation": "الموافقة تُؤخذ وتُتحقق قبل العملية لا عند مغادرة غرفة العمليات؛ أما المضاد الوقائي خلال 60 دقيقة قبل الشق وتعريف الفريق وعدّ الأدوات فمن قائمة WHO للسلامة الجراحية.",
+     "lesson": "قائمة السلامة الجراحية WHO",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 19، سؤال 43"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحة 2، سؤال 6"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحة 1، سؤال 3"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000076",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "What is a Surgical Safety Checklist (SSC)?",
+     "options": "a) A tool to reduce the risk of preventable complications during the perioperative period\nb) A list of equipment that will be required during the surgery\nc) A tool to ensure that all staff in the practice are prepared for an emergency situation\nd) A document listing all the roles of staff members in the operating theatre",
+     "answer": "a) A tool to reduce the risk of preventable complications during the perioperative period.",
+     "explanation": "قائمة السلامة الجراحية أداة تحقق جماعية بمراحلها الثلاث (قبل التخدير، قبل الشق، قبل مغادرة الغرفة) لتقليل المضاعفات التي يمكن الوقاية منها، لا قائمة معدات أو أدوار.",
+     "lesson": "قائمة السلامة الجراحية SSC",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 31، سؤال 79"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 4، سؤال 17 (علامة على a)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000077",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Surgical mortality and morbidity meetings should fulfill the following criteria EXCEPT:",
+     "options": "a) Is the meeting structured?\nb) Is prevention the goal of the discussion?\nc) Is everyone involved except juniors?\nd) Is a written summary of the discussion kept?",
+     "answer": "c) Is everyone involved except juniors?",
+     "explanation": "اجتماعات المراضة والوفيات منظمة وهدفها الوقاية والتعلم ويُحفظ ملخصها، ويشارك فيها الجميع بمن فيهم الأطباء الأصغر سنًا/الأحدث، لا يُستبعدون.",
+     "lesson": "اجتماعات M&M الجراحية",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 19، سؤال 44"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحة 8، سؤال 23"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 2 2022.pdf",
+       "raw": "Patient Safety Formative 2 2022.pdf — صفحتا 5-6، سؤال 17"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحة 8، سؤال 23"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحة 10، سؤال 26 (بلا مفتاح)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2025.pdf",
+       "raw": "Final Patient Safety 2025.pdf (Model B, 25/6/2025) — صفحة 3، سؤال 10 (علامة على c)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000078",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Follow verification processes to avoid wrong patient, wrong side and wrong procedure errors, require the followings EXCEPT:",
+     "options": "a) Practice techniques that reduce risks and errors.\nb) Actively engage with the patient sometimes.\nc) Participate in an educational process for reviewing mortality and morbidity.\nd) Actively engage as a team member.",
+     "answer": "b) Actively engage with the patient sometimes.",
+     "explanation": "إشراك المريض في التحقق يكون دائمًا لا أحيانًا؛ كلمة sometimes هي الاستثناء المقصود.",
+     "lesson": "التحقق من المريض والجانب والإجراء",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 39، Q3 (الإجابة النموذجية صفحة 40: b)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000079",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "The Protocol describes a five steps process that are designed to prevent procedures being performed on the wrong patient or part of the body include the followings EXCEPT:",
+     "options": "a) Check that the consent form is correct.\nb) Mark the site with an indelible pen for the surgery or other invasive procedure.\nc) Confirm identification with the relatives.\nd) Take a “team time out” to verbally confirm that all is correct.\ne) Ensure appropriate and available diagnostic images.",
+     "answer": "c) Confirm identification with the relatives.",
+     "explanation": "الهوية تُؤكد مع المريض نفسه (بمعرّفين) لا مع الأقارب بدلًا منه؛ بقية الخطوات من بروتوكول منع الجراحة في المكان/المريض الخطأ.",
+     "lesson": "بروتوكول منع wrong-site surgery",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 39، Q4 (الإجابة النموذجية صفحة 40: c)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000080",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Surgical mortality and morbidity meetings include the followings EXCEPT:",
+     "options": "a) The meeting structured.\nb) Keep a written summary of the discussions.\nc) There an emphasis on education and understanding.\nd) The goal of the discussion is protection of the doctors.\ne) Everyone involved.",
+     "answer": "d) The goal of the discussion is protection of the doctors.",
+     "explanation": "هدف الاجتماع التعلم والوقاية وتحسين الرعاية لا حماية الأطباء من المساءلة؛ التنظيم والملخص المكتوب ومشاركة الجميع من مقوماته.",
+     "lesson": "اجتماعات M&M الجراحية",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 39، Q5 (الإجابة النموذجية صفحة 40: d)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 4، سؤال 13 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000081",
+     "format": "written",
+     "type_raw": "حالة مقالية (Written)",
+     "module": "others",
+     "subject": "Questions",
+     "q": "In a busy day, the surgeon came rapidly and perform hysterectomy for 28y old infertile female patient, in the recovery room, he asked the patient about her name, then he discovered she was candidate for splenectomy not hysterectomy. Can you identify the contributing factors to this error?",
+     "options": "لا يوجد (مقالي/مصطلح علمي)",
+     "answer": "عوامل مساهمة: ضعف التواصل؛ عدم تأكيد هوية المريضة معها قبل العملية؛ عدم مراجعة نموذج الموافقة؛ عدم تعليم موضع العملية؛ عدم التأكد من الصور/الفحوص التشخيصية المناسبة والمتاحة. (إجابة المصدر النموذجية حرفيًا بهذه العناصر الخمسة.)",
+     "explanation": "استئصال رحم لمريضة مرشحة لاستئصال طحال خطأ مريض/إجراء جسيم (never event) كان يمنعه التحقق قبل التخدير والشق وtime-out جماعي؛ الازدحام والاستعجال عاملا نظام لا عذر.",
+     "lesson": "Wrong patient / wrong procedure",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحتا 39-40، Q6 (الإجابة النموذجية صفحة 40)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000082",
+     "format": "written",
+     "type_raw": "حالة مقالية (Written)",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Male pt 48-y-old diabetic with right foot gangrene, came to operative room with covered right leg, there was cellulitis of left foot. The patient came out of operative theater with below knee amputation of left lower limb. Next list he planned to right lower limb below knee amputation. Can you identify the contributing factors to this error?",
+     "options": "لا يوجد (مقالي/مصطلح علمي)",
+     "answer": "عوامل مساهمة: ضعف التواصل؛ عدم تأكيد الهوية مع المريض؛ عدم مراجعة الموافقة؛ عدم تعليم موضع/جانب العملية؛ عدم التأكد من الصور التشخيصية المناسبة والمتاحة. (إجابة المصدر النموذجية.)",
+     "explanation": "بتر الطرف الخطأ (الأيسر المصاب بالتهاب خلوي بدل الأيمن الغنغريني) never event؛ تغطية الساق والاعتماد على مظهر الالتهاب دون تعليم جانب وtime-out هو الثغرة.",
+     "lesson": "Wrong-site surgery",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 40، Q8 (الإجابة النموذجية في الصفحة نفسها)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000083",
+     "format": "written",
+     "type_raw": "حالة مقالية (Written)",
+     "module": "others",
+     "subject": "Questions",
+     "q": "During induction of anesthesia, anesthiologist gave the patient adrenaline ampoule instead of atropine, the patient developed ventricular tachycardia but corrected after receiving specific treatment. Can you identify the contributing factors to this error?",
+     "options": "لا يوجد (مقالي/مصطلح علمي)",
+     "answer": "عوامل مساهمة صحيحة: تشابه أمبولات الأدرينالين والأتروبين (look-alike) وتخزينها متجاورة؛ عدم قراءة الملصق بصوت/تحقق مزدوج قبل الحقن؛ ضعف التواصل والتأكيد اللفظي عند التسليم؛ غياب ترتيب/فصل الأدوية عالية الخطورة وملصقات واضحة على السرنجات؛ ضغط وقت بدء التخدير.",
+     "explanation": "تصحيح: إجابة المصدر النموذجية نسخت عوامل الجراحة في المكان الخطأ (تعليم موضع العملية والصور التشخيصية) وهي لا تنطبق على خطأ أمبولة دواء؛ العوامل الحقيقية دوائية/تخزينية وتواصلية كما أعلاه.",
+     "lesson": "أخطاء أدوية التخدير look-alike",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 40، Q9 (الإجابة النموذجية في الصفحة نفسها منسوخة من Q6/Q8)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000084",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "If the patient has a question about his care, what's the best thing he can do?",
+     "options": "a) Research it on the Internet.\nb) Ignore it and trust everything will work out.\nc) Speak up and ask his health care provider.\nd) Ask a friend or family member to find the answer.",
+     "answer": "c) Speak up and ask his health care provider.",
+     "explanation": "مشاركة المريض تبدأ بأن يتكلم ويسأل مقدم رعايته مباشرة؛ البحث وحده أو التجاهل أو سؤال الأهل لا يغني عن الحوار مع الفريق المعالج.",
+     "lesson": "مشاركة المريض — Speak up",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 2، سؤال 4، وصفحة 30، سؤال 74 (تكرار)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 2 2022.pdf",
+       "raw": "Patient Safety Formative 2 2022.pdf — صفحة 1، سؤال 2"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحتا 1-2، سؤال 4"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحتا 1-2، سؤال 4 (بلا مفتاح)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 6، سؤال 24 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000085",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Whenever I am given a new medicine, I should tell the doctor and nurse about:",
+     "options": "a) Allergies or negative reactions I have had to medicines.\nb) Supplements and other medicines I am already taking.\nc) How many children I have.\nd) a and b",
+     "answer": "d) a and b.",
+     "explanation": "عند دواء جديد يُخبر المريض الفريق بحساسيته وتفاعلاته السابقة وبكل أدويته ومكملاته الحالية لمنع التفاعلات والازدواج؛ عدد الأطفال ليس معلومة دوائية عامة هنا.",
+     "lesson": "مشاركة المريض في سلامة الدواء",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 30، سؤال 75"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000086",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "If I have an operation or procedure, it is a good idea to ask one of the following people to go with me to be my advocate (advisor or supporter).",
+     "options": "a) My doctor\nb) My insurance agent\nc) Dr. Phil\nd) A member of my family or a close friend",
+     "answer": "e) A member of my family or a close friend. (في المصدر لا يوجد اختيار b؛ الاختيارات a,c,d,e)",
+     "explanation": "المرافق الداعم فرد عائلة أو صديق مقرب يساعد في الاستماع والسؤال والتذكر؛ الطبيب معالج لا مرافق، ووكيل التأمين وشخصية تلفزيونية ليسا داعمين.",
+     "lesson": "مشاركة المريض — المرافق الداعم",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 30، سؤال 76"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000087",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "All the following are Patient’s responsibilities, EXCEPT:",
+     "options": "a) Providing information\nb) Complying with instructions\nc) Give different kinds of hospital care\nd) Following hospital rules and regulations",
+     "answer": "c) Give different kinds of hospital care.",
+     "explanation": "مسؤوليات المريض تقديم معلومات صحيحة والالتزام بالتعليمات وقواعد المستشفى؛ تقديم الرعاية وظيفة الفريق الصحي لا المريض.",
+     "lesson": "مسؤوليات المريض",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 35، سؤال 92"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000088",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Which of the following is the correct way of identifying patients?",
+     "options": "a) In identifying conscious and coherent patients, compare the patient’s personal data specified in the I.D. bracelet, from those reflected in the patient’s medication sheet.\nb) In identifying conscious and coherent patients, ask the patient to state his or her name and compare it to the data reflected in the medication sheet.\nc) Use the room or bed number in identifying patients correctly.\nd) For swift distribution of oral medications, do a roll-call in the patients’ ward. Ask the patients to raise their right hand, once their name is called.",
+     "answer": "b) ask the patient to state his or her name and compare it to the data reflected in the medication sheet.",
+     "explanation": "التعريف النشط: يذكر المريض اسمه بنفسه ويُطابق مع السجل/السوار بمعرّفين؛ رقم الغرفة/السرير ليس معرّفًا، والنداء الجماعي ورفع اليد خطر خلط، والمقارنة السلبية بين ورقتين دون سؤال المريض أضعف.",
+     "lesson": "التعريف الصحيح بالمريض",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 29، سؤال 73"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000089",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Impact of aged patient is characterized by the following EXCEPT:",
+     "options": "a) Difficult to specify its onset\nb) Can be delayed\nc) Can be reversed\nd) Cannot be stopped",
+     "answer": "c) Can be reversed.",
+     "explanation": "الشيخوخة عملية تدريجية يصعب تحديد بدايتها وقد تتأخر مظاهرها ولا تُعكس ولا تُوقف، وإن أمكن إبطاء تدهورها الوظيفي بالرعاية.",
+     "lesson": "الشيخوخة",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 19، سؤال 45، وصفحة 32، سؤال 81 (تكرار)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 2 2022.pdf",
+       "raw": "Patient Safety Formative 2 2022.pdf — صفحة 6، سؤال 18"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحة 8، سؤال 25"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000090",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "In Egypt the estimated value of the population above 60 years is about:",
+     "options": "a) 3.5 %\nb) 5.5 %\nc) 7.5 %\nd) 9.5 %",
+     "answer": "c) 7.5 %.",
+     "explanation": "حسب تقدير المقرر وقت إعداده نحو 7.5% من سكان مصر فوق الستين؛ النسبة تتغير مع التعدادات فهي رقم تعليمي مؤرخ لا ثابت.",
+     "lesson": "شيخوخة السكان في مصر",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 20، سؤال 47، وصفحة 33، سؤال 83 (تكرار)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 3، سؤال 11 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000091",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Aging process includes reduction of the following EXCEPT:",
+     "options": "a) Cell division\nb) Basal metabolic rate\nc) Body fat\nd) Bone density\ne) Cell repair",
+     "answer": "c) Body fat.",
+     "explanation": "مع التقدم في العمر يقل انقسام الخلايا وإصلاحها ومعدل الأيض الأساسي وكثافة العظم، بينما نسبة دهون الجسم تميل للزيادة مع نقص الكتلة العضلية. في تكرار البنك ص 33 حُذف اختيار Cell repair وبقيت الإجابة Body fat.",
+     "lesson": "تغيرات الشيخوخة",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 20، سؤال 48، وصفحة 33، سؤال 84 (تكرار بأربعة اختيارات)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحة 9، سؤال 25"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحة 6، سؤال 15 (بلا مفتاح)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000092",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Musculo-skeletal system of elderly patient is affected by all of the following:",
+     "options": "a) Decreased muscular efficiency\nb) Osteoporosis\nc) More muscle fat content\nd) Easily fracture of bones on slight impact\ne) All of the above",
+     "answer": "e) All of the above.",
+     "explanation": "الشيخوخة العضلية الهيكلية: كفاءة عضلية أقل ودهون داخل العضل أكثر وهشاشة عظام وكسور بصدمات بسيطة. في تكرار البنك ص 33 حُذف More muscle fat content وصارت الإجابة d) All of the above.",
+     "lesson": "الشيخوخة العضلية الهيكلية",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 21، سؤال 49، وصفحة 33، سؤال 85 (تكرار مختصر)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحتا 9-10، سؤال 27"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحة 6، سؤال 16 (بلا مفتاح)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000093",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Which one of the following vitamins deficiency may lead to neurological manifestations:",
+     "options": "a) Vitamin C.\nb) Vitamin A\nc) Vitamin B.\nd) Vitamin D",
+     "answer": "c) Vitamin B.",
+     "explanation": "نقص فيتامينات B (خاصة B12 وB1 وB6) يسبب مظاهر عصبية كاعتلال الأعصاب والاضطراب المعرفي؛ صياغة «Vitamin B» عامة والمقصود مجموعة B.",
+     "lesson": "نقص الفيتامينات والعصبية",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 21، سؤال 50، وصفحة 34، سؤال 86 (تكرار)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 5، سؤال 18 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000094",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Environmental factors that prevent parasitic diseases include the following EXCEPT:",
+     "options": "a) Safe water\nb) Sanitary waste disposal\nc) Adequate ventilation\nd) Food sanitation\ne) Eradication of vectors and rodents",
+     "answer": "c) Adequate ventilation.",
+     "explanation": "الوقاية البيئية من الطفيليات بالماء الآمن والصرف الصحي وسلامة الغذاء ومكافحة النواقل والقوارض؛ التهوية الجيدة تقي من عدوى تنفسية لا طفيلية أساسًا. في البنك ص 21 حُذف Sanitary waste disposal من الاختيارات وبقيت الإجابة التهوية.",
+     "lesson": "الوقاية البيئية من الطفيليات",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 21، سؤال 51 (أربعة اختيارات)، وصفحة 34، سؤال 87 (خمسة)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 1.pdf",
+       "raw": "Patient Safety Formative 1.pdf (2022) — صفحة 9، سؤال 26"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative Module.pdf",
+       "raw": "Patient Safety Formative Module.pdf (2022) — صفحة 9، سؤال 26"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000095",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "The following are primary preventive measures EXCEPT:",
+     "options": "a) Vaccination\nb) health education\nc) Proper nutrition\nd) early diagnosis\ne) air sanitation",
+     "answer": "d) early diagnosis.",
+     "explanation": "التشخيص المبكر وقاية ثانوية (اكتشاف مرض قائم مبكرًا)؛ التطعيم والتثقيف والتغذية ونظافة الهواء وقاية أولية قبل حدوث المرض. في Formative 2021 ترقيم الاختيارات مضطرب والإجابة نفسها.",
+     "lesson": "مستويات الوقاية",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 22، سؤال 52، وصفحة 34، سؤال 88 (تكرار)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحة 5، سؤال 14 (بلا مفتاح)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Final Patient Safety 2024.pdf",
+       "raw": "Final Patient Safety 2024.pdf — صفحة 6، سؤال 23 (Telegram https://t.me/DocReader_Guide_Data/4596)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "PS-QUES-000096",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "others",
+     "subject": "Questions",
+     "q": "Maternal antibodies are not protective in:",
+     "options": "a) Tetanus\nb) Pertussis\nc) Diphtheria\nd) All of the above",
+     "answer": "d) All of the above (مفتاح المصدر) — معيب علميًا بصياغته المطلقة.",
+     "explanation": "تنبيه وتصحيح مفاهيمي: أجسام الأم المضادة (IgG عبر المشيمة) تحمي الوليد فعلًا من التيتانوس والدفتيريا إذا كانت الأم مطعمة/منيعة، وحمايتها من السعال الديكي أضعف وأقصر وهي أساس تطعيم Tdap في الحمل؛ فإطلاق «غير حامية في الكل» غير صحيح، والسؤال يحتاج مراجعة من محاضرة الموديول قبل اعتماده في بنك نهائي.",
+     "lesson": "مناعة الأم والوليد",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+       "raw": "Answered Patient Safety MCQ Bank 2025.pdf — صفحة 22، سؤال 53، وصفحة 35، سؤال 89 (تكرار، وترقيمه e)"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative 2 2022.pdf",
+       "raw": "Patient Safety Formative 2 2022.pdf — صفحتا 6-7، سؤال 20"
+      },
+      {
+       "type": "Past exam",
+       "file": "Patient Safety Formative.pdf",
+       "raw": "Patient Safety Formative.pdf (2021) — صفحة 5، سؤال 13 (بلا مفتاح)"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Telegram caption «بنك أسئلة ال patient safety», 27 May 2025, 728.3 KB shown; exact post link not extractable from Telegram Web search UI; new unique questions 0"
+  },
+  {
+   "index": 44,
+   "module": "Others",
+   "subject": "Toxicology",
+   "doctor_name_as_written": "Dr Omar",
+   "name_evidence": "DocReader item title as shown: Dr Omar | Toxicology",
+   "source_type": "DocReader quiz",
+   "status": "excluded-not-patient-safety",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "3084",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/3084",
+   "questions_in_file_documented": "83",
+   "unique_counted_questions_documented": "0",
+   "matched_count": 0,
+   "question_ids": [],
+   "extracted_questions": [],
+   "notes": "Toxicology"
+  }
+ ]
+}

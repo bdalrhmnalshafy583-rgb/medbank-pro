@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "visibility": "hidden",
+ "status": "staging-not-published",
+ "module": "metabolism",
+ "folder": "error-correction",
+ "title": "تصحيح الأخطاء",
+ "description": "أسئلة أخطأ فيها الطالب، تُجمع تلقائيًا من جلساته ليعيد حلها حتى الإتقان",
+ "modes": [
+  "practice",
+  "exam",
+  "revision",
+  "flashcard",
+  "lesson",
+  "mastery"
+ ],
+ "session_settings": {
+  "subject": "مادة الامتحان",
+  "length_options": [
+   0,
+   10,
+   20,
+   40
+  ],
+  "default_length": 20,
+  "order_options": [
+   "original",
+   "shuffle"
+  ]
+ },
+ "initial_state": "empty-for-new-student",
+ "question_ids": [],
+ "contains_real_student_data": false,
+ "note": "فارغ للطالب الجديد؛ يُملأ لاحقًا من نشاط الطالب نفسه بعد التفعيل بموافقة عبدالرحمن، ولا يحتوي أي بيانات طلاب حقيقية الآن"
+}
