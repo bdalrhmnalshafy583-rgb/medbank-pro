@@ -1,0 +1,4254 @@
+{
+ "schema": 1,
+ "visibility": "hidden",
+ "status": "staging-not-published",
+ "module": "metabolism",
+ "title": "تجميعات دكاترة",
+ "modes": [
+  "practice",
+  "exam",
+  "revision",
+  "flashcard",
+  "lesson",
+  "mastery"
+ ],
+ "items_total": 18,
+ "items_included": 18,
+ "items": [
+  {
+   "index": 10,
+   "module": "Metabolism",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Dr Mahmoud",
+   "name_evidence": "DocReader item title as shown: Dr Mahmoud | Mineral metabolism (macro elements)",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "3547",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/3547",
+   "questions_in_file_documented": "33",
+   "unique_counted_questions_documented": "33",
+   "matched_count": 33,
+   "question_ids": [
+    "MET-BIOC-000354",
+    "MET-BIOC-000355",
+    "MET-BIOC-000421",
+    "MET-BIOC-001044",
+    "MET-BIOC-001071",
+    "MET-BIOC-001078",
+    "MET-BIOC-001079",
+    "MET-BIOC-001080",
+    "MET-BIOC-001081",
+    "MET-BIOC-001082",
+    "MET-BIOC-001083",
+    "MET-BIOC-001084",
+    "MET-BIOC-001085",
+    "MET-BIOC-001086",
+    "MET-BIOC-001087",
+    "MET-BIOC-001088",
+    "MET-BIOC-001089",
+    "MET-BIOC-001090",
+    "MET-BIOC-001091",
+    "MET-BIOC-001092",
+    "MET-BIOC-001093",
+    "MET-BIOC-001094",
+    "MET-BIOC-001095",
+    "MET-BIOC-001096",
+    "MET-BIOC-001097",
+    "MET-BIOC-001098",
+    "MET-BIOC-001099",
+    "MET-BIOC-001100",
+    "MET-BIOC-001101",
+    "MET-BIOC-001102",
+    "MET-BIOC-001103",
+    "MET-BIOC-001104",
+    "MET-BIOC-001105"
+   ],
+   "extracted_questions": [
+    {
+     "id": "MET-BIOC-000354",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "The type of collagen fibers present in bone.",
+     "options": "A. type 1؛ B. type 2؛ C. type 3؛ D. type 4",
+     "answer": "A. type 1",
+     "explanation": "كولاجين النوع الأول هو كولاجين العظام والجلد والأوتار، والنوع الثاني للغضاريف والثالث للألياف الشبكية والرابع للأغشية القاعدية",
+     "lesson": "Structural proteins — Collagen types (مطابقة DocReader غير مؤكدة)",
+     "image": "الصورة: لا يحتاج",
+     "sources": [
+      {
+       "type": "Past exam",
+       "file": "End of Metabolism 2026.pdf",
+       "raw": "End of Metabolism 2026.pdf — صفحة PDF 1، سؤال 6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000355",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Hydroxylation of calcidiol in the kidney occur in carbon atom number",
+     "options": "A. 28؛ B. 4؛ C. 1؛ D. 35",
+     "answer": "C. 1",
+     "explanation": "إنزيم 1α-hydroxylase الكلوي يضيف هيدروكسيلًا على الكربون 1 فيتحول الكالسيديول إلى الكالسيتريول النشط",
+     "lesson": "Vitamin D metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "الصورة: لا يحتاج",
+     "sources": [
+      {
+       "type": "Past exam",
+       "file": "End of Metabolism 2026.pdf",
+       "raw": "End of Metabolism 2026.pdf — صفحة PDF 2، سؤال 8"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000421",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "The active form of vit D is?",
+     "options": "A) Calcitriol; B) 7-dehydrocholesterol; C) 25-cholecalciferol; D) Non of the above",
+     "answer": "A) Calcitriol",
+     "explanation": "الكالسيتريول هو 1,25-dihydroxycholecalciferol، الصورة الهرمونية الفعّالة لفيتامين D",
+     "lesson": "Minerals (1) — Vitamin D metabolism",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/492",
+       "raw": "DocReader Biochemistry QBank 2026 https://doc-reader-guide.com/mcq-quizzes/492 — سؤال 8"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001044",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Estrogens primarily affect bone metabolism by:",
+     "options": "A. Stimulating osteoclast activity؛ B. Inhibiting bone resorption؛ C. Increasing PTH secretion؛ D. Enhancing collagen degradation",
+     "answer": "B. Inhibiting bone resorption",
+     "explanation": "الإستروجين يكبح تكون ونشاط الخلايا الآكلة للعظم ويحافظ على كتلته، وفقدانه بعد انقطاع الطمث يسرّع الارتشاف. يقارب 7 و8.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — AI MCQ Quiz https://doc-reader-guide.com/mcq-quizzes/362 سؤال 28"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001071",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Hydroxyapatite, the primary mineral component of bone, is chemically composed of:",
+     "options": "A. 2 molecules of Calcium Phosphate + 1 molecule of Calcium Carbonate؛ B. 3 molecules of Calcium Phosphate + 1 molecule of Calcium Hydroxide؛ C. 1 molecule of Calcium Phosphate + 3 molecules of Calcium Hydroxide؛ D. 3 molecules of Calcium Carbonate + 1 molecule of Calcium Phosphate",
+     "answer": "B. 3 molecules of Calcium Phosphate + 1 molecule of Calcium Hydroxide",
+     "explanation": "صيغة الهيدروكسي أباتيت Ca10(PO4)6(OH)2، أي ما يعادل 3 وحدات Ca3(PO4)2 مع وحدة Ca(OH)2. يقارب 419.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — HY 2026 https://doc-reader-guide.com/mcq-quizzes/3410 سؤال 2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001078",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "A 45-year-old female presents to the emergency department with perioral numbness and muscle spasms. Her medical history reveals she underwent a total thyroidectomy two days ago. Which of the following is the most likely cause of her symptoms?",
+     "options": "A. Parathyroid Adenoma؛ B. Post-surgical hypoparathyroidism؛ C. Vitamin D deficiency؛ D. Parathyroid Hyperplasia",
+     "answer": "B. Post-surgical hypoparathyroidism",
+     "explanation": "استئصال الغدة الدرقية قد يصيب الغدد الجار درقية أو إمدادها الدموي فينقص PTH وينخفض كالسيوم الدم مسببًا التنميل حول الفم والتشنجات والتكزز.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001079",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "During a physical examination, the physician inflates a blood pressure cuff on a patient's arm, which triggers a carpal spasm. This clinical finding is known as:",
+     "options": "A. Chvostek's sign؛ B. Trousseau's sign؛ C. DiGeorge syndrome؛ D. Osteoclast activation",
+     "answer": "B. Trousseau's sign",
+     "explanation": "نفخ كفة الضغط فوق الضغط الانقباضي يحدث تشنجًا رسغيًا عند وجود كمون التكزز بسبب نقص الكالسيوم، وهي علامة تروسو؛ أما علامة خوستك فهي انقباض عضلات الوجه عند الطرق على العصب الوجهي.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001080",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Regarding the pathophysiology of Primary Hyperparathyroidism, which of the following is considered the most frequent cause, accounting for approximately 80% of cases?",
+     "options": "A. Parathyroid Carcinoma؛ B. Multiglandular hyperplasia؛ C. Single benign parathyroid adenoma؛ D. Chronic kidney disease",
+     "answer": "C. Single benign parathyroid adenoma",
+     "explanation": "الورم الغدي الحميد المنفرد في غدة جار درقية واحدة هو سبب نحو 80–85% من فرط الجار درقية الأولي، ومرض الكلى المزمن سبب للثانوي لا الأولي.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 3"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001081",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Parathyroid hormone (PTH) maintains calcium homeostasis through several mechanisms. Which of the following actions occurs in the renal system under the influence of PTH?",
+     "options": "A. Decreased renal calcium reabsorption؛ B. Increased phosphate excretion؛ C. Inhibition of 1α-hydroxylase؛ D. Activation of osteoblasts",
+     "answer": "B. Increased phosphate excretion",
+     "explanation": "PTH يزيد إخراج الفوسفات في البول ويزيد إعادة امتصاص الكالسيوم وينشط 1α-hydroxylase لتكوين الكالسيتريول.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001082",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "A patient with hyperparathyroidism complains of 'moans, stones, and groans.' Which of the following symptoms aligns with the 'moans' (psychiatric/neurological) aspect of this condition?",
+     "options": "A. Perioral tingling and seizures؛ B. Muscle cramps and spasms؛ C. Depression, confusion, and trouble concentrating؛ D. Increased bone density",
+     "answer": "C. Depression, confusion, and trouble concentrating",
+     "explanation": "فرط كالسيوم الدم في فرط الجار درقية يسبب أعراضًا نفسية وعصبية كالاكتئاب والتشوش وضعف التركيز، وهي المقصودة بـmoans؛ أما التنميل والتشنجات فمن نقص الكالسيوم.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001083",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which of the following convert 7-dehydrocholesterol to cholecalciferol?",
+     "options": "A. insulinase؛ B. hydroxylase؛ C. UV irradiation؛ D. amylase",
+     "answer": "C. UV irradiation",
+     "explanation": "الأشعة فوق البنفسجية B في الجلد تحول 7-dehydrocholesterol إلى previtamin D3 الذي يتحول حراريًا إلى الكوليكالسيفيرول (فيتامين D3). يقارب 1074.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001084",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Protein that causes absorption of calcium from intestine:",
+     "options": "A. calbindin؛ B. Kinase؛ C. hemoglobin؛ D. collagen",
+     "answer": "A. calbindin",
+     "explanation": "الكالبيندين بروتين رابط للكالسيوم داخل الخلية المعوية ينقله عبرها إلى الدم، ويحفز الكالسيتريول تصنيعه. يقارب 1022 و1072.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001085",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which of the following Hormones cause bone resorption?",
+     "options": "A. vit D؛ B. PTH؛ C. calcitonin؛ D. prolactin",
+     "answer": "B. PTH (الإجابة المقصودة) — سؤال مبسط إذ الكالسيتريول (فيتامين D النشط) يحفز ارتشاف العظم أيضًا بتآزر مع PTH",
+     "explanation": "PTH الهرمون الرئيسي المحفز لارتشاف العظم لرفع كالسيوم الدم، بينما الكالسيتونين يثبط الارتشاف.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 8"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001086",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "The effect of hypocalcemia on alpha-1-hydroxylase enzyme:",
+     "options": "A. stimulation؛ B. inhibition؛ C. No effect؛ D. denaturation",
+     "answer": "A. stimulation",
+     "explanation": "نقص الكالسيوم يحفز إفراز PTH الذي ينشط إنزيم 1α-hydroxylase الكلوي فيزيد تكوين الكالسيتريول لرفع امتصاص الكالسيوم.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 9"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001087",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Precipitation of calcium and Phosphorus leads to:",
+     "options": "A. anemia؛ B. splenomegaly؛ C. arteriosclerosis؛ D. bladder cancer",
+     "answer": "C. arteriosclerosis (الإجابة المقصودة) — تبسيط إذ ترسب فوسفات الكالسيوم في جدران الشرايين يسبب تكلسًا وعائيًا وتصلبًا، وهو أضيق من مفهوم arteriosclerosis العام",
+     "explanation": "ارتفاع حاصل ضرب الكالسيوم × الفوسفات يرسب فوسفات الكالسيوم في الأنسجة الرخوة وجدران الأوعية فيحدث التكلس الوعائي.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001088",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Storage form of calcitriol is synthesized in the:",
+     "options": "A. spleen؛ B. brain؛ C. liver؛ D. heart",
+     "answer": "C. liver (الإجابة المقصودة) — سؤال معيب في التسمية إذ الصورة المخزنة هي الكالسيديول 25-hydroxycholecalciferol وتتكون في الكبد، أما الكالسيتريول فهو الصورة النشطة وتتكون في الكلى",
+     "explanation": "الخطوة الأولى لتنشيط فيتامين D هي الهيدروكسلة عند الكربون 25 في الكبد مكونة الكالسيديول، ثم الهيدروكسلة عند الكربون 1 في الكلى مكونة الكالسيتريول. يقارب 343.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 12"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001089",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which mineral is mainly stored in bones and teeth?",
+     "options": "A. Magnesium؛ B. Calcium؛ C. Iron؛ D. Sodium",
+     "answer": "B. Calcium",
+     "explanation": "نحو 99% من كالسيوم الجسم مخزن في العظام والأسنان في صورة هيدروكسي أباتيت. يقارب 368.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 17"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001090",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "The recommended daily intake of phosphorus for adults is about:",
+     "options": "A. 2 mg؛ B. 200 mg؛ C. 400 mg؛ D. 700 mg",
+     "answer": "D. 700 mg",
+     "explanation": "الاحتياج اليومي الموصى به للفوسفور للبالغ نحو 700 مجم/يوم. يقارب 1064.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 18"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001091",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Magnesium is important for:",
+     "options": "A. Vision only؛ B. Nerve and muscle function؛ C. Hair growth؛ D. Skin color",
+     "answer": "B. Nerve and muscle function",
+     "explanation": "المغنيسيوم عامل مساعد لأكثر من 300 إنزيم وضروري لوظيفة الأعصاب والعضلات واستثارتها وإنتاج الطاقة.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 19"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001092",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which of the following foods is rich in magnesium?",
+     "options": "A. Nuts؛ B. Candy؛ C. Sugar؛ D. Soft drinks",
+     "answer": "A. Nuts",
+     "explanation": "المكسرات والبذور والحبوب الكاملة والخضروات الورقية غنية بالمغنيسيوم، بينما الحلوى والمشروبات الغازية فقيرة به.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 20"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001093",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Calcium deficiency in adults may lead to:",
+     "options": "A. Osteomalacia؛ B. Diabetes؛ C. Hypertension؛ D. Anemia",
+     "answer": "A. Osteomalacia (الإجابة المقصودة) — تبسيط إذ لين العظام في البالغ سببه الأساسي نقص فيتامين D وضعف التمعدن، ونقص الكالسيوم وحده يرتبط أكثر بهشاشة العظام",
+     "explanation": "نقص الكالسيوم/فيتامين D المزمن في البالغ يضعف تمعدن العظم الجديد فيحدث لين العظام وآلامها وضعف العضلات. يقارب 417.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 21 محاضرة Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3420 الأسئلة 9–12 (اكتمل العنصر) وDr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 الأسئلة 1–21 من 33. كلها نصية لا يحتاج أي منها صورة، ولا ملف أو رابط Telegram فيها. الجديد 18 سؤالًا (1076–1093): BASMAGA 9–10 وDr Mahmoud 1–10 و12 و17–21. تكرارات موثقة دون إعادة كتابة (7): BASMAGA 11 = 1039 (Thiazides بدل Thiazide، ويحمل غموض hypoalbuminemia إذ يخفض الكالسيوم الكلي لا المتأين)"
+      },
+      {
+       "type": "Other",
+       "file": "BASMAGA 12 = 636",
+       "raw": "BASMAGA 12 = 636"
+      },
+      {
+       "type": "Other",
+       "file": "Dr Mahmoud 11 ≈ 421 (نفس الجذع والإجابة باختيارات مختلفة)",
+       "raw": "Dr Mahmoud 11 ≈ 421 (نفس الجذع والإجابة باختيارات مختلفة)"
+      },
+      {
+       "type": "Other",
+       "file": "13 = 355",
+       "raw": "13 = 355"
+      },
+      {
+       "type": "Other",
+       "file": "14 ≈ 1044 (نفس الجذع والإجابة، اختيارا C وD مختلفان)",
+       "raw": "14 ≈ 1044 (نفس الجذع والإجابة، اختيارا C وD مختلفان)"
+      },
+      {
+       "type": "Other",
+       "file": "15 = 354",
+       "raw": "15 = 354"
+      },
+      {
+       "type": "Other",
+       "file": "16 ≈ 1071 و419 (نفس تركيب الهيدروكسي أباتيت باختيارات مختلفة). معيب/مبسط: 1085 فيتامين D النشط يحفز ارتشاف العظم أيضًا",
+       "raw": "16 ≈ 1071 و419 (نفس تركيب الهيدروكسي أباتيت باختيارات مختلفة). معيب/مبسط: 1085 فيتامين D النشط يحفز ارتشاف العظم أيضًا"
+      },
+      {
+       "type": "Other",
+       "file": "1087 مصطلح arteriosclerosis أوسع من التكلس الوعائي",
+       "raw": "1087 مصطلح arteriosclerosis أوسع من التكلس الوعائي"
+      },
+      {
+       "type": "Other",
+       "file": "1088 تسمية storage form of calcitriol خطأ والمقصود الكالسيديول في الكبد",
+       "raw": "1088 تسمية storage form of calcitriol خطأ والمقصود الكالسيديول في الكبد"
+      },
+      {
+       "type": "Other",
+       "file": "1093 لين العظام أساسًا نقص فيتامين D لا الكالسيوم وحده",
+       "raw": "1093 لين العظام أساسًا نقص فيتامين D لا الكالسيوم وحده"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3122.",
+       "raw": "وتكرار BASMAGA 11 غامض في hypoalbuminemia. المتبقي بحسب التقرير: Dr Mahmoud Quiz 3547 الأسئلة 22–33، وWritten 1384/1392/1479، ثم Ketone bodies https://doc-reader-guide.com/lectures/3122."
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001094",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Magnesium deficiency may cause:",
+     "options": "A. Muscle cramps؛ B. Weight gain؛ C. Tooth decay؛ D. High vision",
+     "answer": "A. Muscle cramps",
+     "explanation": "نقص المغنيسيوم يزيد استثارة الأعصاب والعضلات فيسبب الشد والتشنجات والتكزز، وقد يضعف إفراز PTH وفعاليته فيصاحبه نقص الكالسيوم. يقارب 1091.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 22"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001095",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Calcium deficiency in children may lead to:",
+     "options": "A. Diabetes؛ B. Rickets؛ C. Hypertension؛ D. Anemia",
+     "answer": "B. Rickets (الإجابة المقصودة) — تبسيط إذ الكساح أساسًا نقص فيتامين D وضعف التمعدن، ونقص الكالسيوم الغذائي الشديد سبب مساهم أقل شيوعًا",
+     "explanation": "ضعف تمعدن العظم النامي في الطفل يسبب الكساح وتقوس الساقين وتأخر النمو. يقارب 417 و1093.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 23"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001096",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Magnesium helps maintain:",
+     "options": "A. Normal heart rhythm؛ B. Skin color؛ C. Hair growth؛ D. Body temperature",
+     "answer": "A. Normal heart rhythm",
+     "explanation": "المغنيسيوم ضروري لعمل مضخة Na+/K+-ATPase وقنوات البوتاسيوم والكالسيوم في عضلة القلب، ونقصه يهيئ لاضطراب النظم خاصة مع نقص البوتاسيوم.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 24"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001097",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "About what percentage of body calcium is stored in bones and teeth?",
+     "options": "A. 50%؛ B. 75%؛ C. 90%؛ D. 99%",
+     "answer": "D. 99%",
+     "explanation": "نحو 99% من كالسيوم الجسم في العظام والأسنان في صورة هيدروكسي أباتيت، والباقي في الدم والأنسجة الرخوة. يقارب 368 و419 و1089.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 25"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001098",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which hormone increases blood calcium levels by stimulating bone resorption?",
+     "options": "A. Insulin؛ B. Parathyroid hormone؛ C. Thyroxine؛ D. Growth hormone",
+     "answer": "B. Parathyroid hormone (الإجابة المقصودة) — تبسيط إذ فرط هرمون الغدة الدرقية يزيد ارتشاف العظم أيضًا، لكن PTH هو المنظم الأساسي لرفع كالسيوم الدم",
+     "explanation": "PTH يحفز ارتشاف العظم عبر RANKL من الخلايا البانية، ويزيد إعادة امتصاص الكالسيوم كلويًا وتكوين الكالسيتريول. يقارب 636 و1085.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 26"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001099",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which vitamin is essential for intestinal absorption of calcium?",
+     "options": "A. Vitamin A؛ B. Vitamin B12؛ C. Vitamin D؛ D. Vitamin K",
+     "answer": "C. Vitamin D",
+     "explanation": "الكالسيتريول (فيتامين D النشط) يحفز تصنيع الكالبيندين وقنوات TRPV6 ومضخة الكالسيوم في الخلية المعوية فيزيد الامتصاص. يقارب 1049 و1072 و1084.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 27"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001100",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Magnesium acts mainly as:",
+     "options": "A. Structural mineral only؛ B. Enzyme cofactor؛ C. Hormone؛ D. Vitamin precursor",
+     "answer": "B. Enzyme cofactor (الإجابة المقصودة) — تبسيط إذ جزء كبير من مغنيسيوم الجسم في العظم أيضًا، لكن وظيفته الخلوية الأساسية عامل مساعد إنزيمي",
+     "explanation": "المغنيسيوم عامل مساعد لأكثر من 300 إنزيم ويرتبط بـATP في صورة Mg-ATP. يقارب 1076 و1091.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 28"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001101",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Low magnesium levels may cause:",
+     "options": "A. Muscle spasms؛ B. Increased vision؛ C. Skin whitening؛ D. Hair growth",
+     "answer": "A. Muscle spasms",
+     "explanation": "نقص المغنيسيوم يزيد الاستثارة العصبية العضلية فيسبب التشنجات والتكزز. صياغة مختلفة عن 1094 بنفس الفكرة.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 29"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001102",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Calcium and phosphorus together form:",
+     "options": "A. Hemoglobin؛ B. Hydroxyapatite crystals؛ C. Collagen fibers؛ D. Keratin",
+     "answer": "B. Hydroxyapatite crystals",
+     "explanation": "بلورات الهيدروكسي أباتيت Ca10(PO4)6(OH)2 هي المكون المعدني للعظم والأسنان. يقارب 419 و1071.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 30"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001103",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which mineral helps regulate nerve impulse transmission and muscle contraction?",
+     "options": "A. Calcium؛ B. Iodine؛ C. Fluoride؛ D. Selenium",
+     "answer": "A. Calcium",
+     "explanation": "الكالسيوم ضروري لإطلاق النواقل العصبية وارتباط التروبونين C في بدء انقباض العضلة؛ والمغنيسيوم منظم مهم أيضًا لكنه غير موجود في الاختيارات.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 31"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001104",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Magnesium deficiency can affect which system the most?",
+     "options": "A. Digestive system؛ B. Nervous and muscular system؛ C. Respiratory system؛ D. Immune system",
+     "answer": "B. Nervous and muscular system (الإجابة المقصودة) — صياغة مبسطة إذ نقص المغنيسيوم يؤثر أيضًا في القلب والتمثيل الغذائي، وكلمة most غير محددة المعيار",
+     "explanation": "أبرز مظاهر نقص المغنيسيوم عصبية عضلية وقلبية: تشنجات وتكزز واضطراب نظم. يقارب 1091 و1094 و1101.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 32"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001105",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Phosphorus is an important component of:",
+     "options": "A. DNA and ATP؛ B. Hemoglobin only؛ C. Vitamin C؛ D. Bile salts",
+     "answer": "A. DNA and ATP",
+     "explanation": "الفوسفات جزء من العمود الفقري للDNA والRNA ومن ATP والفوسفوليبيدات وأنظمة التخزين المؤقت والفسفرة.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 سؤال 33"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Mineral metabolism (macro elements)"
+  },
+  {
+   "index": 11,
+   "module": "Metabolism",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Dr Mahmoud Q",
+   "name_evidence": "DocReader item title as shown: Dr Mahmoud Q | Mineral metabolism (macro elements)",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "1479",
+   "quiz_url": "https://doc-reader-guide.com/written-quizzes/1479",
+   "questions_in_file_documented": "5",
+   "unique_counted_questions_documented": "9",
+   "matched_count": 9,
+   "question_ids": [
+    "MET-BIOC-001115",
+    "MET-BIOC-001116",
+    "MET-BIOC-001117",
+    "MET-BIOC-001118",
+    "MET-BIOC-001336",
+    "MET-BIOC-001337",
+    "MET-BIOC-001338",
+    "MET-BIOC-001339",
+    "MET-BIOC-001340"
+   ],
+   "extracted_questions": [
+    {
+     "id": "MET-BIOC-001115",
+     "format": "written",
+     "type_raw": "مقالي — Give Reason",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "[Give Reason] Osteoporosis progresses in females after the surgical removal of ovaries.",
+     "options": "",
+     "answer": "لأن استئصال المبيضين يسبب نقصًا مفاجئًا في الإستروجين فيزيد نشاط الخلايا الآكلة للعظم وارتشافه ويفوق البناء، فتتسارع خسارة كتلة العظم خاصة العظم الإسفنجي وتحدث الهشاشة والكسور.",
+     "explanation": "نفس آلية هشاشة ما بعد انقطاع الطمث لكن بصورة أسرع. يقارب 1044 و1073 و1107.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Q Written https://doc-reader-guide.com/written-quizzes/1479 صفحة 1 سؤال 1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001116",
+     "format": "written",
+     "type_raw": "مقالي — True or False with Reason",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "True or False with Reason: Parathyroid hormone increases calcium, phosphorus, and magnesium.",
+     "options": "",
+     "answer": "خطأ كعبارة شاملة عن مستويات الدم: PTH يرفع كالسيوم الدم، لكنه يخفض فوسفات الدم لأنه يزيد إخراج الفوسفات في البول رغم إطلاقه من العظم؛ أما المغنيسيوم فيزيد إعادة امتصاصه كلويًا وإطلاقه من العظم فيحافظ عليه أو يرفعه قليلًا.",
+     "explanation": "المحصلة: Ca يرتفع، وPO4 ينخفض، وMg يُحفظ. يقارب 636 و1081.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Q Written https://doc-reader-guide.com/written-quizzes/1479 صفحة 1 سؤال 2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001117",
+     "format": "written",
+     "type_raw": "مقالي — Mention",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "[Mention] two hormones that share in maintaining the normal ratio of solubility product.",
+     "options": "",
+     "answer": "PTH والكالسيتريول (فيتامين D النشط): PTH يرفع الكالسيوم ويخفض الفوسفات بإخراجه كلويًا، والكالسيتريول يزيد امتصاص الكالسيوم والفوسفات من الأمعاء ويوفرهما لتمعدن العظم؛ وبذلك يبقى حاصل ضرب الكالسيوم × الفوسفات في مدى يسمح بالتمعدن دون ترسب في الأنسجة الرخوة. ويساهم الكالسيتونين بصورة ثانوية بتثبيط ارتشاف العظم.",
+     "explanation": "صياغة المصدر غامضة في المقصود بالهرمونين؛ أُجيب بالمنظمين الأساسيين مع ذكر الكالسيتونين. يقارب 1087 و1106 و1111.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Q Written https://doc-reader-guide.com/written-quizzes/1479 صفحة 2 سؤال 1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001118",
+     "format": "written",
+     "type_raw": "مقالي — Mention",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "One of the most important functions of the bone.",
+     "options": "",
+     "answer": "من أهم وظائف العظم: الدعم والحماية والحركة كرافعات للعضلات؛ مخزن للكالسيوم والفوسفات والمغنيسيوم وتنظيم مستوياتها في الدم؛ إنتاج خلايا الدم في نخاع العظم؛ المساهمة في التوازن الحمضي القاعدي كمخزن مؤقت؛ ووظيفة صماء بإفراز الأوستيوكالسين وFGF23.",
+     "explanation": "يقارب 368 و1097 و1109.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Q Written https://doc-reader-guide.com/written-quizzes/1479 صفحة 2 سؤال 2 محاضرة Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Quiz https://doc-reader-guide.com/mcq-quizzes/3547 الأسئلة 22–33 (اكتمل العنصر)، وHY 2026 Written https://doc-reader-guide.com/written-quizzes/1384 كاملة، وBASMAGA Quiz 2026 Written https://doc-reader-guide.com/written-quizzes/1392 كاملة، وDr Mahmoud Q Written https://doc-reader-guide.com/written-quizzes/1479 الصفحتان 1–2 من 5. كلها نصية لا يحتاج أي منها صورة، ولا ملف أو رابط Telegram فيها. الجديد 25 سؤالًا (1094–1118): 12 MCQ و13 مقاليًا. لا تكرار حرفي مع الأسئلة السابقة"
+      },
+      {
+       "type": "Other",
+       "file": "التقاربات الموضوعية موثقة في مواضعها (1094≈1091، 1095≈417، 1097≈368/419/1089، 1098≈636/1085، 1099≈1049/1072، 1101 صياغة أخرى لفكرة 1094، 1102≈419/1071، 1107 و11",
+       "raw": "التقاربات الموضوعية موثقة في مواضعها (1094≈1091، 1095≈417، 1097≈368/419/1089، 1098≈636/1085، 1099≈1049/1072، 1101 صياغة أخرى لفكرة 1094، 1102≈419/1071، 1107 و1115 نفس آلية 1044/1073، 1108≈420/1042/1075، 1110≈1043، 1111≈1046). معيب/مبسط: 1095 الكساح أساسًا نقص فيتامين D لا الكالسيوم وحده"
+      },
+      {
+       "type": "Other",
+       "file": "1098 فرط الثيروكسين يرتشف العظم أيضًا",
+       "raw": "1098 فرط الثيروكسين يرتشف العظم أيضًا"
+      },
+      {
+       "type": "Other",
+       "file": "1100 كلمة mainly إذ المغنيسيوم في العظم أيضًا",
+       "raw": "1100 كلمة mainly إذ المغنيسيوم في العظم أيضًا"
+      },
+      {
+       "type": "Other",
+       "file": "1104 كلمة most غير محددة",
+       "raw": "1104 كلمة most غير محددة"
+      },
+      {
+       "type": "Other",
+       "file": "1116 عبارة PTH يزيد الثلاثة خطأ في الفوسفات",
+       "raw": "1116 عبارة PTH يزيد الثلاثة خطأ في الفوسفات"
+      },
+      {
+       "type": "Other",
+       "file": "https://doc-reader-guide.com/lectures/3122.",
+       "raw": "1117 صياغة الهرمونين المنظمين لحاصل الذوبانية غامضة. المتبقي بحسب التقرير: Dr Mahmoud Q Written الصفحات 3–5، ثم Ketone bodies https://doc-reader-guide.com/lectures/3122."
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001336",
+     "format": "written",
+     "type_raw": "مقالي — Case",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "A patient is diagnosed with Hyperparathyroidism. Describe the gastrointestinal (GI) symptoms they might experience and the hormonal mechanism behind increased intestinal calcium absorption.",
+     "options": "لا يوجد — مقالي",
+     "answer": "أعراض الجهاز الهضمي من فرط كالسيوم الدم: فقدان شهية وغثيان وقيء، إمساك وآلام بطن، عسر هضم وقرحة هضمية لزيادة إفراز الجاسترين وحمض المعدة، وقد يحدث التهاب بنكرياس حاد. آلية زيادة امتصاص الكالسيوم: PTH لا يعمل على الأمعاء مباشرة بصورة مهمة، بل ينشط إنزيم 1α-hydroxylase في الكلى فيزيد تكوين الكالسيتريول (1,25-dihydroxycholecalciferol)، الذي يزيد في الخلية المعوية قنوات TRPV6 والكالبيندين ومضخة Ca2+-ATPase فيرتفع امتصاص الكالسيوم (والفوسفات) من الغذاء.",
+     "explanation": "أعراض البطن هي groans في ثلاثية moans, stones, groans، وامتصاص الأمعاء أثر غير مباشر عبر الكالسيتريول كما في 1106.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Q Written https://doc-reader-guide.com/written-quizzes/1479 صفحة 3"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001337",
+     "format": "written",
+     "type_raw": "مقالي — Enumerate",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Enumerate four potential causes of Hypoparathyroidism as mentioned in the clinical sources.",
+     "options": "لا يوجد — مقالي",
+     "answer": "1) الاستئصال أو الإيذاء الجراحي للغدد الجار درقية أثناء جراحة الدرقية أو الرقبة، وهو الأشيع. 2) المناعة الذاتية، منفردة أو ضمن متلازمة المناعة الذاتية متعددة الغدد النوع الأول. 3) نقص تنسج خلقي كما في متلازمة دي جورج (حذف 22q11.2) أو طفرات جين PTH/مستشعر الكالسيوم. 4) ترسب مواد مدمرة في الغدة: الحديد في داء ترسب الأصبغة الدموية أو النحاس في ويلسون أو الألومنيوم. ويُضاف نقص المغنيسيوم الشديد كسبب وظيفي يمنع إفراز PTH وعمله.",
+     "explanation": "نقص PTH يخفض كالسيوم الدم ويرفع فوسفاته فيسبب تنميلًا وتشنجات وتكززًا. يقارب اختيار ما بعد الجراحة في أسئلة سابقة منها سؤال Dr Mahmoud عن سبب نقص الكالسيوم.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Q Written https://doc-reader-guide.com/written-quizzes/1479 صفحة 4 سؤال 1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001338",
+     "format": "written",
+     "type_raw": "مقالي — Enumerate",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Factors that stimulate alpha-1-hydroxylase enzyme.",
+     "options": "لا يوجد — مقالي",
+     "answer": "يحفَّز إنزيم 1α-hydroxylase الكلوي (CYP27B1) بـ: 1) PTH، وهو المحفز الرئيسي. 2) انخفاض كالسيوم الدم. 3) انخفاض فوسفات الدم. 4) انخفاض الكالسيتريول نفسه (زوال التثبيط الراجع). 5) البرولاكتين وهرمون النمو/IGF-1 في الحمل والنمو. ويُثبَّط بـFGF23 وارتفاع الكالسيوم والفوسفات والكالسيتريول.",
+     "explanation": "الإنزيم يحول 25-hydroxycholecalciferol إلى الكالسيتريول النشط، وتنظيمه يربط PTH بالكالسيوم والفوسفات. يقارب 1081 و1106 و1336.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Q Written https://doc-reader-guide.com/written-quizzes/1479 صفحة 4 سؤال 2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001339",
+     "format": "written",
+     "type_raw": "مقالي — Explain",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Role of the kidney in minerals homeostasis.",
+     "options": "لا يوجد — مقالي",
+     "answer": "الكلى تنظم المعادن بالترشيح وإعادة الامتصاص والإفراز الهرموني: تعيد امتصاص معظم الكالسيوم المرشح (قريبًا مع الصوديوم والماء، وفي الطرف الصاعد عبر قناة البوتاسيوم، وبعيدًا بتحفيز PTH عبر TRPV5)؛ وتطرح الفوسفات بتحفيز PTH وFGF23 بتقليل نواقل NaPi في الأنبوبة القريبة؛ وتعيد امتصاص المغنيسيوم خاصة في الطرف الصاعد السميك عبر الوصلات الضيقة (claudin-16/19)؛ وتفعّل فيتامين D بإنزيم 1α-hydroxylase؛ وتضبط الصوديوم والبوتاسيوم والماء بالألدوستيرون وADH والجهاز الرينين-أنجيوتنسين. قصور الكلى يخل بذلك فيسبب احتباس الفوسفات ونقص الكالسيتريول وفرط جار درقية ثانويًا.",
+     "explanation": "الكلى هي العضو المنفذ الأساسي لتوازن الكالسيوم والفوسفات والمغنيسيوم تحت إشارات PTH والكالسيتريول وFGF23. يجمع ما ورد منفصلًا في 1081 و1116 و1338.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Q Written https://doc-reader-guide.com/written-quizzes/1479 صفحة 4 سؤال 3"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001340",
+     "format": "written",
+     "type_raw": "مقالي — Explain",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Explain the function of parathyroid hormone (PTH) in raising blood calcium levels.",
+     "options": "لا يوجد — مقالي",
+     "answer": "يرفع PTH كالسيوم الدم بثلاث آليات: 1) العظم: ينشط بانيات العظم لإفراز RANKL فيزيد نشاط ناقضات العظم وارتشاف العظم وإطلاق الكالسيوم والفوسفات. 2) الكلى: يزيد إعادة امتصاص الكالسيوم في الأنبوبة البعيدة، ويزيد إخراج الفوسفات فينخفض فوسفات الدم، وينشط 1α-hydroxylase فيزيد الكالسيتريول. 3) الأمعاء بصورة غير مباشرة عبر الكالسيتريول الذي يزيد امتصاص الكالسيوم الغذائي. المحصلة ارتفاع الكالسيوم وانخفاض الفوسفات.",
+     "explanation": "PTH هرمون رفع الكالسيوم الأساسي، ويُفرز عند انخفاضه عبر مستشعر الكالسيوم في الغدة الجار درقية. يجمع 1081 و1106 و1116 و1336 و1338 في شرح واحد.",
+     "lesson": "Mineral metabolism (macro elements)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3106",
+       "raw": "DocReader — Metabolism Biochemistry — Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Q Written https://doc-reader-guide.com/written-quizzes/1479 صفحة 5 محاضرة Mineral metabolism (macro elements) https://doc-reader-guide.com/lectures/3106 — Dr Mahmoud Q Written https://doc-reader-guide.com/written-quizzes/1479 الصفحات 3–5 من 5"
+      },
+      {
+       "type": "Other-Telegram",
+       "file": "5 وحدات مقالية نصية لا يحتاج أي منها صورة، ولا ملف أو رابط Telegram فيها. الجديد 5 أسئلة مقالية (1336–1340): أعراض فرط الجار درقية الهضمية وآلية امتصاص الكالسيو",
+       "raw": "5 وحدات مقالية نصية لا يحتاج أي منها صورة، ولا ملف أو رابط Telegram فيها. الجديد 5 أسئلة مقالية (1336–1340): أعراض فرط الجار درقية الهضمية وآلية امتصاص الكالسيوم، أسباب نقص الجار درقية، محفزات 1α-hydroxylase، دور الكلى في توازن المعادن، وظيفة PTH في رفع كالسيوم الدم. لا تكرارات حرفية في هذه الدفعة"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/440",
+       "raw": "التقاربات موثقة داخل التعليلات. بذلك اكتملت كل عناصر Questions في محاضرة Mineral metabolism (macro elements) عدا Notebook LM، وهو ليس Quiz/Written/ملف Telegram. Hexose monophosphate pathway: أُعيدت محاولة BASMGA Quiz https://doc-reader-guide.com/mcq-quizzes/440 واستمر خطأ الموقع (Application Crash Report) دون ظهور أي أسئلة، فلا عدد موثق لها وتبقى العنصر الوحيد غير المجموع في محاضرات Biochemistry."
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Mineral metabolism (macro elements)"
+  },
+  {
+   "index": 12,
+   "module": "Metabolism",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "DR Aml",
+   "name_evidence": "DocReader item title as shown: DR Aml | AA Tryptophan metabolism",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "480",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/480",
+   "questions_in_file_documented": "20",
+   "unique_counted_questions_documented": "20",
+   "matched_count": 20,
+   "question_ids": [
+    "MET-BIOC-000344",
+    "MET-BIOC-000346",
+    "MET-BIOC-000383",
+    "MET-BIOC-000384",
+    "MET-BIOC-000385",
+    "MET-BIOC-000386",
+    "MET-BIOC-000387",
+    "MET-BIOC-000388",
+    "MET-BIOC-000389",
+    "MET-BIOC-000390",
+    "MET-BIOC-000391",
+    "MET-BIOC-000392",
+    "MET-BIOC-000393",
+    "MET-BIOC-000394",
+    "MET-BIOC-000395",
+    "MET-BIOC-000396",
+    "MET-BIOC-000397",
+    "MET-BIOC-000398",
+    "MET-BIOC-000399",
+    "MET-BIOC-000400"
+   ],
+   "extracted_questions": [
+    {
+     "id": "MET-BIOC-000344",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which enzyme degrades serotonin to 5-hydroxyindoleacetate?",
+     "options": "A. Mono-amine oxidase؛ B. Di-amine oxidase؛ C. Tri-amine oxidase؛ D. Tetra amine oxidase",
+     "answer": "A. Mono-amine oxidase",
+     "explanation": "MAO يؤكسد السيروتونين إلى 5-HIAA الذي يُطرح في البول",
+     "lesson": "Tryptophan / Serotonin metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "الصورة: لا يحتاج",
+     "sources": [
+      {
+       "type": "Past exam",
+       "file": "End Metabolism 2025.pdf",
+       "raw": "End Metabolism 2025.pdf — صفحة PDF 3، سؤال 15"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000346",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which of the followings act as precursor for the synthesis of melatonin?",
+     "options": "A. Pyruvate؛ B. Acetyl-CoA؛ C. Serotonin؛ D. Lactate",
+     "answer": "C. Serotonin",
+     "explanation": "الميلاتونين يُصنع في الغدة الصنوبرية من السيروتونين (المشتق أصلًا من التريبتوفان)",
+     "lesson": "Tryptophan / Melatonin metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "الصورة: لا يحتاج",
+     "sources": [
+      {
+       "type": "Past exam",
+       "file": "End Metabolism 2025.pdf",
+       "raw": "End Metabolism 2025.pdf — صفحة PDF 3، سؤال 17"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000383",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "What is the oxidative products of tryptophan?",
+     "options": "A. Alanine; B. Aceton; C. Aceto acetyl-CoA; D. Both A and C",
+     "answer": "D. Both A and C",
+     "explanation": "مسار الكينورينين يعطي ألانين جلوكوجيني وأسيتوأسيتيل-CoA كيتوجيني",
+     "lesson": "Tryptophan metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 15، سؤال 1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000384",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Tryptophan acts as a precursor for the synthesis of which vitamin?",
+     "options": "A. Vitamin k; B. Vitamin B12; C. Vitamin D; D. Vitamin B3",
+     "answer": "D. Vitamin B3",
+     "explanation": "يتحول عبر الكينورينين إلى نياسين",
+     "lesson": "Tryptophan metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 15، سؤال 2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000385",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which organ is affected due to the deficiency of serotonin?",
+     "options": "A. brain; B. Heart; C. stomach; D. Kidney",
+     "answer": "A. brain",
+     "explanation": "نقص السيروتونين الدماغي يرتبط باضطراب المزاج، والصياغة عامة",
+     "lesson": "Tryptophan metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 15، سؤال 4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000386",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "5-hydroxy-tryptophan undergoes which type of reaction to form serotonin?",
+     "options": "A. Carboxylation; B. Dehydrogenation; C. Hydration; D. Decarboxylation",
+     "answer": "D. Decarboxylation",
+     "explanation": "نزع كربوكسيل 5-HTP يعطي 5-HT",
+     "lesson": "Tryptophan metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 16، سؤال 5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000387",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "The alternative name for the serotonin is termed as",
+     "options": "A. 5 hydroxytryptamine; B. Hydroxyindoleacetate; C. Adrenaline; D. 5 hydroxytryptophan",
+     "answer": "A. 5 hydroxytryptamine",
+     "explanation": "السيروتونين هو 5-HT، أما 5-HTP فهو السليفة المباشرة",
+     "lesson": "Tryptophan metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 16، سؤال 7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000388",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Example of amino acid that can be converted into vitamin is",
+     "options": "a- Glycine; b- Tryptophan; c- Lysine; d- Phenyl alanine",
+     "answer": "b- Tryptophan",
+     "explanation": "يتحول إلى نياسين فيتامين B3",
+     "lesson": "Tryptophan metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 16، سؤال 8"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000389",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Melatonin is derived from:",
+     "options": "a- Methionine; b- Tyrosine; c- Alanine; d- Tryptophan",
+     "answer": "d- Tryptophan",
+     "explanation": "يُصنع الميلاتونين في الغدة الصنوبرية من الحمض الأميني التربتوفان، إذ يتحول أولًا إلى السيروتونين ثم يُؤستل ويُمثَّل إلى الميلاتونين، ولذلك فالتربتوفان هو سلفه المباشر في هذا المسار.",
+     "lesson": "Tryptophan metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 16، سؤال 9"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000390",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which of the following best explains the effect of protein-rich diets on serotonin synthesis?",
+     "options": "A. They increase serotonin synthesis due to more amino acids available; B. They enhance brain tryptophan uptake directly; C. They increase insulin, which promotes serotonin synthesis; D. They reduce tryptophan entry to the brain by saturating transporters; E. They convert tryptophan directly to melatonin",
+     "answer": "D. They reduce tryptophan entry to the brain by saturating transporters",
+     "explanation": "الأحماض المحايدة الكبيرة الأخرى تنافس التربتوفان على الناقل فتقل نسبته",
+     "lesson": "Tryptophan metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 17، سؤال 10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000391",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which neurotransmitter derived from tryptophan plays a major role in mood and depression?",
+     "options": "A. Dopamine; B. Serotonin; C. Histamine; D. Acetylcholine; E. GABA",
+     "answer": "B. Serotonin",
+     "explanation": "ناقل عصبي منظم للمزاج",
+     "lesson": "Tryptophan metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 17، سؤال 11"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000392",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "In which organ does the Kynurenine pathway of tryptophan metabolism primarily occur?",
+     "options": "A. Brain; B. Intestine; C. Liver; D. Kidney; E. Muscle",
+     "answer": "C. Liver",
+     "explanation": "الكبد الموقع الرئيسي لمسار الكينورينين",
+     "lesson": "Tryptophan metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 17-18، سؤال 12"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000393",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which of the following compounds is synthesized from tryptophan via the Kynurenine pathway?",
+     "options": "A. Melatonin; B. NAD+; C. Serotonin; D. GABA",
+     "answer": "B. NAD+",
+     "explanation": "عبر حمض الكوينولينيك إلى النياسين ثم NAD+",
+     "lesson": "Tryptophan metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 18، سؤال 13"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000394",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "A deficiency of which vitamin may impair the conversion of tryptophan to niacin?",
+     "options": "A. Vitamin A; B. Vitamin C; C. Vitamin B6; D. Vitamin D; E. Vitamin B12",
+     "answer": "C. Vitamin B6",
+     "explanation": "إنزيم kynureninase يحتاج PLP",
+     "lesson": "Tryptophan metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 18-19، سؤال 14"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000395",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "What is the immediate precursor of serotonin in the tryptophan metabolic pathway?",
+     "options": "A. Tyrosine; B. Hydroxytryptophan; C. Kynurenine; D. Melatonin; E. DOPA",
+     "answer": "B. Hydroxytryptophan",
+     "explanation": "المقصود 5-hydroxytryptophan",
+     "lesson": "Tryptophan metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 19، سؤال 15"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000396",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which of the following neurotransmitters is derived from tryptophan?",
+     "options": "A. Dopamine; B. Epinephrine; C. GABA; D. Serotonin; E. Acetylcholine",
+     "answer": "D. Serotonin",
+     "explanation": "يصنع بهيدروكسلة التربتوفان ثم نزع الكربوكسيل",
+     "lesson": "Tryptophan metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 19، سؤال 16"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000397",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "What factor primarily affects tryptophan uptake into the brain?",
+     "options": "A. Blood pressure; B. Level of dietary fiber; C. Competition from other large neutral amino acids; D. Enzyme availability",
+     "answer": "C. Competition from other large neutral amino acids",
+     "explanation": "كلها تتشارك ناقل LNAA عبر الحاجز الدموي الدماغي",
+     "lesson": "Tryptophan metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 19-20، سؤال 18 (رقم 17 غائب من الترقيم)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000398",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which metabolite from tryptophan metabolism can enter gluconeogenesis?",
+     "options": "A. Alanine; B. Acetoacetate; C. Serotonin; D. Melatonin; E. NAD+",
+     "answer": "A. Alanine",
+     "explanation": "يتحول إلى بيروفات ثم جلوكوز",
+     "lesson": "Tryptophan metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 20، سؤال 19"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000399",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which compound formed from tryptophan can be used in lipid synthesis?",
+     "options": "A. Alanine; B. Serotonin; C. Acetoacetyl CoA; D. Formyl group; E. Kynurenine",
+     "answer": "C. Acetoacetyl CoA",
+     "explanation": "يدخل مسارات الدهون والكولسترول والكيتونات",
+     "lesson": "Tryptophan metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 20-21، سؤال 20"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000400",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Where in the body is the largest amount of serotonin synthesized?",
+     "options": "A. Brain; B. Adrenal glands; C. Liver; D. Intestinal cells; E. Bone marrow",
+     "answer": "D. Intestinal cells",
+     "explanation": "خلايا enterochromaffin المعوية تصنع أغلب سيروتونين الجسم",
+     "lesson": "Tryptophan metabolism (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 21، سؤال 21"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "AA Tryptophan metabolism"
+  },
+  {
+   "index": 13,
+   "module": "Metabolism",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "DR Aml",
+   "name_evidence": "DocReader item title as shown: DR Aml | AA Glutamate + Aspartate + Arginine Metabolism",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "482",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/482",
+   "questions_in_file_documented": "16",
+   "unique_counted_questions_documented": "16",
+   "matched_count": 16,
+   "question_ids": [
+    "MET-BIOC-000369",
+    "MET-BIOC-000401",
+    "MET-BIOC-000402",
+    "MET-BIOC-000403",
+    "MET-BIOC-000404",
+    "MET-BIOC-000405",
+    "MET-BIOC-000406",
+    "MET-BIOC-000407",
+    "MET-BIOC-000408",
+    "MET-BIOC-000409",
+    "MET-BIOC-000410",
+    "MET-BIOC-000411",
+    "MET-BIOC-000412",
+    "MET-BIOC-000413",
+    "MET-BIOC-000414",
+    "MET-BIOC-000415"
+   ],
+   "extracted_questions": [
+    {
+     "id": "MET-BIOC-000369",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "What is the key enzyme responsible for converting glutamate to GABA?",
+     "options": "a) Glutaminase؛ b) Glutamate dehydrogenase؛ c) Glutamine synthetase؛ d) Glutamate decarboxylase",
+     "answer": "d) Glutamate decarboxylase",
+     "explanation": "نزع الكربوكسيل من الجلوتامات بإنزيم معتمد على فيتامين B6 يعطي GABA الناقل المثبط",
+     "lesson": "Amino acid metabolism — GABA (مطابقة DocReader غير مؤكدة)",
+     "image": "لا صورة",
+     "sources": [
+      {
+       "type": "Past exam",
+       "file": "Final Metabolism 2025.pdf",
+       "raw": "Final Metabolism 2025.pdf — صفحة PDF 1، سؤال MCQ 10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000401",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which of the following is a major excitatory neurotransmitter in the central nervous system?",
+     "options": "A) Glycine; B) GABA; C) Glutamate; D) Serotonin; E) Dopamine",
+     "answer": "C) Glutamate",
+     "explanation": "الناقل الاستثاري الرئيسي في الجهاز العصبي المركزي",
+     "lesson": "Glutamate, aspartate and arginine (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 21، سؤال 1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000402",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Glutamate can be synthesized from which of the following compounds?",
+     "options": "A) Acetyl-CoA; B) Oxaloacetate; C) α-Ketoglutarate; D) Pyruvate; E) Succinyl-CoA",
+     "answer": "C) α-Ketoglutarate",
+     "explanation": "بالأمينة الاختزالية أو نقل الأمين",
+     "lesson": "Glutamate, aspartate and arginine (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 21-22، سؤال 3"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000403",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which of the following amino acids is a precursor for nitric oxide (NO)?",
+     "options": "A) Glutamate; B) Aspartate; C) Arginine; D) Lysine; E) Alanine",
+     "answer": "C) Arginine",
+     "explanation": "NOS يحوله إلى سيترولين وNO",
+     "lesson": "Glutamate, aspartate and arginine (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 22، سؤال 4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000404",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "The enzyme responsible for converting glutamine back to glutamate in the brain is:",
+     "options": "A) Glutaminase; B) Glutamate decarboxylase; C) Glutamine synthetase; D) Transaminase; E) Arginase",
+     "answer": "A) Glutaminase",
+     "explanation": "يحلل الجلوتامين إلى جلوتامات وأمونيا",
+     "lesson": "Glutamate, aspartate and arginine (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 22، سؤال 6 (رقم 5 غائب من الترقيم)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000405",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which coenzyme is required for the conversion of glutamate to GABA?",
+     "options": "A) Biotin; B) Pyridoxal phosphate (PLP); C) Folic acid; D) Thiamine pyrophosphate; E) NADH",
+     "answer": "B) Pyridoxal phosphate (PLP)",
+     "explanation": "عامل مساعد لإنزيمات نزع الكربوكسيل من الأحماض الأمينية",
+     "lesson": "Glutamate, aspartate and arginine (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 22، سؤال 7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000406",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which amino acid is used as a nitrogen donor in the urea cycle?",
+     "options": "A) Aspartate; C) Alanine; D) Serine; E) Glycine",
+     "answer": "A) Aspartate",
+     "explanation": "يمنح النيتروجين الثاني لليوريا عبر argininosuccinate، مع غياب اختيار B من الترقيم في الأصل",
+     "lesson": "Glutamate, aspartate and arginine (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 22، سؤال 8"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000407",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "The neurotransmitter formed from glutamate that acts as a CNS inhibitor is:",
+     "options": "A) Serotonin; B) Dopamine; C) GABA; D) Acetylcholine; E) Histamine",
+     "answer": "C) GABA",
+     "explanation": "الناقل التثبيطي الرئيسي في الجهاز العصبي المركزي",
+     "lesson": "Glutamate, aspartate and arginine (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 22، سؤال 9"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000408",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Arginine is a precursor for which of the following molecules?",
+     "options": "A) Dopamine; B) Nitric oxide (NO); C) Serotonin; D) Glutathione; E) Histamine",
+     "answer": "B) Nitric oxide (NO)",
+     "explanation": "عبر nitric oxide synthase",
+     "lesson": "Glutamate, aspartate and arginine (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 23، سؤال 10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000409",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which amino acid donates nitrogen in purine and pyrimidine biosynthesis?",
+     "options": "A) Tyrosine; B) Aspartate; C) Arginine; D) Serine",
+     "answer": "B) Aspartate",
+     "explanation": "يمنح N1 للبيورين ونيتروجينًا للبيريميدين",
+     "lesson": "Glutamate, aspartate and arginine (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 23، سؤال 11"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000410",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which pair of amino acids provides the carbon skeleton for creatine synthesis?",
+     "options": "A. Arginine and glycine\nB. Glutamate and aspartate\nC. Tyrosine and tryptophan\nD. Lysine and methionine",
+     "answer": "A. Arginine and glycine",
+     "explanation": "يُبنى الكرياتين من الأرجينين والجلايسين لتكوين جوانيدينوأسيتات، ثم يُمثَّل بمجموعة ميثيل من S-adenosylmethionine.",
+     "lesson": "Glutamate, aspartate and arginine (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 23، سؤال 12"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000411",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "The neurotransmitter aspartate is classified as:",
+     "options": "A) Excitatory; B) Inhibitory; C) Non-functional in neurotransmission; D) A secondary messenger",
+     "answer": "A) Excitatory",
+     "explanation": "ينشط مستقبلات NMDA الاستثارية",
+     "lesson": "Glutamate, aspartate and arginine (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 23، سؤال 13"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000412",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "The enzyme arginase catalyzes the conversion of arginine to:",
+     "options": "A) Citrulline; B) Ornithine and urea; C) NO and citrulline; D) Fumarate and aspartate; E) Histamine",
+     "answer": "B) Ornithine and urea",
+     "explanation": "الخطوة الأخيرة في دورة اليوريا",
+     "lesson": "Glutamate, aspartate and arginine (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 23، سؤال 14"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000413",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which enzyme converts aspartate to oxaloacetate in gluconeogenesis?",
+     "options": "A) Glutaminase; B) Aspartate transaminase; C) Argininosuccinate lyase; D) Glutamate dehydrogenase; E) Carbamoyl phosphate synthetase",
+     "answer": "B) Aspartate transaminase",
+     "explanation": "ينقل الأمين إلى ألفا-كيتوجلوتارات مكوّنًا أوكسالوأسيتات وجلوتامات",
+     "lesson": "Glutamate, aspartate and arginine (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 23-24، سؤال 15"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000414",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which of the following molecules is a product of glutamate metabolism and a precursor for heme synthesis?",
+     "options": "A) α-Ketoglutarate; B) Aspartate; C) Glutamine; D) Succinyl-CoA; E) NO",
+     "answer": "D) Succinyl-CoA",
+     "explanation": "الجلوتامات إلى ألفا-كيتوجلوتارات ثم سكسنيل-CoA الذي يتكاثف مع الجلايسين لبدء تصنيع الهيم",
+     "lesson": "Glutamate, aspartate and arginine (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 24، سؤال 16"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000415",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "In glutamate metabolism, which molecule functions as a nitrogen carrier?",
+     "options": "A) α-Ketoglutarate; B) Glutamine; C) Serine; D) Tyrosine; E) Histidine",
+     "answer": "B) Glutamine",
+     "explanation": "ينقل الأمونيا بأمان بين الأنسجة",
+     "lesson": "Glutamate, aspartate and arginine (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 24، سؤال 17"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "AA Glutamate + Aspartate + Arginine Metabolism"
+  },
+  {
+   "index": 14,
+   "module": "Metabolism",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Dr Aml Q",
+   "name_evidence": "DocReader item title as shown: Dr Aml Q | Uronic acid pathway",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "3519",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/3519",
+   "questions_in_file_documented": "8",
+   "unique_counted_questions_documented": "8",
+   "matched_count": 8,
+   "question_ids": [
+    "MET-BIOC-001320",
+    "MET-BIOC-001321",
+    "MET-BIOC-001322",
+    "MET-BIOC-001323",
+    "MET-BIOC-001324",
+    "MET-BIOC-001325",
+    "MET-BIOC-001341",
+    "MET-BIOC-001342"
+   ],
+   "extracted_questions": [
+    {
+     "id": "MET-BIOC-001320",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "What is the uronic acid pathway?",
+     "options": "A. An alternative oxidative pathway for glucose metabolism؛ B. A route for lipid metabolism؛ C. A pathway for amino acid synthesis؛ D. A mechanism for ATP production",
+     "answer": "A. An alternative oxidative pathway for glucose metabolism",
+     "explanation": "مسار حمض الجلوكورونيك طريق ثانوي بديل لأكسدة الجلوكوز يحوّل UDP-glucose إلى UDP-glucuronate، ولا ينتج ATP بكمية معتبرة، ووظيفته الأساسية الاقتران وإزالة السمية وتوفير سلائف الجليكوزأمينوجليكانات. يقارب 1318 بصياغة تعريفية مختلفة.",
+     "lesson": "Uronic acid pathway",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/6979",
+       "raw": "DocReader — Metabolism Biochemistry — Uronic acid pathway https://doc-reader-guide.com/lectures/6979 — BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3518 سؤال 1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001321",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "What is the major function of the uronic acid pathway?",
+     "options": "A. Energy production؛ B. Detoxification of foreign chemicals and synthesis of mucopolysaccharides؛ C. Synthesis of amino acids؛ D. Lipid metabolism",
+     "answer": "B. Detoxification of foreign chemicals and synthesis of mucopolysaccharides",
+     "explanation": "الناتج الأساسي UDP-glucuronate يُستخدم في اقتران الأدوية والسموم والبيليروبين لجعلها أكثر ذوبانًا في الماء، وفي تصنيع الجليكوزأمينوجليكانات (المخاطيات عديدة السكريات) للبروتيوجليكانات. يقارب 1319 بصياغة واختيارات مختلفة.",
+     "lesson": "Uronic acid pathway",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/6979",
+       "raw": "DocReader — Metabolism Biochemistry — Uronic acid pathway https://doc-reader-guide.com/lectures/6979 — BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3518 سؤال 2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001322",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "What is the source of glucuronate for reactions involving its incorporation into proteoglycans?",
+     "options": "A. Hepatic glucuronide conjugation mechanism؛ B. Heparin and heparin sulfate formation؛ C. UDP Glucuronate؛ D. Glycoprotein synthesis",
+     "answer": "C. UDP Glucuronate — صياغة معيبة الاختيارات",
+     "explanation": "UDP-glucuronate هو المانح المنشط لحمض الجلوكورونيك في بناء سلاسل الجليكوزأمينوجليكانات الداخلة في البروتيوجليكانات. الاختيارات A وB وD عبارات غير متوازية مع السؤال، وB فيها heparin sulfate والمقصود غالبًا heparan sulfate، وهو ناتج لا مصدر.",
+     "lesson": "Uronic acid pathway",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/6979",
+       "raw": "DocReader — Metabolism Biochemistry — Uronic acid pathway https://doc-reader-guide.com/lectures/6979 — BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3518 سؤال 3"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001323",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "What is the location of the uronic acid pathway?",
+     "options": "A. Mitochondria؛ B. Endoplasmic reticulum؛ C. Cytoplasm of the cell؛ D. Nucleus",
+     "answer": "C. Cytoplasm of the cell — صياغة مبسطة",
+     "explanation": "تكوين UDP-glucuronate من UDP-glucose بإنزيم UDP-glucose dehydrogenase يحدث في السيتوسول، خاصة في الكبد. التبسيط أن إنزيمات الاقتران UDP-glucuronosyltransferases التي تستخدمه تقع في غشاء الشبكة الإندوبلازمية، فليس كل خطوات الاستخدام سيتوسولية. يقارب اختيار A في 1318 بصياغة مستقلة.",
+     "lesson": "Uronic acid pathway",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/6979",
+       "raw": "DocReader — Metabolism Biochemistry — Uronic acid pathway https://doc-reader-guide.com/lectures/6979 — BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3518 سؤال 4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001324",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which treatment classically induces the glucuronidation pathway and increases utilization of UDP-glucuronate?",
+     "options": "A. Lowering body temperature\nB. Blocking all hormone secretion\nC. Administration of barbiturate drugs\nD. Complete dietary carbohydrate restriction",
+     "answer": "C. Administration of barbiturate drugs",
+     "explanation": "تحفز الباربيتورات إنزيمات الاقتران بالجلوكورونيد في الكبد وتزيد نشاط مسار حمض اليورونيك واستعمال UDP-glucuronate.",
+     "lesson": "Uronic acid pathway",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/6979",
+       "raw": "DocReader — Metabolism Biochemistry — Uronic acid pathway https://doc-reader-guide.com/lectures/6979 — BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3518 سؤال 5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001325",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which metabolic disorder is characterized by the excretion of excessive amounts of a sugar intermediate produced during the uronic acid pathway?",
+     "options": "A. Mucopolysaccharidoses؛ B. Glycogen Storage Disease؛ C. Diabetes Mellitus؛ D. Essential Pentosuria",
+     "answer": "D. Essential Pentosuria",
+     "explanation": "في البنتوزوريا الأساسية ينقص L-xylulose reductase فيتراكم L-xylulose، وهو وسيط في مسار حمض الجلوكورونيك، ويُطرح بكميات زائدة في البول. صياغة واختيارات مختلفة عن 364 و1317.",
+     "lesson": "Uronic acid pathway",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/6979",
+       "raw": "DocReader — Metabolism Biochemistry — Uronic acid pathway https://doc-reader-guide.com/lectures/6979 — BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3518 سؤال 6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001341",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "What is the precursor for glycosaminoglycans in the biosynthesis process within the uronic acid pathway?",
+     "options": "A. Glucuronic Acid؛ B. Glycogen؛ C. Ribulose؛ D. Galacturonic Acid",
+     "answer": "A. Glucuronic Acid — صياغة مبسطة",
+     "explanation": "المقصود أن حمض الجلوكورونيك مكوّن أساسي في سلاسل الجليكوزأمينوجليكانات مثل الهيباران سلفات وحمض الهيالورونيك. التبسيط أن السلف المباشر المنشط في الخلية هو UDP-glucuronate لا حمض الجلوكورونيك الحر، كما تدخل سكريات منشطة أخرى مثل UDP-N-acetylglucosamine وUDP-N-acetylgalactosamine، ويتحول جزء من الجلوكورونات في بعض السلاسل إلى iduronate. يقارب 1322 بصياغة واختيارات مختلفة.",
+     "lesson": "Uronic acid pathway",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/6979",
+       "raw": "DocReader — Metabolism Biochemistry — Uronic acid pathway https://doc-reader-guide.com/lectures/6979 — Dr Aml Q (IMP) https://doc-reader-guide.com/mcq-quizzes/3519 سؤال 7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001342",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "What is the enzymatic defect in Essential Pentosuria?",
+     "options": "A. Xylulose Reductase Deficiency؛ B. Glucuronidase Deficiency؛ C. Phosphoglucomutase Deficiency؛ D. UDP-Glucose Dehydrogenase Deficiency",
+     "answer": "A. Xylulose Reductase Deficiency — صياغة مبسطة الاسم",
+     "explanation": "العيب نقص L-xylulose reductase (DCXR) في مسار حمض الجلوكورونيك، فلا يُختزل L-xylulose إلى xylitol ويُطرح في البول. اسم الإنزيم هنا بلا تحديد L-، والجذع نفسه في 364 لكن الاختيارات مختلفة تمامًا، ويقارب حالة 1317 والمقالي 1327.",
+     "lesson": "Uronic acid pathway",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/6979",
+       "raw": "DocReader — Metabolism Biochemistry — Uronic acid pathway https://doc-reader-guide.com/lectures/6979 — Dr Aml Q (IMP) https://doc-reader-guide.com/mcq-quizzes/3519 سؤال 8"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Uronic acid pathway"
+  },
+  {
+   "index": 15,
+   "module": "Metabolism",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Dr Ahmed Q",
+   "name_evidence": "DocReader item title as shown: Dr Ahmed Q | AA Tryptophan metabolism",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "3455",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/3455",
+   "questions_in_file_documented": "14",
+   "unique_counted_questions_documented": "14",
+   "matched_count": 14,
+   "question_ids": [
+    "MET-BIOC-000351",
+    "MET-BIOC-000960",
+    "MET-BIOC-000961",
+    "MET-BIOC-000962",
+    "MET-BIOC-000963",
+    "MET-BIOC-000964",
+    "MET-BIOC-000965",
+    "MET-BIOC-000966",
+    "MET-BIOC-000967",
+    "MET-BIOC-000968",
+    "MET-BIOC-000969",
+    "MET-BIOC-000970",
+    "MET-BIOC-000971",
+    "MET-BIOC-000972"
+   ],
+   "extracted_questions": [
+    {
+     "id": "MET-BIOC-000351",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "The Kynurenine pathway mainly occurs in the:",
+     "options": "A. Kidney؛ B. Brain؛ C. Liver؛ D. Muscle",
+     "answer": "C. Liver",
+     "explanation": "مسار الكينورينين (أكسدة التريبتوفان إلى نياسين وأسيتيل-CoA) يحدث أساسًا في الكبد",
+     "lesson": "Tryptophan metabolism — Kynurenine pathway (مطابقة DocReader غير مؤكدة)",
+     "image": "الصورة: لا يحتاج",
+     "sources": [
+      {
+       "type": "Past exam",
+       "file": "End of Metabolism 2026.pdf",
+       "raw": "End of Metabolism 2026.pdf — صفحة PDF 1، سؤال 2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000960",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Tryptophan metabolism is mainly divided into:",
+     "options": "A. Urea cycle and Cori cycle؛ B. Kynurenine pathway and Serotonin pathway؛ C. Glycolysis and Gluconeogenesis؛ D. Lipogenesis and Ketogenesis",
+     "answer": "B. Kynurenine pathway and Serotonin pathway",
+     "explanation": "المساران الرئيسان هما الكينورينين نحو النياسين/NAD والألانين والأسيتوأسيتيل-CoA، والسيروتونين نحو الميلاتونين، مع تبسيط إهمال دخول التريبتوفان في البروتين. صياغة أخرى للأسئلة 25 و930 و948 باختيارات مختلفة.",
+     "lesson": "AA Tryptophan metabolism",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3112",
+       "raw": "DocReader — Metabolism Biochemistry — AA Tryptophan metabolism https://doc-reader-guide.com/lectures/3112 — Dr Ahmed Q (IMP) https://doc-reader-guide.com/mcq-quizzes/3455 سؤال 1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000961",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "In the Kynurenine pathway, tryptophan can produce:",
+     "options": "A. Alanine؛ B. Acetyl CoA؛ C. Niacin coenzymes؛ D. All of the following",
+     "answer": "D. All of the following (المقصود كل ما سبق؛ صياغة معيبة)",
+     "explanation": "يعطي مسار الكينورينين ألانين، وأسيتوأسيتيل-CoA الذي يتحول لأسيتيل-CoA، وحمض النيكوتينيك نحو NAD+/NADP+. اختيار D مكتوب «All of the following» ولا شيء بعده، والمقصود «All of the above». يقارب 383.",
+     "lesson": "AA Tryptophan metabolism",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3112",
+       "raw": "DocReader — Metabolism Biochemistry — AA Tryptophan metabolism https://doc-reader-guide.com/lectures/3112 — Dr Ahmed Q (IMP) https://doc-reader-guide.com/mcq-quizzes/3455 سؤال 3"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000962",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Alanine produced from tryptophan metabolism can enter:",
+     "options": "A. Glycolysis؛ B. Gluconeogenesis؛ C. Urea cycle؛ D. Lipogenesis",
+     "answer": "B. Gluconeogenesis (الإجابة المقصودة؛ سؤال معيب)",
+     "explanation": "المقصود B لأن الألانين جلوكوجيني يتحول لبيروفات ثم جلوكوز، لكن البيروفات نفسه وسيط في التحلل الجلوكوزي ويمكن أن يتأكسد، فاختيار A قابل للدفاع أيضًا ولا يوجد اختيار واحد نظيف. يقارب 933 باختيارات مختلفة.",
+     "lesson": "AA Tryptophan metabolism",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3112",
+       "raw": "DocReader — Metabolism Biochemistry — AA Tryptophan metabolism https://doc-reader-guide.com/lectures/3112 — Dr Ahmed Q (IMP) https://doc-reader-guide.com/mcq-quizzes/3455 سؤال 4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000963",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Acetyl CoA formed from tryptophan metabolism is used for:",
+     "options": "A. Protein synthesis؛ B. Lipid synthesis؛ C. DNA synthesis؛ D. Glycogen synthesis",
+     "answer": "B. Lipid synthesis",
+     "explanation": "الأسيتوأسيتيل-CoA الناتج من التريبتوفان يعطي أسيتيل-CoA يمكن استخدامه في تصنيع الأحماض الدهنية والكوليسترول، وهو الجزء الكيتوجيني من التريبتوفان. يقارب 399.",
+     "lesson": "AA Tryptophan metabolism",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3112",
+       "raw": "DocReader — Metabolism Biochemistry — AA Tryptophan metabolism https://doc-reader-guide.com/lectures/3112 — Dr Ahmed Q (IMP) https://doc-reader-guide.com/mcq-quizzes/3455 سؤال 5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000964",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Niacin coenzymes produced from tryptophan include:",
+     "options": "A. NAD+ and NADP+؛ B. FAD and FMN؛ C. ATP and GTP؛ D. CoA and TPP",
+     "answer": "A. NAD+ and NADP+",
+     "explanation": "يتحول التريبتوفان عبر الكينورينين إلى حمض النيكوتينيك ثم إلى العاملين المساعدين NAD+ وNADP+، أما FAD/FMN فمن الريبوفلافين. يقارب 934 باختيارات مختلفة.",
+     "lesson": "AA Tryptophan metabolism",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3112",
+       "raw": "DocReader — Metabolism Biochemistry — AA Tryptophan metabolism https://doc-reader-guide.com/lectures/3112 — Dr Ahmed Q (IMP) https://doc-reader-guide.com/mcq-quizzes/3455 سؤال 6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000965",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Serotonin is also known as:",
+     "options": "A. 3-hydroxytryptamine؛ B. 5-hydroxytryptamine؛ C. Dopamine؛ D. Epinephrine",
+     "answer": "B. 5-hydroxytryptamine",
+     "explanation": "السيروتونين هو 5-hydroxytryptamine (5-HT)، أما الدوبامين والإبينفرين فمن التيروزين. يقارب 387 و949 باختيارات مختلفة.",
+     "lesson": "AA Tryptophan metabolism",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3112",
+       "raw": "DocReader — Metabolism Biochemistry — AA Tryptophan metabolism https://doc-reader-guide.com/lectures/3112 — Dr Ahmed Q (IMP) https://doc-reader-guide.com/mcq-quizzes/3455 سؤال 7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000966",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Approximately what percentage of tryptophan is converted into serotonin?",
+     "options": "A. 1%؛ B. 5%؛ C. 10%؛ D. 20%",
+     "answer": "A. 1%",
+     "explanation": "نحو 1–2% فقط من التريبتوفان يذهب لمسار السيروتونين، بينما يذهب أغلبه لمسار الكينورينين؛ والنسبة تقريبية تعليمية. يقارب 936 و955 باختيارات مختلفة.",
+     "lesson": "AA Tryptophan metabolism",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3112",
+       "raw": "DocReader — Metabolism Biochemistry — AA Tryptophan metabolism https://doc-reader-guide.com/lectures/3112 — Dr Ahmed Q (IMP) https://doc-reader-guide.com/mcq-quizzes/3455 سؤال 8"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000967",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "The largest amount of serotonin in mammals is synthesized in:",
+     "options": "A. Brain cells؛ B. Intestinal cells؛ C. Liver cells؛ D. Kidney cells",
+     "answer": "B. Intestinal cells",
+     "explanation": "خلايا enterochromaffin في الأمعاء تصنع أغلب سيروتونين الجسم، وسيروتونين الدماغ يُصنع محليًا ولا يعبر الحاجز الدموي الدماغي من الدم. يقارب 400 و937 باختيارات مختلفة.",
+     "lesson": "AA Tryptophan metabolism",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3112",
+       "raw": "DocReader — Metabolism Biochemistry — AA Tryptophan metabolism https://doc-reader-guide.com/lectures/3112 — Dr Ahmed Q (IMP) https://doc-reader-guide.com/mcq-quizzes/3455 سؤال 9 محاضرة AA Tryptophan metabolism https://doc-reader-guide.com/lectures/3112 — DR Aml MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/480 الأسئلة 5–20 (اكتمل العنصر)، وDr Ahmed Q (IMP) https://doc-reader-guide.com/mcq-quizzes/3455 الأسئلة 1–9 من 14. المجموع 25 سؤالًا نصيًا لا يحتاج أي منها صورة، ولا ملف أو رابط Telegram فيهما. الجديد 8 أسئلة (960–967): Dr Ahmed 3455 الأسئلة 1 و3–9، وهي صياغات باختيارات مختلفة عن أسئلة موجودة. تكرارات حرفية/شبه حرفية موثقة دون إعادة كتابة (17): DR Aml 5 = 386"
+      },
+      {
+       "type": "Other",
+       "file": "6 = 346",
+       "raw": "6 = 346"
+      },
+      {
+       "type": "Other",
+       "file": "7 = 387",
+       "raw": "7 = 387"
+      },
+      {
+       "type": "Other",
+       "file": "8 = 388",
+       "raw": "8 = 388"
+      },
+      {
+       "type": "Other",
+       "file": "9 = 389",
+       "raw": "9 = 389"
+      },
+      {
+       "type": "Other",
+       "file": "10 = 390",
+       "raw": "10 = 390"
+      },
+      {
+       "type": "Other",
+       "file": "11 = 391",
+       "raw": "11 = 391"
+      },
+      {
+       "type": "Other",
+       "file": "12 = 392",
+       "raw": "12 = 392"
+      },
+      {
+       "type": "Other",
+       "file": "13 = 393",
+       "raw": "13 = 393"
+      },
+      {
+       "type": "Other",
+       "file": "14 = 394",
+       "raw": "14 = 394"
+      },
+      {
+       "type": "Other",
+       "file": "15 = 395",
+       "raw": "15 = 395"
+      },
+      {
+       "type": "Other",
+       "file": "16 = 396",
+       "raw": "16 = 396"
+      },
+      {
+       "type": "Other",
+       "file": "17 = 397",
+       "raw": "17 = 397"
+      },
+      {
+       "type": "Other",
+       "file": "18 = 398",
+       "raw": "18 = 398"
+      },
+      {
+       "type": "Other",
+       "file": "19 = 399",
+       "raw": "19 = 399"
+      },
+      {
+       "type": "Other",
+       "file": "20 = 400",
+       "raw": "20 = 400"
+      },
+      {
+       "type": "Other",
+       "file": "Dr Ahmed 2 = 351. معيب/مبسط: 960 يبسط المسارات في مسارين",
+       "raw": "Dr Ahmed 2 = 351. معيب/مبسط: 960 يبسط المسارات في مسارين"
+      },
+      {
+       "type": "Other",
+       "file": "961 اختيار D مكتوب «All of the following» والمقصود «All of the above»",
+       "raw": "961 اختيار D مكتوب «All of the following» والمقصود «All of the above»"
+      },
+      {
+       "type": "Other",
+       "file": "962 معيب إذ الألانين/البيروفات يرتبط بالتحلل الجلوكوزي أيضًا",
+       "raw": "962 معيب إذ الألانين/البيروفات يرتبط بالتحلل الجلوكوزي أيضًا"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "966 نسبة تقريبية. المتبقي بحسب التقرير: Dr Ahmed 3455 الأسئلة 10–14، HY 2026 3456، BASMAGA Quiz 2026 3457، Written 1428/1429.",
+       "raw": "966 نسبة تقريبية. المتبقي بحسب التقرير: Dr Ahmed 3455 الأسئلة 10–14، HY 2026 3456، BASMAGA Quiz 2026 3457، Written 1428/1429."
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000968",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Serotonin acts mainly as a:",
+     "options": "A. Hormone؛ B. Neurotransmitter؛ C. Enzyme؛ D. Vitamin",
+     "answer": "B. Neurotransmitter (الإجابة المقصودة؛ صياغة مبسطة)",
+     "explanation": "في الدماغ يعمل السيروتونين ناقلًا عصبيًا مُعدِّلًا، لكن أغلب سيروتونين الجسم معوي ويعمل موضعيًا كوسيط/هرمون موضعي في الحركة والإفراز وتجمع الصفائح، فكلمة mainly دون تحديد المكان تبسيط. ليس إنزيمًا ولا فيتامينًا.",
+     "lesson": "AA Tryptophan metabolism",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3112",
+       "raw": "DocReader — Metabolism Biochemistry — AA Tryptophan metabolism https://doc-reader-guide.com/lectures/3112 — Dr Ahmed Q (IMP) https://doc-reader-guide.com/mcq-quizzes/3455 سؤال 10"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3457",
+       "raw": "وتكرار حرفي في BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3457 سؤال 10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000969",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Serotonin in the brain acts as:",
+     "options": "A. Inhibitory neurotransmitter only؛ B. Excitatory neurotransmitter؛ C. Digestive enzyme؛ D. Structural protein",
+     "answer": "A. Inhibitory neurotransmitter only (الإجابة المقصودة؛ سؤال معيب)",
+     "explanation": "المقصود A تعليميًا، لكن كلمة only خطأ: تأثير السيروتونين مثبط أو منبه بحسب نوع المستقبل (مثلًا 5-HT1 مثبط غالبًا و5-HT2/3 منبه)، فلا يوجد اختيار دقيق تمامًا. يقارب 953 باختيارات مختلفة.",
+     "lesson": "AA Tryptophan metabolism",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3112",
+       "raw": "DocReader — Metabolism Biochemistry — AA Tryptophan metabolism https://doc-reader-guide.com/lectures/3112 — Dr Ahmed Q (IMP) https://doc-reader-guide.com/mcq-quizzes/3455 سؤال 11"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3457",
+       "raw": "وتكرار حرفي في BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3457 سؤال 11"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000970",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Serotonin is involved in regulation of:",
+     "options": "A. Sleep؛ B. Mood؛ C. Appetite؛ D. All of the following",
+     "answer": "D. All of the following (المقصود كل ما سبق؛ صياغة معيبة)",
+     "explanation": "السيروتونين الدماغي يشارك في تنظيم النوم واليقظة والمزاج والشهية والشبع. اختيار D مكتوب «All of the following» ولا شيء بعده، والمقصود «All of the above».",
+     "lesson": "AA Tryptophan metabolism",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3112",
+       "raw": "DocReader — Metabolism Biochemistry — AA Tryptophan metabolism https://doc-reader-guide.com/lectures/3112 — Dr Ahmed Q (IMP) https://doc-reader-guide.com/mcq-quizzes/3455 سؤال 12"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3457",
+       "raw": "وتكرار حرفي في BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3457 سؤال 12"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000971",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Low serotonin levels are associated with:",
+     "options": "A. Diabetes mellitus؛ B. Depressive psychosis؛ C. Hypertension؛ D. Hyperthyroidism",
+     "answer": "B. Depressive psychosis (الإجابة المقصودة؛ تبسيط قديم)",
+     "explanation": "الصياغة تعكس فرضية نقص السيروتونين القديمة في الاكتئاب، لكن الاكتئاب لا يُختزل في انخفاض بسيط مقاس لمستوى السيروتونين، ومصطلح depressive psychosis قديم/غير دقيق. صياغة أخرى للسؤال 947 باختيارات مختلفة.",
+     "lesson": "AA Tryptophan metabolism",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3112",
+       "raw": "DocReader — Metabolism Biochemistry — AA Tryptophan metabolism https://doc-reader-guide.com/lectures/3112 — Dr Ahmed Q (IMP) https://doc-reader-guide.com/mcq-quizzes/3455 سؤال 13"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3457",
+       "raw": "وتكرار حرفي في BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3457 سؤال 13"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000972",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "The formation of serotonin is comparable with the production of:",
+     "options": "A. Steroid hormones؛ B. Catecholamines؛ C. Fatty acids؛ D. Bile acids",
+     "answer": "B. Catecholamines",
+     "explanation": "كلاهما أمين حيوي يُصنع بهيدروكسلة حمض أميني عطري ثم نزع كربوكسيل: التريبتوفان ← 5-hydroxytryptophan ← سيروتونين، والتيروزين ← DOPA ← دوبامين ثم باقي الكاتيكولامينات. المقارنة في نمط التصنيع لا في السلف.",
+     "lesson": "AA Tryptophan metabolism",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3112",
+       "raw": "DocReader — Metabolism Biochemistry — AA Tryptophan metabolism https://doc-reader-guide.com/lectures/3112 — Dr Ahmed Q (IMP) https://doc-reader-guide.com/mcq-quizzes/3455 سؤال 14"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3457",
+       "raw": "وتكرار حرفي في BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3457 سؤال 14"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "AA Tryptophan metabolism"
+  },
+  {
+   "index": 16,
+   "module": "Metabolism",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "DrAhmed",
+   "name_evidence": "DocReader item title as shown: DrAhmed | Scleroproteins",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "3522",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/3522",
+   "questions_in_file_documented": "6",
+   "unique_counted_questions_documented": "7",
+   "matched_count": 7,
+   "question_ids": [
+    "MET-BIOC-000818",
+    "MET-BIOC-000819",
+    "MET-BIOC-000820",
+    "MET-BIOC-000821",
+    "MET-BIOC-000822",
+    "MET-BIOC-000823",
+    "MET-BIOC-000824"
+   ],
+   "extracted_questions": [
+    {
+     "id": "MET-BIOC-000818",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which of the following is NOT a scleroprotein?",
+     "options": "A. Collagen؛ B. Keratin؛ C. Elastin؛ D. Albumin",
+     "answer": "D. Albumin",
+     "explanation": "الكولاجين والكيراتين والإيلاستين بروتينات ليفية بنائية، أما الألبومين فبروتين كروي ذواب في بلازما الدم.",
+     "lesson": "Scleroproteins",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3520",
+       "raw": "DocReader — Metabolism Biochemistry — Scleroproteins — HY https://doc-reader-guide.com/mcq-quizzes/3520"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3521",
+       "raw": "BASMAGA https://doc-reader-guide.com/mcq-quizzes/3521"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3522",
+       "raw": "DrAhmed https://doc-reader-guide.com/mcq-quizzes/3522 (الأسئلة مكررة بين المصادر الثلاثة)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000819",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "The most abundant protein in the human body is:",
+     "options": "A. Collagen؛ B. Keratin؛ C. Elastin؛ D. Myoglobin",
+     "answer": "A. Collagen",
+     "explanation": "الكولاجين أكثر بروتينات الجسم وفرة لانتشاره في الجلد والعظام والأوتار والغضاريف والنسيج الضام.",
+     "lesson": "Scleroproteins — Collagen",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3520",
+       "raw": "DocReader — Metabolism Biochemistry — Scleroproteins — HY https://doc-reader-guide.com/mcq-quizzes/3520"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3521",
+       "raw": "BASMAGA https://doc-reader-guide.com/mcq-quizzes/3521"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3522",
+       "raw": "DrAhmed https://doc-reader-guide.com/mcq-quizzes/3522 (الأسئلة مكررة بين المصادر الثلاثة)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000820",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Collagen is rich in:",
+     "options": "A. Glycine and proline؛ B. Tryptophan؛ C. Methionine؛ D. Histidine",
+     "answer": "A. Glycine and proline",
+     "explanation": "الجلايسين كل ثالث حمض أميني تقريبًا في تكرار Gly-X-Y، ويكثر البرولين والهيدروكسي برولين بما يثبت الحلزون الثلاثي للكولاجين.",
+     "lesson": "Scleroproteins — Collagen composition",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3520",
+       "raw": "DocReader — Metabolism Biochemistry — Scleroproteins — HY https://doc-reader-guide.com/mcq-quizzes/3520"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3521",
+       "raw": "BASMAGA https://doc-reader-guide.com/mcq-quizzes/3521"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3522",
+       "raw": "DrAhmed https://doc-reader-guide.com/mcq-quizzes/3522 (الأسئلة مكررة بين المصادر الثلاثة)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000821",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Vitamin C deficiency impairs which step in collagen synthesis?",
+     "options": "A. Hydroxylation of proline and lysine؛ B. Transamination؛ C. Decarboxylation؛ D. Methylation",
+     "answer": "A. Hydroxylation of proline and lysine",
+     "explanation": "يحافظ فيتامين C على حديد إنزيمات prolyl وlysyl hydroxylases في صورة Fe²⁺ الفعالة؛ ونقصه يضعف هيدروكسلة البرولين والليسين وثبات الحلزون الثلاثي.",
+     "lesson": "Scleroproteins — Collagen synthesis and vitamin C",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3520",
+       "raw": "DocReader — Metabolism Biochemistry — Scleroproteins — HY https://doc-reader-guide.com/mcq-quizzes/3520"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3521",
+       "raw": "BASMAGA https://doc-reader-guide.com/mcq-quizzes/3521"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3522",
+       "raw": "DrAhmed https://doc-reader-guide.com/mcq-quizzes/3522 (الأسئلة مكررة بين المصادر الثلاثة)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000822",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Keratin is rich in:",
+     "options": "A. Cysteine؛ B. Glycine؛ C. Proline؛ D. Hydroxyproline",
+     "answer": "A. Cysteine",
+     "explanation": "كثرة السيستين تسمح بتكوين روابط ثنائية الكبريتيد بين سلاسل الكيراتين، فتمنحه الصلابة وعدم الذوبان.",
+     "lesson": "Scleroproteins — Keratin",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3520",
+       "raw": "DocReader — Metabolism Biochemistry — Scleroproteins — HY https://doc-reader-guide.com/mcq-quizzes/3520"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3521",
+       "raw": "BASMAGA https://doc-reader-guide.com/mcq-quizzes/3521"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3522",
+       "raw": "DrAhmed https://doc-reader-guide.com/mcq-quizzes/3522 (الأسئلة مكررة بين المصادر الثلاثة)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000823",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Elastin is mainly found in:",
+     "options": "A. Ligaments and blood vessels؛ B. Hair and nails؛ C. Bone؛ D. Teeth",
+     "answer": "A. Ligaments and blood vessels",
+     "explanation": "يوجد الإيلاستين في الأنسجة المرنة مثل جدران الشرايين والرئتين وبعض الأربطة، بينما الكيراتين للشعر والأظافر والكولاجين هو الأساس البنائي للعظام والأسنان.",
+     "lesson": "Scleroproteins — Elastin",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3520",
+       "raw": "DocReader — Metabolism Biochemistry — Scleroproteins — HY https://doc-reader-guide.com/mcq-quizzes/3520"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3521",
+       "raw": "BASMAGA https://doc-reader-guide.com/mcq-quizzes/3521"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3522",
+       "raw": "DrAhmed https://doc-reader-guide.com/mcq-quizzes/3522 (الأسئلة مكررة بين المصادر الثلاثة)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000824",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Scurvy is caused by deficiency of:",
+     "options": "A. Vitamin C؛ B. Vitamin D؛ C. Vitamin B12؛ D. Vitamin K",
+     "answer": "A. Vitamin C",
+     "explanation": "نقص فيتامين C يضعف هيدروكسلة الكولاجين ونضجه، فيسبب الأسقربوط مع نزف اللثة وسهولة الكدمات وبطء التئام الجروح.",
+     "lesson": "Scleroproteins — Collagen and scurvy",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3520",
+       "raw": "DocReader — Metabolism Biochemistry — Scleroproteins — HY https://doc-reader-guide.com/mcq-quizzes/3520"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3521",
+       "raw": "BASMAGA https://doc-reader-guide.com/mcq-quizzes/3521"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3522",
+       "raw": "DrAhmed https://doc-reader-guide.com/mcq-quizzes/3522 (الأسئلة مكررة بين المصادر الثلاثة)"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Scleroproteins"
+  },
+  {
+   "index": 17,
+   "module": "Metabolism",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Dr Ahmed Q",
+   "name_evidence": "DocReader item title as shown: Dr Ahmed Q | Complex lipid metabolism",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "486",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/486",
+   "questions_in_file_documented": "15",
+   "unique_counted_questions_documented": "0",
+   "matched_count": 0,
+   "question_ids": [],
+   "extracted_questions": [],
+   "notes": "Complex lipid metabolism"
+  },
+  {
+   "index": 18,
+   "module": "Metabolism",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "DR Ahmed",
+   "name_evidence": "DocReader item title as shown: DR Ahmed | Cysteine & Homocysteine metabolism",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "484",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/484",
+   "questions_in_file_documented": "10",
+   "unique_counted_questions_documented": "10",
+   "matched_count": 10,
+   "question_ids": [
+    "MET-BIOC-000211",
+    "MET-BIOC-000212",
+    "MET-BIOC-000213",
+    "MET-BIOC-000214",
+    "MET-BIOC-000215",
+    "MET-BIOC-000216",
+    "MET-BIOC-000217",
+    "MET-BIOC-000219",
+    "MET-BIOC-000220",
+    "MET-BIOC-001021"
+   ],
+   "extracted_questions": [
+    {
+     "id": "MET-BIOC-000211",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which of the following is a non-essential, sulfur-containing amino acid?",
+     "options": "A) Methionine | B) Cysteine | C) Lysine | D) Threonine",
+     "answer": "B) Cysteine",
+     "explanation": "السيستين غير أساسي (يُصنع من الميثيونين والسيرين)؛ الميثيونين أساسي.",
+     "lesson": "Sulfur-Containing Amino Acids (Methionine & Cysteine) (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism MCQ.pdf",
+       "raw": "Metabolism MCQ.pdf — صفحة 9"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000212",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Cysteine is synthesized from which two amino acids?",
+     "options": "A) Methionine and Glycine | B) Methionine and Serine | C) Serine and Alanine | D) Glycine and Alanine",
+     "answer": "B) Methionine and Serine",
+     "explanation": "الكبريت من الميثيونين (عبر الهوموسيستين) والهيكل الكربوني من السيرين (transsulfuration).",
+     "lesson": "Sulfur-Containing Amino Acids (Methionine & Cysteine) (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism MCQ.pdf",
+       "raw": "Metabolism MCQ.pdf — صفحة 9"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000213",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "What is the primary role of S-Adenosylmethionine (SAM) in metabolism?",
+     "options": "A) Glucose synthesis | B) Transmethylation reactions | C) Fatty acid oxidation | D) DNA replication",
+     "answer": "B) Transmethylation reactions",
+     "explanation": "SAM هو المانح الرئيسي لمجموعات الميثيل في الجسم.",
+     "lesson": "Sulfur-Containing Amino Acids (Methionine & Cysteine) (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism MCQ.pdf",
+       "raw": "Metabolism MCQ.pdf — صفحة 10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000214",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which enzyme is defective in cystathioninuria?",
+     "options": "A) Cystathionine β-synthase | B) Cystathionase | C) Methionine synthase | D) Homocysteine methyltransferase",
+     "answer": "B) Cystathionase (γ-cystathionase)",
+     "explanation": "نقصه يراكم السيستاثيونين ويُفرز في البول؛ يعتمد على فيتامين B6.",
+     "lesson": "Sulfur-Containing Amino Acids (Methionine & Cysteine) (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism MCQ.pdf",
+       "raw": "Metabolism MCQ.pdf — صفحة 10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000215",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Cystinuria is characterized by the impaired reabsorption of which amino acids?",
+     "options": "A) Cystine, Ornithine, Arginine, Lysine (COAL) | B) Methionine, Serine, Glycine, Alanine | C) Leucine, Isoleucine, Valine, Phenylalanine | D) Histidine, Tryptophan, Proline, Tyrosine",
+     "answer": "A) Cystine, Ornithine, Arginine, Lysine (COAL)",
+     "explanation": "خلل ناقل الأحماض الأمينية القاعدية في الكلى والأمعاء؛ السيستين قليل الذوبان فيكوّن حصوات.",
+     "lesson": "Sulfur-Containing Amino Acids (Methionine & Cysteine) (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism MCQ.pdf",
+       "raw": "Metabolism MCQ.pdf — صفحة 10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000216",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "What is the treatment for cystinuria?",
+     "options": "A) Low fluid intake and acidic urine | B) High fluid intake and alkalinization of urine | C) Vitamin B12 supplementation | D) High-protein diet",
+     "answer": "B) High fluid intake and alkalinization of urine",
+     "explanation": "الإماهة وقلونة البول يزيدان ذوبانية السيستين ويمنعان الحصوات.",
+     "lesson": "Sulfur-Containing Amino Acids (Methionine & Cysteine) (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism MCQ.pdf",
+       "raw": "Metabolism MCQ.pdf — صفحة 11"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000217",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which of the following is a product of cysteine metabolism?",
+     "options": "A) Taurine | B) Urea | C) Creatinine | D) Citrulline",
+     "answer": "A) Taurine",
+     "explanation": "التورين ناتج أكسدة السيستين ويدخل في اقتران أحماض الصفراء.",
+     "lesson": "Sulfur-Containing Amino Acids (Methionine & Cysteine) (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism MCQ.pdf",
+       "raw": "Metabolism MCQ.pdf — صفحة 11"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000219",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Cystinosis is a disorder caused by the accumulation of cystine in which cellular organelle?",
+     "options": "A) Mitochondria | B) Lysosomes | C) Endoplasmic reticulum | D) Nucleus",
+     "answer": "B) Lysosomes",
+     "explanation": "خلل ناقل السيستين الليزوزومي (cystinosin) يراكم بلورات السيستين في الأنسجة.",
+     "lesson": "Sulfur-Containing Amino Acids (Methionine & Cysteine) (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism MCQ.pdf",
+       "raw": "Metabolism MCQ.pdf — صفحة 12"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000220",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which of the following is a constituent of coenzyme A and is derived from cysteine?",
+     "options": "A) Taurine | B) Mercaptoethanolamine | C) Glutathione | D) Active sulfate",
+     "answer": "B) Mercaptoethanolamine",
+     "explanation": "السيستين مصدر جزء السيستيامين (mercaptoethanolamine) الحامل لمجموعة الثيول في CoA.",
+     "lesson": "Sulfur-Containing Amino Acids (Methionine & Cysteine) (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism MCQ.pdf",
+       "raw": "Metabolism MCQ.pdf — صفحة 12"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001021",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Homocystinuria Type I is caused by a defect in which enzyme?",
+     "options": "A. Cystathionine β-synthase؛ B. N5,N10-methylene THF reductase؛ C. Methionine synthase؛ D. Cystathionase",
+     "answer": "A. Cystathionine β-synthase",
+     "explanation": "النوع الأول (الكلاسيكي) سببه نقص cystathionine β-synthase فينقطع مسار transsulfuration ويتراكم الهوموسيستين والميثيونين وينقص السيستين فيصبح أساسيًا كما في 1008 و141. أما نقص N5,N10-methylenetetrahydrofolate reductase فهو النوع الثاني كما في 218، ونقص methionine synthase أو تصنيع methylcobalamin هو النوع الثالث.",
+     "lesson": "Cysteine & Homocysteine metabolism",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3126",
+       "raw": "DocReader — Metabolism Biochemistry — Cysteine & Homocysteine metabolism https://doc-reader-guide.com/lectures/3126 — DR Ahmed MCQs https://doc-reader-guide.com/mcq-quizzes/484 سؤال 8 محاضرة Cysteine & Homocysteine metabolism https://doc-reader-guide.com/lectures/3126 — BASMGA MCQ https://doc-reader-guide.com/mcq-quizzes/455 كاملًا 1–14 (عنوانه الفعلي BASMGA MCQ | Amino acid: Glycine metabolism ومعظم أسئلته عن الجلايسين) وDR Ahmed MCQs https://doc-reader-guide.com/mcq-quizzes/484 كاملًا 1–10. المجموع 24 سؤالًا نصيًا لا يحتاج أي منها صورة، ولا ملف أو رابط Telegram فيهما. الجديد 10 أسئلة (1012–1021): BASMGA 455 الأسئلة 1 و5 و6 و8 و9 و10 و12 و13 و14 (1012–1020)، وDR Ahmed 484 سؤال 8 (1021"
+      },
+      {
+       "type": "Other",
+       "file": "النوع الأول من homocystinuria، ويختلف عن 218 الخاص بالنوع الثاني رغم تطابق الاختيارات). تكرارات حرفية/شبه حرفية موثقة دون إعادة كتابة (14): BASMGA 2 = 615",
+       "raw": "النوع الأول من homocystinuria، ويختلف عن 218 الخاص بالنوع الثاني رغم تطابق الاختيارات). تكرارات حرفية/شبه حرفية موثقة دون إعادة كتابة (14): BASMGA 2 = 615"
+      },
+      {
+       "type": "Other",
+       "file": "3 = 627",
+       "raw": "3 = 627"
+      },
+      {
+       "type": "Other",
+       "file": "4 = 629",
+       "raw": "4 = 629"
+      },
+      {
+       "type": "Other",
+       "file": "7 ≈ 548 (نفس مجموعة الأحماض الثلاثة للكرياتين بترتيب اختيارات مختلف)",
+       "raw": "7 ≈ 548 (نفس مجموعة الأحماض الثلاثة للكرياتين بترتيب اختيارات مختلف)"
+      },
+      {
+       "type": "Other",
+       "file": "11 = 1009",
+       "raw": "11 = 1009"
+      },
+      {
+       "type": "Other",
+       "file": "DR Ahmed 1–7 = 211–217 على الترتيب",
+       "raw": "DR Ahmed 1–7 = 211–217 على الترتيب"
+      },
+      {
+       "type": "Other",
+       "file": "9 = 219",
+       "raw": "9 = 219"
+      },
+      {
+       "type": "Other",
+       "file": "10 = 220. معيب/مبسط: 1012 معيب لغياب الميثيونين وبثلاثة اختيارات فقط",
+       "raw": "10 = 220. معيب/مبسط: 1012 معيب لغياب الميثيونين وبثلاثة اختيارات فقط"
+      },
+      {
+       "type": "Other",
+       "file": "1016 خطأ لغوي detoxicated",
+       "raw": "1016 خطأ لغوي detoxicated"
+      },
+      {
+       "type": "Other",
+       "file": "1017 معيب لأن taurocholic acid والبيريميدينات كلاهما لا يحتاج الجلايسين حرفيًا",
+       "raw": "1017 معيب لأن taurocholic acid والبيريميدينات كلاهما لا يحتاج الجلايسين حرفيًا"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3475",
+       "raw": "وعنوان BASMGA الفعلي عن Glycine metabolism رغم إدراجه تحت محاضرة Cysteine. المتبقي بحسب التقرير: HY 2026 https://doc-reader-guide.com/mcq-quizzes/3475 (ظهر خطأ Application Crash Report واستمر بعد إعادة التحميل فلم تُقرأ أسئلته)، وBASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3476، وHY 2026 Written https://doc-reader-guide.com/written-quizzes/1446، وBASMAGA Quiz 2026 Written https://doc-reader-guide.com/written-quizzes/1447 من محاضرة Cysteine & Homocysteine metabolism."
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Cysteine & Homocysteine metabolism"
+  },
+  {
+   "index": 19,
+   "module": "Metabolism",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Dr Ahmed Q",
+   "name_evidence": "DocReader item title as shown: Dr Ahmed Q | Branched Chain AA Metabolism",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "485",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/485",
+   "questions_in_file_documented": "15",
+   "unique_counted_questions_documented": "0",
+   "matched_count": 0,
+   "question_ids": [],
+   "extracted_questions": [],
+   "notes": "Branched Chain AA Metabolism"
+  },
+  {
+   "index": 20,
+   "module": "Metabolism",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Dr Ahmed/DR El7oshy",
+   "name_evidence": "DocReader item title as shown: Dr Ahmed/DR El7oshy | Vitamin B12 & Folic acid",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "487",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/487",
+   "questions_in_file_documented": "11",
+   "unique_counted_questions_documented": "11",
+   "matched_count": 11,
+   "question_ids": [
+    "MET-BIOC-000828",
+    "MET-BIOC-000829",
+    "MET-BIOC-000830",
+    "MET-BIOC-000837",
+    "MET-BIOC-000838",
+    "MET-BIOC-000839",
+    "MET-BIOC-000840",
+    "MET-BIOC-000841",
+    "MET-BIOC-000842",
+    "MET-BIOC-000843",
+    "MET-BIOC-000844"
+   ],
+   "extracted_questions": [
+    {
+     "id": "MET-BIOC-000828",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Vitamin B12 is also known as:",
+     "options": "A. Cobalamin؛ B. Thiamine؛ C. Riboflavin؛ D. Niacin",
+     "answer": "A. Cobalamin",
+     "explanation": "فيتامين B12 هو الكوبالامين لوجود ذرة كوبالت في تركيبه، بينما الثيامين B1 والريبوفلافين B2 والنياسين B3.",
+     "lesson": "Vitamin B12 & Folic acid",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3115",
+       "raw": "DocReader — Metabolism Biochemistry — Vitamin B12 & Folic acid https://doc-reader-guide.com/lectures/3115 — BASMGA MCQ https://doc-reader-guide.com/mcq-quizzes/467 سؤال 1"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/487",
+       "raw": "Dr Ahmed/DR El7oshy MCQs https://doc-reader-guide.com/mcq-quizzes/487 سؤال 1"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3419",
+       "raw": "HY 2026 https://doc-reader-guide.com/mcq-quizzes/3419 سؤال 1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000829",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Vitamin B12 absorption requires:",
+     "options": "A. Intrinsic factor؛ B. Bile salts؛ C. Lipase؛ D. Amylase",
+     "answer": "A. Intrinsic factor",
+     "explanation": "يرتبط العامل الداخلي المعدي بفيتامين B12 ويحميه ويسمح بامتصاص معقدهما في اللفائفي الطرفي.",
+     "lesson": "Vitamin B12 & Folic acid",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3115",
+       "raw": "DocReader — Metabolism Biochemistry — Vitamin B12 & Folic acid https://doc-reader-guide.com/lectures/3115 — BASMGA MCQ https://doc-reader-guide.com/mcq-quizzes/467 سؤال 2"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/487",
+       "raw": "Dr Ahmed/DR El7oshy MCQs https://doc-reader-guide.com/mcq-quizzes/487 سؤال 2"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3419",
+       "raw": "HY 2026 https://doc-reader-guide.com/mcq-quizzes/3419 سؤال 2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000830",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Deficiency of vitamin B12 causes:",
+     "options": "A. Megaloblastic anemia؛ B. Microcytic anemia؛ C. Hemolytic anemia؛ D. Aplastic anemia",
+     "answer": "A. Megaloblastic anemia",
+     "explanation": "نقص B12 يضعف تصنيع DNA ونضج خلايا نخاع العظم، فينتج أنيميا ضخمة الأرومات ذات خلايا حمراء كبيرة.",
+     "lesson": "Vitamin B12 & Folic acid",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3115",
+       "raw": "DocReader — Metabolism Biochemistry — Vitamin B12 & Folic acid https://doc-reader-guide.com/lectures/3115 — BASMGA MCQ https://doc-reader-guide.com/mcq-quizzes/467 سؤال 3"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/487",
+       "raw": "Dr Ahmed/DR El7oshy MCQs https://doc-reader-guide.com/mcq-quizzes/487 سؤال 3"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3419",
+       "raw": "HY 2026 https://doc-reader-guide.com/mcq-quizzes/3419 سؤال 3"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000837",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Which vitamin deficiency causes beriberi?",
+     "options": "A. Thiamine؛ B. Riboflavin؛ C. Niacin؛ D. Vitamin C",
+     "answer": "A. Thiamine",
+     "explanation": "البري بري ناتج عن نقص الثيامين (B1)، وقد يظهر بصورة عصبية جافة أو قلبية رطبة.",
+     "lesson": "Vitamin B12 & Folic acid — سؤال B1 مدرج في مصدر المحاضرة",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3115",
+       "raw": "DocReader — Metabolism Biochemistry — Vitamin B12 & Folic acid https://doc-reader-guide.com/lectures/3115 — Dr Ahmed/DR El7oshy MCQs https://doc-reader-guide.com/mcq-quizzes/487 سؤال 4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000838",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Pellagra is due to deficiency of:",
+     "options": "A. Niacin؛ B. Thiamine؛ C. Riboflavin؛ D. Vitamin B12",
+     "answer": "A. Niacin",
+     "explanation": "البلاجرا ناتجة عن نقص النياسين (B3) أو سلفه التربتوفان، وتتميز بالتهاب الجلد والإسهال والخرف.",
+     "lesson": "Vitamin B12 & Folic acid — سؤال B3 مدرج في مصدر المحاضرة",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3115",
+       "raw": "DocReader — Metabolism Biochemistry — Vitamin B12 & Folic acid https://doc-reader-guide.com/lectures/3115 — Dr Ahmed/DR El7oshy MCQs https://doc-reader-guide.com/mcq-quizzes/487 سؤال 5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000839",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Riboflavin is vitamin:",
+     "options": "A. B2؛ B. B1؛ C. B3؛ D. B12",
+     "answer": "A. B2",
+     "explanation": "الريبوفلافين هو فيتامين B2، والثيامين B1 والنياسين B3 والكوبالامين B12.",
+     "lesson": "Vitamin B12 & Folic acid — سؤال B2 مدرج في مصدر المحاضرة",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3115",
+       "raw": "DocReader — Metabolism Biochemistry — Vitamin B12 & Folic acid https://doc-reader-guide.com/lectures/3115 — Dr Ahmed/DR El7oshy MCQs https://doc-reader-guide.com/mcq-quizzes/487 سؤال 6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000840",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Thiamine pyrophosphate is cofactor for:",
+     "options": "A. Pyruvate dehydrogenase؛ B. Lactate dehydrogenase؛ C. Glucose-6-phosphate dehydrogenase؛ D. Isocitrate dehydrogenase",
+     "answer": "A. Pyruvate dehydrogenase",
+     "explanation": "TPP عامل مساعد للمكون E1 في معقد pyruvate dehydrogenase أثناء نزع الكربوكسيل التأكسدي للبيروفات، كما يعمل مع α-ketoglutarate dehydrogenase وtransketolase وغيرهما.",
+     "lesson": "Vitamin B12 & Folic acid — سؤال B1 مدرج في مصدر المحاضرة",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3115",
+       "raw": "DocReader — Metabolism Biochemistry — Vitamin B12 & Folic acid https://doc-reader-guide.com/lectures/3115 — Dr Ahmed/DR El7oshy MCQs https://doc-reader-guide.com/mcq-quizzes/487 سؤال 7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000841",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "FAD is derived from:",
+     "options": "A. Riboflavin؛ B. Thiamine؛ C. Niacin؛ D. Folic acid",
+     "answer": "A. Riboflavin",
+     "explanation": "الريبوفلافين (B2) هو المكون الفيتاميني في FMN وFAD الناقلين للإلكترونات في تفاعلات الأكسدة والاختزال.",
+     "lesson": "Vitamin B12 & Folic acid — سؤال B2 مدرج في مصدر المحاضرة",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3115",
+       "raw": "DocReader — Metabolism Biochemistry — Vitamin B12 & Folic acid https://doc-reader-guide.com/lectures/3115 — Dr Ahmed/DR El7oshy MCQs https://doc-reader-guide.com/mcq-quizzes/487 سؤال 8"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000842",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "NAD+ is derived from:",
+     "options": "A. Niacin؛ B. Riboflavin؛ C. Thiamine؛ D. Vitamin B12",
+     "answer": "A. Niacin",
+     "explanation": "النياسين، وبخاصة النيكوتيناميد، هو السلف الفيتاميني لـNAD+ وNADP+ الناقلين للهيدروجين والإلكترونات.",
+     "lesson": "Vitamin B12 & Folic acid — سؤال B3 مدرج في مصدر المحاضرة",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3115",
+       "raw": "DocReader — Metabolism Biochemistry — Vitamin B12 & Folic acid https://doc-reader-guide.com/lectures/3115 — Dr Ahmed/DR El7oshy MCQs https://doc-reader-guide.com/mcq-quizzes/487 سؤال 9"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000843",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Wernicke encephalopathy is due to deficiency of:",
+     "options": "A. Thiamine؛ B. Niacin؛ C. Riboflavin؛ D. Folic acid",
+     "answer": "A. Thiamine",
+     "explanation": "اعتلال فيرنيك الدماغي ناتج عن نقص الثيامين (B1)، ويظهر باضطراب الوعي وترنح وشلل أو رأرأة في حركة العين.",
+     "lesson": "Vitamin B12 & Folic acid — سؤال B1 مدرج في مصدر المحاضرة",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3115",
+       "raw": "DocReader — Metabolism Biochemistry — Vitamin B12 & Folic acid https://doc-reader-guide.com/lectures/3115 — Dr Ahmed/DR El7oshy MCQs https://doc-reader-guide.com/mcq-quizzes/487 سؤال 10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000844",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Cheilosis and glossitis are associated with deficiency of:",
+     "options": "A. Riboflavin؛ B. Thiamine؛ C. Niacin؛ D. Vitamin D",
+     "answer": "A. Riboflavin",
+     "explanation": "نقص الريبوفلافين (B2) يرتبط بالتهاب زوايا الفم واللسان والتهاب الجلد الدهني ورهاب الضوء؛ العلامتان غير نوعيتين تمامًا وقد تظهران مع نقص فيتامينات B أخرى أو الحديد، لكن الريبوفلافين هو المقصود.",
+     "lesson": "Vitamin B12 & Folic acid — سؤال B2 مدرج في مصدر المحاضرة",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3115",
+       "raw": "DocReader — Metabolism Biochemistry — Vitamin B12 & Folic acid https://doc-reader-guide.com/lectures/3115 — Dr Ahmed/DR El7oshy MCQs https://doc-reader-guide.com/mcq-quizzes/487 سؤال 11"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Vitamin B12 & Folic acid"
+  },
+  {
+   "index": 21,
+   "module": "Metabolism",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "DR El7oshy",
+   "name_evidence": "DocReader item title as shown: DR El7oshy | Vitamin E & K",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "488",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/488",
+   "questions_in_file_documented": "11",
+   "unique_counted_questions_documented": "0",
+   "matched_count": 0,
+   "question_ids": [],
+   "extracted_questions": [],
+   "notes": "Vitamin E & K"
+  },
+  {
+   "index": 22,
+   "module": "Metabolism",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "DR El7oshy",
+   "name_evidence": "DocReader item title as shown: DR El7oshy | Vitamin B1, B2, B3",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "489",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/489",
+   "questions_in_file_documented": "11",
+   "unique_counted_questions_documented": "10",
+   "matched_count": 10,
+   "question_ids": [
+    "MET-BIOC-000276",
+    "MET-BIOC-000277",
+    "MET-BIOC-000278",
+    "MET-BIOC-000281",
+    "MET-BIOC-000342",
+    "MET-BIOC-000349",
+    "MET-BIOC-000379",
+    "MET-BIOC-000380",
+    "MET-BIOC-000381",
+    "MET-BIOC-001299"
+   ],
+   "extracted_questions": [
+    {
+     "id": "MET-BIOC-000276",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Vitamin synthesized by bacterial in the intestine is",
+     "options": "(A) A | (B) C | (C) D | (D) K",
+     "answer": "(D) K",
+     "explanation": "بكتيريا الأمعاء تصنع فيتامين K2 (وأيضًا بعض فيتامينات B).",
+     "lesson": "Vitamins — Vitamin K (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Vitamins Questions.pdf",
+       "raw": "Vitamins Questions.pdf — صفحة 6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000277",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "The most important natural antioxidant is",
+     "options": "(A) Vitamin D | (B) Vitamin E | (C) Vitamin B12 | (D) Vitamin K",
+     "answer": "(B) Vitamin E",
+     "explanation": "التوكوفيرول مضاد الأكسدة الرئيسي الذائب في الدهون ويحمي الأغشية.",
+     "lesson": "Vitamins — Vitamin E (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Vitamins Questions.pdf",
+       "raw": "Vitamins Questions.pdf — صفحة 6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000278",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "The Vitamin B1 deficiency causes",
+     "options": "(A) Ricket | (B) Diarrhea | (C) Beriberi | (D) Pellagra",
+     "answer": "(C) Beriberi",
+     "explanation": "تكرار مع سؤال الثيامين المقالي وحالة B1.",
+     "lesson": "Vitamins — Vitamin B1 (Thiamine) (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Vitamins Questions.pdf",
+       "raw": "Vitamins Questions.pdf — صفحة 6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000281",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Folate deficiency causes",
+     "options": "(A) Microcytic anemia | (B) Hemolytic anemia | (C) Iron deficiency anemia | (D) Megaloblastic anemia",
+     "answer": "(D) Megaloblastic anemia",
+     "explanation": "خلل تصنيع DNA في الخلايا سريعة الانقسام. تكرار مع حالة الفولات.",
+     "lesson": "Vitamins — Folic Acid (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Vitamins Questions.pdf",
+       "raw": "Vitamins Questions.pdf — صفحة 7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000342",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Vitamin B6 deficiency may occur during therapy with:",
+     "options": "A. Isoniazid؛ B. Tobramycin؛ C. Sulpha drugs؛ D. Aspirin",
+     "answer": "A. Isoniazid",
+     "explanation": "الأيزونيازيد يثبّط/يستنزف البيريدوكسين (B6) فيسبب نقصه واعتلالًا عصبيًا طرفيًا",
+     "lesson": "Vitamins — Vitamin B6 (مطابقة DocReader غير مؤكدة)",
+     "image": "الصورة: لا يحتاج",
+     "sources": [
+      {
+       "type": "Past exam",
+       "file": "End Metabolism 2025.pdf",
+       "raw": "End Metabolism 2025.pdf — صفحة PDF 2، سؤال 11"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000349",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "A deficiency of vitamin B12 causes:",
+     "options": "A. Beri-Beri؛ B. Scurvy؛ C. Perniciuos anemia [sic: Pernicious anemia]؛ D. Ricket",
+     "answer": "C. Pernicious anemia",
+     "explanation": "نقص B12 يسبب أنيميا ضخمة الأرومات/خبيثة، والبري بري نقص B1 والأسقربوط نقص C والكساح نقص D",
+     "lesson": "Vitamins — Vitamin B12 (مطابقة DocReader غير مؤكدة)",
+     "image": "الصورة: لا يحتاج",
+     "sources": [
+      {
+       "type": "Past exam",
+       "file": "End Metabolism 2025.pdf",
+       "raw": "End Metabolism 2025.pdf — صفحة PDF 4، سؤال 30"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000379",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Pellagra occurs in population dependent on",
+     "options": "(A) Wheat; (B) Rice; (C) Maize; (D) Milk",
+     "answer": "(C) Maize",
+     "explanation": "الذرة فقيرة بالنياسين والتربتوفان المتاح",
+     "lesson": "Vitamins (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 13، سؤال 4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000380",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Consumption of raw eggs can cause deficiency of",
+     "options": "(A) Biotin; (B) Pantothenic acid; (C) Riboflavin; (D) Thiamin",
+     "answer": "(A) Biotin",
+     "explanation": "الأفيدين في بياض البيض النيئ يرتبط بالبيوتين ويمنع امتصاصه",
+     "lesson": "Vitamins (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 13، سؤال 7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000381",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Vitamin B12 is stored mainly in which one of the following sites in the body?",
+     "options": "(A) Not stored in the body; (B) Stored in bone marrow; (C) Stored in liver; (D) Stored in RE cells",
+     "answer": "(C) Stored in liver",
+     "explanation": "مخزونه الكبدي يكفي سنوات",
+     "lesson": "Vitamins (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 14، سؤال 10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-001299",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "In the body 1 mg of niacin can be produced from",
+     "options": "A. 60 mg of pyridoxine؛ B. 60 mg of tryptophan؛ C. 30 mg of tryptophan؛ D. 30 mg of pantothenic acid",
+     "answer": "B. 60 mg of tryptophan",
+     "explanation": "معامل التحويل التقريبي 60 مجم تريبتوفان ≈ 1 مجم نياسين مكافئ، ويتأثر بكفاية B6 والريبوفلافين والحديد. صيغة باختيارات مختلفة عن 974.",
+     "lesson": "Vitamin B1, B2, B3",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3117",
+       "raw": "DocReader — Metabolism Biochemistry — Vitamin B1, B2, B3 https://doc-reader-guide.com/lectures/3117 — BASMGA MCQ https://doc-reader-guide.com/mcq-quizzes/460 سؤال 15"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Vitamin B1, B2, B3"
+  },
+  {
+   "index": 23,
+   "module": "Metabolism",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "DR El7oshy",
+   "name_evidence": "DocReader item title as shown: DR El7oshy | Vitamins B6, Biotin and pantothenic acid",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "490",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/490",
+   "questions_in_file_documented": "11",
+   "unique_counted_questions_documented": "11",
+   "matched_count": 11,
+   "question_ids": [
+    "MET-BIOC-000276",
+    "MET-BIOC-000277",
+    "MET-BIOC-000278",
+    "MET-BIOC-000279",
+    "MET-BIOC-000281",
+    "MET-BIOC-000342",
+    "MET-BIOC-000349",
+    "MET-BIOC-000379",
+    "MET-BIOC-000380",
+    "MET-BIOC-000381",
+    "MET-BIOC-000382"
+   ],
+   "extracted_questions": [
+    {
+     "id": "MET-BIOC-000276",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Vitamin synthesized by bacterial in the intestine is",
+     "options": "(A) A | (B) C | (C) D | (D) K",
+     "answer": "(D) K",
+     "explanation": "بكتيريا الأمعاء تصنع فيتامين K2 (وأيضًا بعض فيتامينات B).",
+     "lesson": "Vitamins — Vitamin K (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Vitamins Questions.pdf",
+       "raw": "Vitamins Questions.pdf — صفحة 6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000277",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "The most important natural antioxidant is",
+     "options": "(A) Vitamin D | (B) Vitamin E | (C) Vitamin B12 | (D) Vitamin K",
+     "answer": "(B) Vitamin E",
+     "explanation": "التوكوفيرول مضاد الأكسدة الرئيسي الذائب في الدهون ويحمي الأغشية.",
+     "lesson": "Vitamins — Vitamin E (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Vitamins Questions.pdf",
+       "raw": "Vitamins Questions.pdf — صفحة 6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000278",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "The Vitamin B1 deficiency causes",
+     "options": "(A) Ricket | (B) Diarrhea | (C) Beriberi | (D) Pellagra",
+     "answer": "(C) Beriberi",
+     "explanation": "تكرار مع سؤال الثيامين المقالي وحالة B1.",
+     "lesson": "Vitamins — Vitamin B1 (Thiamine) (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Vitamins Questions.pdf",
+       "raw": "Vitamins Questions.pdf — صفحة 6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000279",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "In the body 1 mg of niacin can be produced from",
+     "options": "(A) 60 mg of pyridoxine | (B) 60 mg of tryptophan | (C) 30 mg of tryptophan | (D) 30 mg of pantothenic acid",
+     "answer": "(B) 60 mg of tryptophan",
+     "explanation": "معامل التحويل المعروف 60:1؛ الاختيار (D) في صفحة 7.",
+     "lesson": "Vitamins — Niacin (B3) (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Vitamins Questions.pdf",
+       "raw": "Vitamins Questions.pdf — صفحة 6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000281",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Folate deficiency causes",
+     "options": "(A) Microcytic anemia | (B) Hemolytic anemia | (C) Iron deficiency anemia | (D) Megaloblastic anemia",
+     "answer": "(D) Megaloblastic anemia",
+     "explanation": "خلل تصنيع DNA في الخلايا سريعة الانقسام. تكرار مع حالة الفولات.",
+     "lesson": "Vitamins — Folic Acid (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Vitamins Questions.pdf",
+       "raw": "Vitamins Questions.pdf — صفحة 7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000342",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Vitamin B6 deficiency may occur during therapy with:",
+     "options": "A. Isoniazid؛ B. Tobramycin؛ C. Sulpha drugs؛ D. Aspirin",
+     "answer": "A. Isoniazid",
+     "explanation": "الأيزونيازيد يثبّط/يستنزف البيريدوكسين (B6) فيسبب نقصه واعتلالًا عصبيًا طرفيًا",
+     "lesson": "Vitamins — Vitamin B6 (مطابقة DocReader غير مؤكدة)",
+     "image": "الصورة: لا يحتاج",
+     "sources": [
+      {
+       "type": "Past exam",
+       "file": "End Metabolism 2025.pdf",
+       "raw": "End Metabolism 2025.pdf — صفحة PDF 2، سؤال 11"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000349",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "A deficiency of vitamin B12 causes:",
+     "options": "A. Beri-Beri؛ B. Scurvy؛ C. Perniciuos anemia [sic: Pernicious anemia]؛ D. Ricket",
+     "answer": "C. Pernicious anemia",
+     "explanation": "نقص B12 يسبب أنيميا ضخمة الأرومات/خبيثة، والبري بري نقص B1 والأسقربوط نقص C والكساح نقص D",
+     "lesson": "Vitamins — Vitamin B12 (مطابقة DocReader غير مؤكدة)",
+     "image": "الصورة: لا يحتاج",
+     "sources": [
+      {
+       "type": "Past exam",
+       "file": "End Metabolism 2025.pdf",
+       "raw": "End Metabolism 2025.pdf — صفحة PDF 4، سؤال 30"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000379",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Pellagra occurs in population dependent on",
+     "options": "(A) Wheat; (B) Rice; (C) Maize; (D) Milk",
+     "answer": "(C) Maize",
+     "explanation": "الذرة فقيرة بالنياسين والتربتوفان المتاح",
+     "lesson": "Vitamins (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 13، سؤال 4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000380",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Consumption of raw eggs can cause deficiency of",
+     "options": "(A) Biotin; (B) Pantothenic acid; (C) Riboflavin; (D) Thiamin",
+     "answer": "(A) Biotin",
+     "explanation": "الأفيدين في بياض البيض النيئ يرتبط بالبيوتين ويمنع امتصاصه",
+     "lesson": "Vitamins (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 13، سؤال 7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000381",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Vitamin B12 is stored mainly in which one of the following sites in the body?",
+     "options": "(A) Not stored in the body; (B) Stored in bone marrow; (C) Stored in liver; (D) Stored in RE cells",
+     "answer": "(C) Stored in liver",
+     "explanation": "مخزونه الكبدي يكفي سنوات",
+     "lesson": "Vitamins (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 14، سؤال 10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000382",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Deficiency of vitamin B12 can occur because of",
+     "options": "(A) Decreased intake of vitamin B12; (B) Atrophy of gastric mucosa; (C) Intestinal malabsorption; (D) All of these",
+     "answer": "(D) All of these",
+     "explanation": "قلة التناول أو فقد العامل الداخلي أو سوء الامتصاص كلها أسباب",
+     "lesson": "Vitamins (مطابقة DocReader غير مؤكدة)",
+     "image": "لا توجد صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Metabolism Scanned April 7 2025.pdf",
+       "raw": "Metabolism Scanned April 7 2025.pdf — صفحة PDF 14، سؤال 11"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Vitamins B6, Biotin and pantothenic acid"
+  },
+  {
+   "index": 24,
+   "module": "Metabolism",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Dr El Hoshi",
+   "name_evidence": "DocReader item title as shown: Dr El Hoshi | Fatty acid oxidation (1) & (2)",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "3540",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/3540",
+   "questions_in_file_documented": "3",
+   "unique_counted_questions_documented": "0",
+   "matched_count": 0,
+   "question_ids": [],
+   "extracted_questions": [],
+   "notes": "Fatty acid oxidation (1) & (2)"
+  },
+  {
+   "index": 25,
+   "module": "Metabolism",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Dr ElHoshi Q",
+   "name_evidence": "DocReader item title as shown: Dr ElHoshi Q | Fatty acid oxidation (1) & (2)",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "1472",
+   "quiz_url": "https://doc-reader-guide.com/written-quizzes/1472",
+   "questions_in_file_documented": "2",
+   "unique_counted_questions_documented": "2",
+   "matched_count": 2,
+   "question_ids": [
+    "MET-BIOC-000914",
+    "MET-BIOC-000915"
+   ],
+   "extracted_questions": [
+    {
+     "id": "MET-BIOC-000914",
+     "format": "written",
+     "type_raw": "مقالي — حساب",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "[Calculate] Energy Production of β-Oxidation of palmitic acid.",
+     "options": "لا يوجد — مقالي",
+     "answer": "Palmitic acid (C16) undergoes 7 beta-oxidation cycles, producing 8 acetyl-CoA, 7 FADH2 and 7 NADH. Gross yield = 8×10 + 7×1.5 + 7×2.5 = 108 ATP; minus 2 ATP equivalents for activation = 106 ATP net by modern P/O values.",
+     "explanation": "ثمانية acetyl-CoA تعطي 80 ATP، وسبعة FADH2 تعطي 10.5، وسبعة NADH تعطي 17.5؛ المجموع 108 قبل خصم مكافئي ATP للتفعيل.",
+     "lesson": "Fatty acid oxidation (1) & (2)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3119",
+       "raw": "DocReader — Metabolism Biochemistry — Fatty acid oxidation (1) & (2) https://doc-reader-guide.com/lectures/3119 — BASMAGA Quiz 2026 Written https://doc-reader-guide.com/written-quizzes/1408 صفحة 2"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/written-quizzes/1472",
+       "raw": "ومصدر إضافي مكرر: Dr ElHoshi Q (IMP) Written https://doc-reader-guide.com/written-quizzes/1472 صفحة 1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000915",
+     "format": "written",
+     "type_raw": "مقالي — تعداد",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "[Enumerate] Enzymes of the carnitine shuttle and their locations.",
+     "options": "لا يوجد — مقالي",
+     "answer": "1) Carnitine palmitoyltransferase I (CPT-I): outer mitochondrial membrane. 2) Carnitine-acylcarnitine translocase (CACT): inner mitochondrial membrane. 3) Carnitine palmitoyltransferase II (CPT-II): matrix side of the inner mitochondrial membrane.",
+     "explanation": "CPT-I يكون acylcarnitine خارجًا، وCACT ينقله عبر الغشاء الداخلي، وCPT-II يعيد تكوين acyl-CoA في المصفوفة.",
+     "lesson": "Fatty acid oxidation (1) & (2)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3119",
+       "raw": "DocReader — Metabolism Biochemistry — Fatty acid oxidation (1) & (2) https://doc-reader-guide.com/lectures/3119 — Dr ElHoshi Q (IMP) Written https://doc-reader-guide.com/written-quizzes/1472 صفحة 2 سؤال 2"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Fatty acid oxidation (1) & (2)"
+  },
+  {
+   "index": 26,
+   "module": "Metabolism",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Dr ElHoshi Q",
+   "name_evidence": "DocReader item title as shown: Dr ElHoshi Q | Metabolism of Ketone Bodies",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "3441",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/3441",
+   "questions_in_file_documented": "3",
+   "unique_counted_questions_documented": "3",
+   "matched_count": 3,
+   "question_ids": [
+    "MET-BIOC-000362",
+    "MET-BIOC-000363",
+    "MET-BIOC-000365"
+   ],
+   "extracted_questions": [
+    {
+     "id": "MET-BIOC-000362",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Long chain fatty acids penetrate the inner mitochondrial membrane",
+     "options": "A. Freely؛ B. As acyl-CoA derivative؛ C. As carnitine derivative؛ D. Requiring Na dependent carrier",
+     "answer": "C. As carnitine derivative",
+     "explanation": "الأحماض الدهنية طويلة السلسلة تعبر الغشاء الداخلي على صورة acyl-carnitine بمكوك الكارنيتين (CPT-I/II)",
+     "lesson": "Fatty acid oxidation / Carnitine shuttle (مطابقة DocReader غير مؤكدة)",
+     "image": "الصورة: لا يحتاج",
+     "sources": [
+      {
+       "type": "Past exam",
+       "file": "End of Metabolism 2026.pdf",
+       "raw": "End of Metabolism 2026.pdf — صفحة PDF 2، سؤال 15"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000363",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "The enzymes of β-oxidation are found in",
+     "options": "A. Mitochondria؛ B. Cytosol؛ C. Golgi apparatus؛ D. Nucleus",
+     "answer": "A. Mitochondria",
+     "explanation": "أكسدة بيتا للأحماض الدهنية تحدث في مصفوفة الميتوكوندريا؛ تنبيه: في الصورة علامة على A وسهم أيضًا قرب B في الصفحة التالية، والصحيحة A",
+     "lesson": "Fatty acid oxidation (مطابقة DocReader غير مؤكدة)",
+     "image": "الصورة: لا يحتاج",
+     "sources": [
+      {
+       "type": "Past exam",
+       "file": "End of Metabolism 2026.pdf",
+       "raw": "End of Metabolism 2026.pdf — صفحة PDF 2-3، سؤال 16"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000365",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Carnitine is synthesized from",
+     "options": "A. Lysine and methionine؛ B. Glycine, arginine and methionine؛ C. Aspartate and glutamate؛ D. Proline and hydroxyproline",
+     "answer": "A. Lysine and methionine",
+     "explanation": "الكارنيتين يُبنى من الليسين (هيكلًا) وميثيلات الميثيونين عبر SAM؛ والاختيار B هو مكوّنات الكرياتين",
+     "lesson": "Carnitine synthesis / Amino acid derivatives (مطابقة DocReader غير مؤكدة)",
+     "image": "الصورة: لا يحتاج",
+     "sources": [
+      {
+       "type": "Past exam",
+       "file": "End of Metabolism 2026.pdf",
+       "raw": "End of Metabolism 2026.pdf — صفحة PDF 3، سؤال 18"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Metabolism of Ketone Bodies"
+  },
+  {
+   "index": 27,
+   "module": "Metabolism",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Dr ElHoshi Q",
+   "name_evidence": "DocReader item title as shown: Dr ElHoshi Q | Metabolism of Ketone Bodies",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "1417",
+   "quiz_url": "https://doc-reader-guide.com/written-quizzes/1417",
+   "questions_in_file_documented": "2",
+   "unique_counted_questions_documented": "3",
+   "matched_count": 3,
+   "question_ids": [
+    "MET-BIOC-000043",
+    "MET-BIOC-000914",
+    "MET-BIOC-000915"
+   ],
+   "extracted_questions": [
+    {
+     "id": "MET-BIOC-000043",
+     "format": "written",
+     "type_raw": "مقالي — تعداد أسباب",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "Causes of ketosis?",
+     "options": "لا يوجد — مقالي",
+     "answer": "1) Unbalanced diet (↑ lipid, ↓ carbohydrate). 2) Prolonged fasting or starvation. 3) Severe uncontrolled diabetes mellitus. 4) Prolonged administration of anti-insulin hormones.",
+     "explanation": "كلها ترفع تحلل الدهون وتكوين الكيتونات فوق استهلاكها.",
+     "lesson": "Ketosis (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Written Biochemistry Metabolism.pdf",
+       "raw": "Written Biochemistry Metabolism.pdf — صفحة 4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000914",
+     "format": "written",
+     "type_raw": "مقالي — حساب",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "[Calculate] Energy Production of β-Oxidation of palmitic acid.",
+     "options": "لا يوجد — مقالي",
+     "answer": "Palmitic acid (C16) undergoes 7 beta-oxidation cycles, producing 8 acetyl-CoA, 7 FADH2 and 7 NADH. Gross yield = 8×10 + 7×1.5 + 7×2.5 = 108 ATP; minus 2 ATP equivalents for activation = 106 ATP net by modern P/O values.",
+     "explanation": "ثمانية acetyl-CoA تعطي 80 ATP، وسبعة FADH2 تعطي 10.5، وسبعة NADH تعطي 17.5؛ المجموع 108 قبل خصم مكافئي ATP للتفعيل.",
+     "lesson": "Fatty acid oxidation (1) & (2)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3119",
+       "raw": "DocReader — Metabolism Biochemistry — Fatty acid oxidation (1) & (2) https://doc-reader-guide.com/lectures/3119 — BASMAGA Quiz 2026 Written https://doc-reader-guide.com/written-quizzes/1408 صفحة 2"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/written-quizzes/1472",
+       "raw": "ومصدر إضافي مكرر: Dr ElHoshi Q (IMP) Written https://doc-reader-guide.com/written-quizzes/1472 صفحة 1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "MET-BIOC-000915",
+     "format": "written",
+     "type_raw": "مقالي — تعداد",
+     "module": "metabolism",
+     "subject": "Biochemistry",
+     "q": "[Enumerate] Enzymes of the carnitine shuttle and their locations.",
+     "options": "لا يوجد — مقالي",
+     "answer": "1) Carnitine palmitoyltransferase I (CPT-I): outer mitochondrial membrane. 2) Carnitine-acylcarnitine translocase (CACT): inner mitochondrial membrane. 3) Carnitine palmitoyltransferase II (CPT-II): matrix side of the inner mitochondrial membrane.",
+     "explanation": "CPT-I يكون acylcarnitine خارجًا، وCACT ينقله عبر الغشاء الداخلي، وCPT-II يعيد تكوين acyl-CoA في المصفوفة.",
+     "lesson": "Fatty acid oxidation (1) & (2)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/lectures/3119",
+       "raw": "DocReader — Metabolism Biochemistry — Fatty acid oxidation (1) & (2) https://doc-reader-guide.com/lectures/3119 — Dr ElHoshi Q (IMP) Written https://doc-reader-guide.com/written-quizzes/1472 صفحة 2 سؤال 2"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Metabolism of Ketone Bodies"
+  }
+ ]
+}

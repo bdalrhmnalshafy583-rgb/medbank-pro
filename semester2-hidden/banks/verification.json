@@ -1,0 +1,56 @@
+{
+ "ALL_OK": true,
+ "totals": {
+  "questions": 7100,
+  "written": 3029,
+  "total": 10129
+ },
+ "per_module": {
+  "git": {
+   "questions": 2061,
+   "written": 1045,
+   "total": 3106,
+   "path": "/home/hatch/workspace/projects/medbank-pro/telegram-docreader/platform-upload-4th-semester/07-Production-Hidden/banks/bank-git.json",
+   "bytes": 8798437
+  },
+  "metabolism": {
+   "questions": 1286,
+   "written": 533,
+   "total": 1819,
+   "path": "/home/hatch/workspace/projects/medbank-pro/telegram-docreader/platform-upload-4th-semester/07-Production-Hidden/banks/bank-metabolism.json",
+   "bytes": 4617656
+  },
+  "endocrine": {
+   "questions": 1555,
+   "written": 364,
+   "total": 1919,
+   "path": "/home/hatch/workspace/projects/medbank-pro/telegram-docreader/platform-upload-4th-semester/07-Production-Hidden/banks/bank-endocrine.json",
+   "bytes": 5397960
+  },
+  "reproductive": {
+   "questions": 1964,
+   "written": 823,
+   "total": 2787,
+   "path": "/home/hatch/workspace/projects/medbank-pro/telegram-docreader/platform-upload-4th-semester/07-Production-Hidden/banks/bank-reproductive.json",
+   "bytes": 6684358
+  },
+  "others": {
+   "questions": 234,
+   "written": 264,
+   "total": 498,
+   "path": "/home/hatch/workspace/projects/medbank-pro/telegram-docreader/platform-upload-4th-semester/07-Production-Hidden/banks/bank-others.json",
+   "bytes": 1605504
+  }
+ },
+ "written_model_answer_en_then_explanation_ar_ok": 3029,
+ "mcq_template_ok": 6937,
+ "mcq_template_flags": {
+  "multi_correct": 23,
+  "correct_unmatched": 56,
+  "matching": 19,
+  "no_options": 65
+ },
+ "errors": [],
+ "error_count": 0,
+ "production_changed": false
+}

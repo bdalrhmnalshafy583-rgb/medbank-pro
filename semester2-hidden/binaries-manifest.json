@@ -1,0 +1,185 @@
+{
+  "encoding": "base64-parts",
+  "chunk_raw_bytes": 2000000,
+  "doctor_pdfs": [
+    {
+      "module": "endocrine",
+      "file": "Endocrine Physiology Lecture Notes Dr Nora.pdf",
+      "bytes": 7166697,
+      "sha256": "90c4d41069a83f9493a2dd34248487f2b10242e9e7dd85db50225312f10794b9",
+      "parts": [
+        "semester2-hidden/modules/endocrine/doctors/files/Endocrine Physiology Lecture Notes Dr Nora.pdf.b64.001",
+        "semester2-hidden/modules/endocrine/doctors/files/Endocrine Physiology Lecture Notes Dr Nora.pdf.b64.002",
+        "semester2-hidden/modules/endocrine/doctors/files/Endocrine Physiology Lecture Notes Dr Nora.pdf.b64.003",
+        "semester2-hidden/modules/endocrine/doctors/files/Endocrine Physiology Lecture Notes Dr Nora.pdf.b64.004"
+      ]
+    },
+    {
+      "module": "endocrine",
+      "file": "Halim Endocrine Revision.pdf",
+      "bytes": 4853607,
+      "sha256": "10017e02dd70cad4e23e6a3135c1e8855d804f88301382e2af56ef86e7855ba0",
+      "parts": [
+        "semester2-hidden/modules/endocrine/doctors/files/Halim Endocrine Revision.pdf.b64.001",
+        "semester2-hidden/modules/endocrine/doctors/files/Halim Endocrine Revision.pdf.b64.002",
+        "semester2-hidden/modules/endocrine/doctors/files/Halim Endocrine Revision.pdf.b64.003"
+      ]
+    },
+    {
+      "module": "git",
+      "file": "اسئله د حسين ف اخر محاضره الفارما.pdf",
+      "bytes": 611296,
+      "sha256": "e87fdd8f05750d2542b47d3075eb7c3c437ab7c2c9424dd2575578a4fb6bd260",
+      "parts": [
+        "semester2-hidden/modules/git/doctors/files/اسئله د حسين ف اخر محاضره الفارما.pdf.b64.001"
+      ]
+    },
+    {
+      "module": "git",
+      "file": "حل أسئلة د.محمد هشام_نسخة.pdf",
+      "bytes": 1090038,
+      "sha256": "73af6f8f9c6f932322bc7c3fbe80574fbc7a3e650d621bef8f6b13d6cd701bb6",
+      "parts": [
+        "semester2-hidden/modules/git/doctors/files/حل أسئلة د.محمد هشام_نسخة.pdf.b64.001"
+      ]
+    },
+    {
+      "module": "others",
+      "file": "Answered Patient Safety MCQ Bank 2025.pdf",
+      "bytes": 745809,
+      "sha256": "1d0414420974f0cde4dee16cea356eb57b304b6f3b82647d857f9b82739c995d",
+      "parts": [
+        "semester2-hidden/modules/others/doctors/files/Answered Patient Safety MCQ Bank 2025.pdf.b64.001"
+      ]
+    },
+    {
+      "module": "reproductive",
+      "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+      "bytes": 117892,
+      "sha256": "d54049d93dab24cb6c162d9642e0f98b79d991cb777502928c188cc34df4d519",
+      "parts": [
+        "semester2-hidden/modules/reproductive/doctors/files/Answered Reproductive Microbiology MCQ Bank 2025.pdf.b64.001"
+      ]
+    },
+    {
+      "module": "reproductive",
+      "file": "Reproductive Microbiology MCQ Bank Morshdy 2025.pdf",
+      "bytes": 117050,
+      "sha256": "186e5f7ba5dadca268cf8ce9db8b7c7428ffa0f9f815922c432257939d7cec33",
+      "parts": [
+        "semester2-hidden/modules/reproductive/doctors/files/Reproductive Microbiology MCQ Bank Morshdy 2025.pdf.b64.001"
+      ]
+    }
+  ],
+  "department_explanation_books": [
+    {
+      "module": "GIT",
+      "subject": "Anatomy",
+      "file": "GIT - Anatomy - Department Explanation Book 2026.pdf",
+      "pages": 134,
+      "bytes": 58317708,
+      "sha256": "528abed97b453005998c52afc2bb201676fac32f4a35c1040d7a2498c716b84f",
+      "status": "pending-git-lfs-or-direct-git-push"
+    },
+    {
+      "module": "GIT",
+      "subject": "Histology",
+      "file": "GIT - Histology - Department Explanation Book 2026.pdf",
+      "pages": 79,
+      "bytes": 39141114,
+      "sha256": "b27d59b34138c45d588b75c63592f7c571586fa02b2d22626330a8328f00e1ab",
+      "status": "pending-git-lfs-or-direct-git-push"
+    },
+    {
+      "module": "GIT",
+      "subject": "Microbiology",
+      "file": "GIT - Microbiology - Department Explanation Book.pdf",
+      "pages": 71,
+      "bytes": 13289881,
+      "sha256": "ae583295cac5777cf463488723d50ad5a77856340ea358ead71f679d857a22c8",
+      "status": "pending-git-lfs-or-direct-git-push"
+    },
+    {
+      "module": "GIT",
+      "subject": "Parasitology",
+      "file": "GIT - Parasitology - Department Explanation Book.pdf",
+      "pages": 114,
+      "bytes": 23629900,
+      "sha256": "126ecbf925c0793197c555208ad2d1e90ddc04e30d586a514cc1f5c538462742",
+      "status": "pending-git-lfs-or-direct-git-push"
+    },
+    {
+      "module": "GIT",
+      "subject": "Parasitology",
+      "file": "GIT - Parasitology - Department Explanation Book (Book 2).pdf",
+      "pages": 23,
+      "bytes": 72718126,
+      "sha256": "8352bafc8700c285d2d3cf2f956fa0db91021f5aad678ed923e0c731a379cb57",
+      "status": "pending-git-lfs-or-direct-git-push"
+    },
+    {
+      "module": "GIT",
+      "subject": "Pharmacology",
+      "file": "GIT - Pharmacology - Department Explanation Book.pdf",
+      "pages": 104,
+      "bytes": 20146429,
+      "sha256": "946bf22024c0fd30725a8debff49b90d9d4e877e5d70244cd116496f32445a68",
+      "status": "pending-git-lfs-or-direct-git-push"
+    },
+    {
+      "module": "GIT",
+      "subject": "Physiology",
+      "file": "GIT - Physiology - Department Explanation Book (Book 2).pdf",
+      "pages": 179,
+      "bytes": 97744146,
+      "sha256": "1ca81eec6047e2245a3afd5225956a6ed79efdae83f2c58db1810da74de2bb0e",
+      "status": "pending-git-lfs-or-direct-git-push"
+    },
+    {
+      "module": "Endocrine",
+      "subject": "Anatomy",
+      "file": "Endocrine - Anatomy - Department Explanation Book 2025.pdf",
+      "pages": 18,
+      "bytes": 4550858,
+      "sha256": "6afe957114fc77483f689bd41c13acf7adcc33a5752cd7e5d15c1a570a00efaf",
+      "status": "pending-git-lfs-or-direct-git-push"
+    },
+    {
+      "module": "Endocrine",
+      "subject": "Anatomy",
+      "file": "Endocrine - Anatomy - Department Explanation Book (Old).pdf",
+      "pages": 35,
+      "bytes": 7913734,
+      "sha256": "30439b036d6c6c4b026353820bdbe5acbd6e316c956449fd6fb245330bb17635",
+      "status": "pending-git-lfs-or-direct-git-push"
+    },
+    {
+      "module": "Reproductive",
+      "subject": "Anatomy",
+      "file": "Reproductive - Anatomy - Department Explanation Book 2026.pdf",
+      "pages": 76,
+      "bytes": 61746112,
+      "sha256": "30be1ca4f965bf2d31d09022f0c953ae98b6a5b09806a89cbe8c4f23cfc1d148",
+      "status": "pending-git-lfs-or-direct-git-push"
+    },
+    {
+      "module": "Others",
+      "subject": "Islamic History",
+      "file": "Others - Islamic History - Department Explanation Book.pdf",
+      "pages": 182,
+      "bytes": 61470357,
+      "sha256": "cf401f70cc1dc1e44b6d76754b7c21059d762189215a5171901ed8a9fe05f481",
+      "status": "pending-git-lfs-or-direct-git-push"
+    },
+    {
+      "module": "Others",
+      "subject": "Research Ethics",
+      "file": "Others - Research Ethics - Department Explanation Book 2021.pdf",
+      "pages": 46,
+      "bytes": 29204553,
+      "sha256": "59c1c7294fb9b150b71624635483f8cc9f9614bc5759902a27a21bc36bef5242",
+      "status": "pending-git-lfs-or-direct-git-push"
+    }
+  ],
+  "books_note": "12 books, 489872918 bytes total, several >50MB: regular git/GitHub connector cannot accept; requires Git LFS or direct git push with owner credentials. Hashes recorded for verification."
+}

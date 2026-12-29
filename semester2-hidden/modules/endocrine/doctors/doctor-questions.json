@@ -1,0 +1,3532 @@
+{
+ "schema": 1,
+ "visibility": "hidden",
+ "status": "staging-not-published",
+ "module": "endocrine",
+ "title": "تجميعات دكاترة",
+ "modes": [
+  "practice",
+  "exam",
+  "revision",
+  "flashcard",
+  "lesson",
+  "mastery"
+ ],
+ "items_total": 11,
+ "items_included": 11,
+ "items": [
+  {
+   "index": 3,
+   "module": "Endocrine",
+   "subject": "Physiology",
+   "doctor_name_as_written": "Dr Nora",
+   "name_evidence": "stored filename: Endocrine Physiology Lecture Notes Dr Nora.pdf (source filename Endo_physio______________________.pdf has no name; manifest notes identify Dr Nora)",
+   "source_type": "Telegram file",
+   "status": "included",
+   "stored_file_name": "Endocrine Physiology Lecture Notes Dr Nora.pdf",
+   "stored_path": "files/4th Semester/Endocrine/Endocrine Physiology Lecture Notes Dr Nora.pdf",
+   "source_file_name_telegram": "Endo_physio______________________.pdf",
+   "telegram_url": "",
+   "quiz_id": "",
+   "quiz_url": "",
+   "questions_in_file_documented": "0",
+   "unique_counted_questions_documented": "0",
+   "matched_count": 0,
+   "question_ids": [],
+   "extracted_questions": [],
+   "notes": "anterior pituitary, GH/IGF, ADH abnormalities per manifest notes; not a question collection"
+  },
+  {
+   "index": 4,
+   "module": "Endocrine",
+   "subject": "Mixed/General (question-extraction-manifest.csv); content title: Halimycin IN Endocrine Pharmacology 2023",
+   "doctor_name_as_written": "Halim",
+   "name_evidence": "stored filename: Halim Endocrine Revision.pdf (person/brand name only, no Dr title in filename)",
+   "source_type": "Telegram file",
+   "status": "included",
+   "stored_file_name": "Halim Endocrine Revision.pdf",
+   "stored_path": "files/4th Semester/Endocrine/Halim Endocrine Revision.pdf",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "",
+   "quiz_url": "",
+   "questions_in_file_documented": "",
+   "unique_counted_questions_documented": "0",
+   "matched_count": 0,
+   "question_ids": [],
+   "extracted_questions": [],
+   "notes": "revision/explanation notes (extracted text starts: Halimycin IN Endocrine Pharmacology 2023 - Corticosteroids); extracted question count not documented in subject files"
+  },
+  {
+   "index": 28,
+   "module": "Endocrine",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Dr.Amal",
+   "name_evidence": "DocReader item title as shown: Dr.Amal | Signal Transduction",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "3210",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/3210",
+   "questions_in_file_documented": "24",
+   "unique_counted_questions_documented": "24",
+   "matched_count": 24,
+   "question_ids": [
+    "END-BIOC-000008",
+    "END-BIOC-000010",
+    "END-BIOC-000295",
+    "END-BIOC-000296",
+    "END-BIOC-000297",
+    "END-BIOC-000298",
+    "END-BIOC-000299",
+    "END-BIOC-000300",
+    "END-BIOC-000301",
+    "END-BIOC-000302",
+    "END-BIOC-000303",
+    "END-BIOC-000304",
+    "END-BIOC-000305",
+    "END-BIOC-000306",
+    "END-BIOC-000307",
+    "END-BIOC-000308",
+    "END-BIOC-000309",
+    "END-BIOC-000310",
+    "END-BIOC-000311",
+    "END-BIOC-000312",
+    "END-BIOC-000313",
+    "END-BIOC-000314",
+    "END-BIOC-000315",
+    "END-BIOC-000316"
+   ],
+   "extracted_questions": [
+    {
+     "id": "END-BIOC-000008",
+     "format": "mcq",
+     "type_raw": "MCQ — Biochemistry",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Steroid hormones usually produce:",
+     "options": "A) Rapid effects | B) Short-lived effects | C) Gene-mediated slow effects | D) No cellular response",
+     "answer": "C) Gene-mediated slow effects",
+     "explanation": "الهرمونات الستيرويدية ترتبط بمستقبلات داخل الخلية تنظّم نسخ الجينات، فتأثيرها بطيء الظهور وطويل الأمد.",
+     "lesson": "Hormone classification and mechanism of action (Group I) (مطابقة عنوان DocReader غير مؤكدة)",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Past exam",
+       "file": "End of Endocrine 2026.pdf",
+       "raw": "End of Endocrine 2026.pdf — صفحة PDF 2، سؤال 8، سنة 2026"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000010",
+     "format": "mcq",
+     "type_raw": "MCQ — Biochemistry",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "The coupling domain of a receptor is responsible for:",
+     "options": "A) Hormone recognition | B) Signal generation | C) Hormone transport | D) Hormone synthesis",
+     "answer": "B) Signal generation",
+     "explanation": "نطاق التعرّف (recognition domain) يرتبط بالهرمون، بينما نطاق الاقتران (coupling domain) ينقل الإشارة ويولّد الرسول الثاني داخل الخلية.",
+     "lesson": "Hormone receptors — domains and signal transduction (مطابقة عنوان DocReader غير مؤكدة)",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Past exam",
+       "file": "End of Endocrine 2026.pdf",
+       "raw": "End of Endocrine 2026.pdf — صفحة PDF 3، سؤال 10، سنة 2026"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000295",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Endocrine signaling differs from paracrine signaling because it:",
+     "options": "A. Acts on the same cell\nB. Acts over long distances\nC. Requires cell contact\nD. Uses neurotransmitters",
+     "answer": "B. Acts over long distances",
+     "explanation": "الإشارة الصماوية تنتقل الهرمونات فيها بالدم إلى خلايا مستهدفة بعيدة، بينما نظيرة الإفراز paracrine تعمل على خلايا مجاورة، والذاتية autocrine على الخلية نفسها.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000296",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Autocrine signaling is characterized by:",
+     "options": "A. Action on neighboring cells\nB. Action through blood circulation\nC. Hormone binding to its own cell receptor\nD. Neurotransmitter release",
+     "answer": "C. Hormone binding to its own cell receptor",
+     "explanation": "في الإشارة الذاتية تفرز الخلية مادة ترتبط بمستقبلات على سطحها هي فتنظم نشاطها، كعوامل النمو في بعض الخلايا المناعية والسرطانية.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000297",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Thyroid hormones are derived from:",
+     "options": "A. Cholesterol\nB. Tyrosine\nC. Tryptophan\nD. Fatty acids",
+     "answer": "B. Tyrosine",
+     "explanation": "هرمونا الدرقية T4 وT3 مشتقان من يودنة بقايا التيروزين في الثيروجلوبيولين واقترانها، لا من الكوليسترول كالستيرويدات.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 3"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000298",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Melatonin is synthesized from:",
+     "options": "A. Tyrosine\nB. Cholesterol\nC. Tryptophan\nD. Glycine",
+     "answer": "C. Tryptophan",
+     "explanation": "يُصنع الميلاتونين في الغدة الصنوبرية من التربتوفان عبر السيروتونين ثم N-acetylserotonin.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000299",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Which hormone class requires a carrier protein in blood?",
+     "options": "A. Peptide hormones\nB. Catecholamines\nC. Steroid hormones\nD. Glycoproteins",
+     "answer": "C. Steroid hormones",
+     "explanation": "الستيرويدات كارهة للماء فتسري مرتبطة ببروتينات ناقلة كالألبومين والجلوبيولينات النوعية فيطول عمر نصفها، بينما الببتيدات والكاتيكولامينات ذوابة في الماء غالبًا.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000300",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "TSH, LH, and FSH are classified as:",
+     "options": "A. Steroid hormones\nB. Amino acid derivatives\nC. Glycoprotein hormones\nD. Lipid mediators",
+     "answer": "C. Glycoprotein hormones",
+     "explanation": "TSH وLH وFSH ‏(وhCG) بروتينات سكرية ثنائية الوحدتين α مشتركة وβ نوعية، وترتبط بمستقبلات غشائية مقترنة ببروتين G.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000301",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Lipid-soluble hormones include:",
+     "options": "A. Peptide hormones only\nB. Steroid and thyroid hormones\nC. Catecholamines only\nD. Insulin and glucagon",
+     "answer": "B. Steroid and thyroid hormones",
+     "explanation": "الستيرويدات وهرمونا الدرقية ‏(ومعهما الكالسيتريول) دهنية الذوبان وتعبر الغشاء لمستقبلات داخل الخلية، وهي هرمونات Group I.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000302",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Group I hormones bind to:",
+     "options": "A. Cell surface receptors\nB. Ion channels\nC. Intracellular receptors\nD. G-proteins",
+     "answer": "C. Intracellular receptors",
+     "explanation": "هرمونات Group I دهنية الذوبان فتعبر غشاء الخلية وترتبط بمستقبلات سيتوبلازمية أو نووية تنظم نسخ الجينات.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 8"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000303",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Hormone response elements (HREs) are located in:",
+     "options": "A. Cytoplasm\nB. Plasma membrane\nC. DNA\nD. Ribosomes",
+     "answer": "C. DNA",
+     "explanation": "عناصر الاستجابة الهرمونية تسلسلات DNA نوعية في مناطق محفزات الجينات المستهدفة يرتبط بها مركب الهرمون–المستقبل المنشط.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 9"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000304",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Group I hormones primarily affect:",
+     "options": "A. Enzyme phosphorylation\nB. Gene transcription\nC. Ion channel opening\nD. Membrane potential",
+     "answer": "B. Gene transcription",
+     "explanation": "تعمل هرمونات Group I عبر مستقبلات داخل الخلية تنظم نسخ جينات نوعية، فتكون آثارها أبطأ بدءًا وأطول بقاء من آثار الرسل الثانية.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000305",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Group II hormones act mainly through:",
+     "options": "A. Nuclear receptors\nB. DNA binding\nC. Second messengers\nD. Carrier proteins",
+     "answer": "C. Second messengers",
+     "explanation": "هرمونات Group II ذوابة في الماء وترتبط بمستقبلات غشائية تولّد رسلًا ثانية كـcAMP وcGMP وIP3/DAG وCa2+ أو تنشط كينازات كمسار الإنسولين.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 11"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000306",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Hormone receptors are best described as:",
+     "options": "A. Lipids\nB. Enzymes only\nC. Specific proteins\nD. Ions",
+     "answer": "C. Specific proteins",
+     "explanation": "المستقبلات الهرمونية بروتينات نوعية عالية الألفة ترتبط بالهرمون وتحوّل ارتباطه إلى إشارة داخل الخلية، وبعضها له نشاط إنزيمي ككيناز التيروزين في مستقبل الإنسولين.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 12"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000307",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Which of the following is a second messenger?",
+     "options": "A. Hormone\nB. Receptor\nC. cAMP\nD. DNA",
+     "answer": "C. cAMP",
+     "explanation": "cAMP رسول ثانٍ داخل الخلية يتكون من ATP بفعل adenylyl cyclase وينشط PKA؛ الهرمون رسول أول والمستقبل بروتين مستقبِل.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 14"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000308",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "cAMP is synthesized from ATP by:",
+     "options": "A. Phospholipase C\nB. Protein kinase A\nC. Adenylate cyclase\nD. Phosphodiesterase",
+     "answer": "C. Adenylate cyclase",
+     "explanation": "ينشط Gs إنزيم adenylyl cyclase فيحوّل ATP إلى cAMP، وينشط cAMP إنزيم PKA، ويحلل phosphodiesterase الـcAMP إلى 5'-AMP.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 15"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000309",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Cholera toxin causes disease by:",
+     "options": "A. Inhibiting adenylate cyclase\nB. Enhancing phosphodiesterase\nC. Preventing GTP hydrolysis\nD. Blocking calcium channels",
+     "answer": "C. Preventing GTP hydrolysis",
+     "explanation": "يعدّل سم الكوليرا الوحدة αs بـADP-ribosylation فيعطل نشاطها GTPase فيبقى Gs وadenylyl cyclase منشطين ويرتفع cAMP مسببًا إفرازًا معويًا غزيرًا.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 16"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000310",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "G-proteins are called so because they bind:",
+     "options": "A. ATP\nB. cAMP\nC. GDP and GTP\nD. Calcium",
+     "answer": "C. GDP and GTP",
+     "explanation": "سميت بروتينات G لارتباط وحدتها α بنوكليوتيدات الجوانين: GDP في الخمول وGTP في التنشيط.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 17"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000311",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "G-proteins consist of how many subunits?",
+     "options": "A. One\nB. Two\nC. Three\nD. Four",
+     "answer": "C. Three",
+     "explanation": "بروتين G غير المتجانس ثلاثي الوحدات α وβ وγ، وتنفصل α الحاملة لـGTP عند التنشيط عن مركب βγ.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 18"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000312",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "The active G-protein α-subunit binds:",
+     "options": "A. GDP\nB. ATP\nC. GTP\nD. cAMP",
+     "answer": "C. GTP",
+     "explanation": "يبدّل المستقبل المنشط GDP المرتبط بالوحدة α بـGTP فتنشط وتنفصل عن βγ وتؤثر في مؤثراتها حتى يتحلل GTP إلى GDP.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 19"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000313",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Persistent activation of Gs protein leads to:",
+     "options": "A. Reduced cAMP\nB. Severe watery diarrhea\nC. Hypoglycemia\nD. Muscle paralysis",
+     "answer": "B. Severe watery diarrhea",
+     "explanation": "التنشيط المستمر لـGs كما في سم الكوليرا يرفع cAMP في خلايا الأمعاء فيفتح قنوات CFTR ويفرز Cl− والماء مسببًا إسهالًا مائيًا شديدًا.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 20"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000314",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Phospholipase C acts on:",
+     "options": "A. ATP\nB. cAMP\nC. PIP2\nD. DNA",
+     "answer": "C. PIP2",
+     "explanation": "يشق phospholipase C مركب phosphatidylinositol 4,5-bisphosphate ‏(PIP2) في الغشاء إلى IP3 وDAG.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 21"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000315",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "IP3 increases intracellular levels of:",
+     "options": "A. Sodium\nB. Potassium\nC. Calcium\nD. Magnesium",
+     "answer": "C. Calcium",
+     "explanation": "يرتبط IP3 بقنواته في الشبكة الإندوبلازمية فيحرر Ca2+ إلى السيتوبلازم فينشط الكالموديولين وPKC وبروتينات مستهدفة أخرى.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 22"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000316",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Diacylglycerol (DAG) as a second messenger activates which one of the following enzymes?",
+     "options": "A. Protein kinase A\nB. Protein kinase C\nC. Adenylate cyclase\nD. Phosphodiesterase",
+     "answer": "B. Protein kinase C",
+     "explanation": "ينشط DAG مع Ca2+ إنزيم protein kinase C الذي يفسفر بروتينات مستهدفة؛ أما PKA فينشطه cAMP.",
+     "lesson": "Signal Transduction (محاضرة Biochemistry 3175)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3210",
+       "raw": "DocReader Dr.Amal MCQ (IMP) | Signal Transduction https://doc-reader-guide.com/mcq-quizzes/3210 — سؤال 23"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Signal Transduction"
+  },
+  {
+   "index": 29,
+   "module": "Endocrine",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Dr Aml Q",
+   "name_evidence": "DocReader item title as shown: Dr Aml Q | Chemistry and synthesis of thyroid and steroid hormones",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "725",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/725",
+   "questions_in_file_documented": "20",
+   "unique_counted_questions_documented": "20",
+   "matched_count": 20,
+   "question_ids": [
+    "END-BIOC-000017",
+    "END-BIOC-000036",
+    "END-BIOC-000111",
+    "END-BIOC-000112",
+    "END-BIOC-000113",
+    "END-BIOC-000114",
+    "END-BIOC-000115",
+    "END-BIOC-000116",
+    "END-BIOC-000118",
+    "END-BIOC-000119",
+    "END-BIOC-000120",
+    "END-BIOC-000121",
+    "END-BIOC-000122",
+    "END-BIOC-000123",
+    "END-BIOC-000124",
+    "END-BIOC-000126",
+    "END-BIOC-000127",
+    "END-BIOC-000128",
+    "END-BIOC-000129",
+    "END-BIOC-000130"
+   ],
+   "extracted_questions": [
+    {
+     "id": "END-BIOC-000017",
+     "format": "mcq",
+     "type_raw": "MCQ — Biochemistry",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "A common intermediate in the synthesis of all the steroid hormones is",
+     "options": "A) Pregnenolone | B) 17-Hydroxypregnenolone | C) Corticosterone | D) Hydroxy Progesterone",
+     "answer": "A) Pregnenolone",
+     "explanation": "قطع السلسلة الجانبية للكوليسترول بإنزيم CYP11A1 يعطي Pregnenolone، وهو السلف المشترك لكل الهرمونات الستيرويدية.",
+     "lesson": "Steroid hormones — synthesis from cholesterol (مطابقة عنوان DocReader غير مؤكدة)",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Past exam",
+       "file": "End Endocrine May 2025.pdf",
+       "raw": "End Endocrine May 2025.pdf — صفحة PDF 2، سؤال 9، سنة 2025"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000036",
+     "format": "mcq",
+     "type_raw": "MCQ — Biochemistry",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "An enzyme required for the synthesis of thyroid hormones is",
+     "options": "A) Iodinase | B) Deiodinase | C) Thyroperoxidase | D) Thyroxine synthetase",
+     "answer": "C) Thyroperoxidase",
+     "explanation": "إنزيم Thyroperoxidase يؤكسد اليوديد ويربط اليود ببقايا التيروزين في الثيروجلوبيولين (organification) ويحفّز اقتران MIT/DIT لتكوين T3/T4.",
+     "lesson": "Thyroid hormones — synthesis (مطابقة عنوان DocReader غير مؤكدة)",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Past exam",
+       "file": "End Endocrine May 2025.pdf",
+       "raw": "End Endocrine May 2025.pdf — صفحة PDF 2، سؤال 7، سنة 2025"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000111",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "An amino acid used for the synthesis of thyroid hormone is",
+     "options": "A. Tyrosine | B. Tryptophan | C. Histidine | D. Proline",
+     "answer": "A. Tyrosine",
+     "explanation": "تُيوَّد بقايا التيروزين في الثيروجلوبيولين إلى MIT/DIT ثم تقترن لتكوين T3 وT4.",
+     "lesson": "Thyroid hormones — synthesis",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/726",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/726 — سؤال 13"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000112",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Thyroperoxidase iodinates",
+     "options": "A. Free tyrosine in thyroid gland | B. Tyrosine residues of thyroglobulin | C. Tyrosine residues of thyroxine binding globulin | D. Tyrosine residues of thyroxine binding prealbumin",
+     "answer": "B. Tyrosine residues of thyroglobulin",
+     "explanation": "اليودنة (organification) تحدث على بقايا التيروزين داخل جزيء الثيروجلوبيولين في غروي الجريب، لا على تيروزين حر ولا على بروتينات النقل في الدم.",
+     "lesson": "Thyroid hormones — synthesis (iodination)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/726",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/726 — سؤال 15"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000113",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "In thyroxine, tyrosine residues are iodinated at positions:",
+     "options": "A. 1 and 3 | B. 2 and 4 | C. 3 and 5 | D. 4 and 6",
+     "answer": "C. 3 and 5",
+     "explanation": "يودنة الحلقة الداخلية عند 3 و5 تعطي DIT، واقتران جزيئَي DIT يعطي T4 (3,5,3′,5′)؛ أما T3 فيفقد يود 5′.",
+     "lesson": "Thyroid hormones — synthesis (iodination positions)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/726",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/726 — سؤال 16"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000114",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Thyroid gland takes up circulating iodide",
+     "options": "A. By simple diffusion | B. By facilitated diffusion | C. By active uptake | D. In exchange for chloride",
+     "answer": "C. By active uptake",
+     "explanation": "ناقل الصوديوم/اليوديد (NIS) في الغشاء القاعدي للخلية الجريبية يركّز اليوديد ضد تدرجه بنقل نشط ثانوي مقترن بالصوديوم.",
+     "lesson": "Thyroid hormones — iodide trapping",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/726",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/726 — سؤال 17"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000115",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Thyroid hormones are present in blood",
+     "options": "A. In free form | B. In association with thyroxine binding globulin (TBG) | C. In association with thyroxine binding prealbumin (TBPA) | D. Mainly in association with TBG, partly in free form and sometimes in association with TBPA also",
+     "answer": "D. Mainly in association with TBG, partly in free form and sometimes in association with TBPA also",
+     "explanation": "أكثر من 99% من T4/T3 مرتبط ببروتينات النقل (TBG أساسًا ثم transthyretin/TBPA والألبومين)، والجزء الحر الضئيل هو الفعال بيولوجيًا.",
+     "lesson": "Thyroid hormones — transport in blood",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/726",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/726 — سؤال 18"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000116",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "When thyroxine binding globulin and thyroxine binding pre-albumin are saturated with thyroxine, the excess hormone is transported by",
+     "options": "A. Albumin | B. Gamma globulins | C. Transcortin | D. None of these",
+     "answer": "A. Albumin",
+     "explanation": "الألبومين ناقل احتياطي عالي السعة منخفض الألفة يحمل الفائض بعد تشبع TBG وtransthyretin؛ الترانسكورتين ناقل الكورتيزول.",
+     "lesson": "Thyroid hormones — transport in blood",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/726",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/726 — سؤال 19"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000118",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "The most powerful thyroid hormone is",
+     "options": "A. Reverse T3 | B. DIT | C. T3 | D. T4",
+     "answer": "C. T3",
+     "explanation": "T3 أعلى ألفة للمستقبل النووي وأقوى فاعلية من T4 بنحو 3–5 مرات، وreverse T3 غير فعال تقريبًا، وDIT مجرد طليعة.",
+     "lesson": "Thyroid hormones — potency",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/726",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/726 — سؤال 22"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000119",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "The most abundant thyroid hormone in blood is",
+     "options": "A. Free T3 | B. T3 bound to TBG | C. Free T4 | D. T4 bound to TBG",
+     "answer": "D. T4 bound to TBG",
+     "explanation": "T4 هو الشكل الرئيسي المفرز والأكثر تركيزًا في الدم، ومعظمه مرتبط بـTBG؛ الأجزاء الحرة ضئيلة جدًا.",
+     "lesson": "Thyroid hormones — transport in blood",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/726",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/726 — سؤال 23"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000120",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Zona glomerulosa of adrenal cortex synthesises",
+     "options": "A. Glucocorticoids | B. Mineralocorticoids | C. Androgens | D. Estrogen and progesterone",
+     "answer": "B. Mineralocorticoids",
+     "explanation": "المنطقة الكبيبية تفرز الألدوستيرون (مينيرالوكورتيكويد)؛ الحزمية تفرز الكورتيزول والشبكية الأندروجينات الكظرية.",
+     "lesson": "Adrenal cortex — zones and hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/726",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/726 — سؤال 24"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000121",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Cortisol is an example of:",
+     "options": "A. Glucocorticoid | B. Mineralocorticoid | C. Androgen | D. Estrogen",
+     "answer": "A. Glucocorticoid",
+     "explanation": "الكورتيزول الجلوكوكورتيكويد الرئيسي من zona fasciculata، منظم لاستقلاب الجلوكوز والاستجابة للضغط.",
+     "lesson": "Adrenal cortex — glucocorticoids",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/726",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/726 — سؤال 25"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000122",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "The major mineralcorticoid is",
+     "options": "A. Hydrocortisone | B. Aldosterone | C. Aldactone A | D. Androstenedione",
+     "answer": "B. Aldosterone",
+     "explanation": "الألدوستيرون أقوى مينيرالوكورتيكويد طبيعي؛ الهيدروكورتيزون جلوكوكورتيكويد، وAldactone (spironolactone) مضاد دوائي للألدوستيرون لا هرمون.",
+     "lesson": "Adrenal cortex — mineralocorticoids",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/726",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/726 — سؤال 26"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000123",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Steroid hormones are synthesised in all of the following except",
+     "options": "A. Testes | B. Ovaries | C. Adrenal medulla | D. Adrenal cortex",
+     "answer": "C. Adrenal medulla",
+     "explanation": "نخاع الكظر يفرز الكاتيكولامينات من التيروزين لا الستيرويدات؛ القشرة والخصية والمبيض (والمشيمة) تصنع الستيرويدات من الكوليسترول.",
+     "lesson": "Steroid hormones — sites of synthesis",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/726",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/726 — سؤال 27"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000124",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Steroid hormones are synthesised from",
+     "options": "A. Cholesterol | B. 7-Dehydrocholesterol | C. Calcitriol | D. 7-Hydroxycholesterol",
+     "answer": "A. Cholesterol",
+     "explanation": "كل الهرمونات الستيرويدية تُشتق من الكوليسترول (C27) عبر pregnenolone؛ 7-dehydrocholesterol طليعة فيتامين D في الجلد.",
+     "lesson": "Steroid hormones — synthesis from cholesterol",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/726",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/726 — سؤال 28"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000126",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "An androgen which is more powerful than testosterone is",
+     "options": "A. Androstenedione | B. Dihydrotestosterone | C. Androsterone | D. Epiandrosterone",
+     "answer": "B. Dihydrotestosterone",
+     "explanation": "DHT يتحول من التستوستيرون بإنزيم 5α-reductase في الأنسجة المستهدفة وأقوى منه أندروجينيًا؛ الأندروستينيديون أندروجين ضعيف طليعي.",
+     "lesson": "Androgens — dihydrotestosterone",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/726",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/726 — سؤال 31"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000127",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Mineralocorticoids increase the tubular reabsorption of",
+     "options": "A. Sodium and calcium | B. Sodium and potassium | C. Sodium and chloride | D. Potassium and chloride",
+     "answer": "C. Sodium and chloride",
+     "explanation": "الألدوستيرون يزيد إعادة امتصاص الصوديوم (والماء والكلوريد تبعًا) في النبيب البعيد والقناة الجامعة، مقابل إفراز البوتاسيوم والهيدروجين لا إعادة امتصاصهما.",
+     "lesson": "Mineralocorticoids — renal actions",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/726",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/726 — سؤال 32"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000128",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Mineralocorticoids increase the tubular secretion of",
+     "options": "A. Sodium | B. Potassium | C. Chloride | D. Bicarbonate",
+     "answer": "B. Potassium",
+     "explanation": "زيادة إعادة امتصاص الصوديوم تولّد جهدًا سالبًا في لمعة النبيب يدفع إفراز البوتاسيوم (وH+)، لذا فرط الألدوستيرون يسبب نقص بوتاسيوم وقلاء استقلابيًا.",
+     "lesson": "Mineralocorticoids — renal actions",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/726",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/726 — سؤال 33"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000129",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Which of the following is a mitochondrial enzyme that mediates the conversion of cholesterol to pregnenolone?",
+     "options": "A. P450P10 | B. P450scc | C. P450MWC | D. P450ACC",
+     "answer": "B. P450scc",
+     "explanation": "إنزيم شق السلسلة الجانبية P450scc (CYP11A1) في الغشاء الداخلي للميتوكوندريا يحول الكوليسترول إلى pregnenolone، أول خطوة ومحددة للمعدل في تخليق الستيرويدات.",
+     "lesson": "Steroid hormones — synthesis (P450scc)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/726",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/726 — سؤال 34"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000130",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Which steroid metabolite has the most carbon atoms and thus acts as an obligatory precursor to the others?",
+     "options": "A. Progestins | B. Androgens | C. Estrogens | D. All have the same number of carbon atoms",
+     "answer": "A. Progestins",
+     "explanation": "البروجستينات C21، والأندروجينات C19، والإستروجينات C18؛ لذا البروجستينات (pregnenolone/progesterone) السلف الإلزامي الذي تُشتق منه البقية بفقد كربونات.",
+     "lesson": "Steroid hormones — carbon numbers and precursors",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/726",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/726 — سؤال 35"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Chemistry and synthesis of thyroid and steroid hormones"
+  },
+  {
+   "index": 30,
+   "module": "Endocrine",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Dr Elhoshi Q",
+   "name_evidence": "DocReader item title as shown: Dr Elhoshi Q | Chemistry and synthesis of thyroid and steroid hormones",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "3376",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/3376",
+   "questions_in_file_documented": "16",
+   "unique_counted_questions_documented": "16",
+   "matched_count": 16,
+   "question_ids": [
+    "END-BIOC-000009",
+    "END-BIOC-000143",
+    "END-BIOC-000191",
+    "END-BIOC-000192",
+    "END-BIOC-000193",
+    "END-BIOC-000194",
+    "END-BIOC-000195",
+    "END-BIOC-000196",
+    "END-BIOC-000197",
+    "END-BIOC-000198",
+    "END-BIOC-000199",
+    "END-BIOC-000200",
+    "END-BIOC-000201",
+    "END-BIOC-000202",
+    "END-BIOC-000203",
+    "END-BIOC-000204"
+   ],
+   "extracted_questions": [
+    {
+     "id": "END-BIOC-000009",
+     "format": "mcq",
+     "type_raw": "MCQ — Biochemistry",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Group II hormones commonly activate which enzyme to produce cAMP?",
+     "options": "A) Protein kinase A | B) Adenylate cyclase | C) Phosphodiesterase | D) DNA polymerase",
+     "answer": "B) Adenylate cyclase",
+     "explanation": "Adenylate cyclase يحوّل ATP إلى cAMP (الرسول الثاني)، وcAMP بدوره يفعّل Protein kinase A؛ أما Phosphodiesterase فيكسّر cAMP.",
+     "lesson": "Hormone mechanism of action (Group II) — cAMP second messenger (مطابقة عنوان DocReader غير مؤكدة)",
+     "image": "لا يحتاج",
+     "sources": [
+      {
+       "type": "Past exam",
+       "file": "End of Endocrine 2026.pdf",
+       "raw": "End of Endocrine 2026.pdf — صفحة PDF 3، سؤال 9، سنة 2026"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000143",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Where are the receptors for Group II hormones typically located?",
+     "options": "A. Cytoplasm\nB. Nucleus\nC. Plasma membrane\nD. Mitochondria",
+     "answer": "C — Plasma membrane.",
+     "explanation": "هرمونات Group II ذوابة في الماء غالبًا فلا تعبر الغشاء، وترتبط بمستقبلات سطحية تولّد رسلًا ثانية؛ تقارب مع سؤالَي 1 و9.",
+     "lesson": "Signal Transduction (محاضرة 3175) — Group II receptors",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/528",
+       "raw": "DocReader AI Quiz https://doc-reader-guide.com/mcq-quizzes/528 (محاضرة https://doc-reader-guide.com/lectures/3175) — سؤال 2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000191",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Cyclic AMP acts as the second messenger for:",
+     "options": "A. TSH\nB. ACTH\nC. PTH\nD. All of these",
+     "answer": "D — All of these.",
+     "explanation": "مستقبلات TSH وACTH ‏(MC2R) وPTH1R مقترنة أساسًا بـGs فتنشط adenylyl cyclase وترفع cAMP المنشط لـPKA؛ تقارب مع سؤال 153 ‏(PTH) وPhysiology سؤالَي 3 و131.",
+     "lesson": "Chemistry and synthesis of thyroid and steroid hormones (محاضرة Biochemistry 3176) — second messengers — cAMP (وُزع هنا لموضوعه الكيميائي الحيوي)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3376",
+       "raw": "DocReader Dr Elhoshi Q https://doc-reader-guide.com/mcq-quizzes/3376 (داخل محاضرة https://doc-reader-guide.com/lectures/3176) — سؤال 1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000192",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Cyclic AMP acts as the second messenger for all of the following except:",
+     "options": "A. Oxytocin\nB. TSH\nC. ACTH\nD. PTH",
+     "answer": "A — Oxytocin.",
+     "explanation": "مستقبل الأوكسيتوسين مقترن بـGq فينشط phospholipase C وينتج IP3 وDAG ويرفع Ca2+ داخل الخلية، بينما TSH وACTH وPTH تعمل أساسًا بـGs/cAMP.",
+     "lesson": "Chemistry and synthesis of thyroid and steroid hormones (محاضرة Biochemistry 3176) — second messengers — cAMP vs IP3",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3376",
+       "raw": "DocReader Dr Elhoshi Q https://doc-reader-guide.com/mcq-quizzes/3376 (داخل محاضرة https://doc-reader-guide.com/lectures/3176) — سؤال 2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000193",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Cyclic GMP acts as the second messenger for:",
+     "options": "A. Epinephrine\nB. Atrial natriuretic factor\nC. Insulin\nD. Cortisol",
+     "answer": "B — Atrial natriuretic factor.",
+     "explanation": "مستقبل ANP ‏(NPR-A) إنزيم guanylyl cyclase غشائي يحول GTP إلى cGMP المنشط لـPKG؛ الأدرينالين عبر مستقبلات أدرينالية cAMP أو IP3 بحسب النوع، والإنسولين مستقبل تيروزين كيناز، والكورتيزول مستقبل داخل خلوي؛ تقارب مع Physiology سؤالَي 96 و119.",
+     "lesson": "Chemistry and synthesis of thyroid and steroid hormones (محاضرة Biochemistry 3176) — second messengers — cGMP",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3376",
+       "raw": "DocReader Dr Elhoshi Q https://doc-reader-guide.com/mcq-quizzes/3376 (داخل محاضرة https://doc-reader-guide.com/lectures/3176) — سؤال 3"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000194",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Some hormones produce their intracellular effects by activating:",
+     "options": "A. Adenylate cyclase\nB. Guanylate cyclase\nC. Phospholipase C\nD. Tyrosine hydroxylase",
+     "answer": "لا إجابة وحيدة — معلّم معيبًا. (A وB وC كلها صحيحة.)",
+     "explanation": "هرمونات Gs تنشط adenylyl cyclase ‏(cAMP)، وANP ينشط guanylyl cyclase ‏(cGMP)، وهرمونات Gq تنشط phospholipase C ‏(IP3/DAG)؛ أما tyrosine hydroxylase فهو إنزيم تخليق الكاتيكولامينات لا مؤثر إشاري هرموني عام، فالسؤال بلا مستثنى/تحديد لا يصلح بصيغته.",
+     "lesson": "Chemistry and synthesis of thyroid and steroid hormones (محاضرة Biochemistry 3176) — hormone effector enzymes",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3376",
+       "raw": "DocReader Dr Elhoshi Q https://doc-reader-guide.com/mcq-quizzes/3376 (داخل محاضرة https://doc-reader-guide.com/lectures/3176) — سؤال 4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000195",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Inositol triphosphate (IP3) is the second messenger for:",
+     "options": "A. Gastrin\nB. Cholecystokinin\nC. Oxytocin\nD. All of these",
+     "answer": "D — All of these.",
+     "explanation": "مستقبلات الجاسترين ‏(CCK-B) والكوليسيستوكينين والأوكسيتوسين مقترنة بـGq فتنشط phospholipase C الذي يشق PIP2 إلى IP3 المحرر لـCa2+ وDAG المنشط لـPKC؛ تقارب مع سؤال 147 وPhysiology سؤال 131.",
+     "lesson": "Chemistry and synthesis of thyroid and steroid hormones (محاضرة Biochemistry 3176) — second messengers — IP3",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3376",
+       "raw": "DocReader Dr Elhoshi Q https://doc-reader-guide.com/mcq-quizzes/3376 (داخل محاضرة https://doc-reader-guide.com/lectures/3176) — سؤال 5 DocReader Dr Aml Q https://doc-reader-guide.com/mcq-quizzes/725 الأسئلة 13–20 (اكتمل العنصر)، وBASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3253 كاملًا 1–12، وDr Elhoshi Q https://doc-reader-guide.com/mcq-quizzes/3376 الأسئلة 1–5 من 16 (داخل محاضرة Chemistry and biosynthesis of hormones https://doc-reader-guide.com/lectures/3176، عنوان صفحتها الفعلي Chemistry and synthesis of thyroid and steroid hormones). لا صورة، ولا ملف/Telegram. جديد هنا: 190–195 (3253 سؤال 3، و3376 الأسئلة 1–5). تكرارات حرفية/شبه حرفية موثقة دون إعادة كتابة — Dr Aml Q 725: سؤال 13 (steroid synthesis except adrenal medulla) = سؤال 123"
+      },
+      {
+       "type": "Other",
+       "file": "سؤال 14 (from cholesterol) = سؤال 124",
+       "raw": "سؤال 14 (from cholesterol) = سؤال 124"
+      },
+      {
+       "type": "Other",
+       "file": "سؤال 15 (common intermediate pregnenolone) = سؤال 17",
+       "raw": "سؤال 15 (common intermediate pregnenolone) = سؤال 17"
+      },
+      {
+       "type": "Other",
+       "file": "سؤال 16 (DHT) = سؤال 126",
+       "raw": "سؤال 16 (DHT) = سؤال 126"
+      },
+      {
+       "type": "Other",
+       "file": "سؤال 17 (mineralocorticoid Na/Cl reabsorption) = سؤال 127",
+       "raw": "سؤال 17 (mineralocorticoid Na/Cl reabsorption) = سؤال 127"
+      },
+      {
+       "type": "Other",
+       "file": "سؤال 18 (K secretion) = سؤال 128",
+       "raw": "سؤال 18 (K secretion) = سؤال 128"
+      },
+      {
+       "type": "Other",
+       "file": "سؤال 19 (P450scc) = سؤال 129",
+       "raw": "سؤال 19 (P450scc) = سؤال 129"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "سؤال 20 (progestins most carbons) = سؤال 130. تكرارات حرفية/شبه حرفية موثقة دون إعادة كتابة — BASMAGA Quiz 2026 ‏3253: سؤال 1 = سؤال 124",
+       "raw": "سؤال 20 (progestins most carbons) = سؤال 130. تكرارات حرفية/شبه حرفية موثقة دون إعادة كتابة — BASMAGA Quiz 2026 ‏3253: سؤال 1 = سؤال 124"
+      },
+      {
+       "type": "Other",
+       "file": "سؤال 2 = سؤال 17",
+       "raw": "سؤال 2 = سؤال 17"
+      },
+      {
+       "type": "Other",
+       "file": "سؤال 4 = سؤال 129",
+       "raw": "سؤال 4 = سؤال 129"
+      },
+      {
+       "type": "Other",
+       "file": "سؤال 5 (tyrosine) = سؤال 111",
+       "raw": "سؤال 5 (tyrosine) = سؤال 111"
+      },
+      {
+       "type": "Other",
+       "file": "سؤال 6 (thyroperoxidase) = سؤال 36",
+       "raw": "سؤال 6 (thyroperoxidase) = سؤال 36"
+      },
+      {
+       "type": "Other",
+       "file": "سؤال 7 (thyroglobulin tyrosine residues) = سؤال 112",
+       "raw": "سؤال 7 (thyroglobulin tyrosine residues) = سؤال 112"
+      },
+      {
+       "type": "Other",
+       "file": "سؤال 8 (active iodide uptake) = سؤال 114",
+       "raw": "سؤال 8 (active iodide uptake) = سؤال 114"
+      },
+      {
+       "type": "Other",
+       "file": "سؤال 9 (positions 3 and 5) = سؤال 113 (الإجابة B هنا، C في الموجود لاختلاف ترتيب الاختيارات)",
+       "raw": "سؤال 9 (positions 3 and 5) = سؤال 113 (الإجابة B هنا، C في الموجود لاختلاف ترتيب الاختيارات)"
+      },
+      {
+       "type": "Other",
+       "file": "سؤال 10 (T3 most powerful) = سؤال 118",
+       "raw": "سؤال 10 (T3 most powerful) = سؤال 118"
+      },
+      {
+       "type": "Other",
+       "file": "سؤال 11 (T4 bound to TBG) = سؤال 119",
+       "raw": "سؤال 11 (T4 bound to TBG) = سؤال 119"
+      },
+      {
+       "type": "Other",
+       "file": "سؤال 12 (liver T3 production) = سؤال 34. المتبقي من محاضرة 3176: Dr Elhoshi Q الأسئلة 6–16، وBASMAGA Written 1238، وDr Elhoshi Written 1358، وWritten steroid",
+       "raw": "سؤال 12 (liver T3 production) = سؤال 34. المتبقي من محاضرة 3176: Dr Elhoshi Q الأسئلة 6–16، وBASMAGA Written 1238، وDr Elhoshi Written 1358، وWritten steroid"
+      },
+      {
+       "type": "Other",
+       "file": "ثم محاضرات 3177–3179.",
+       "raw": "ثم محاضرات 3177–3179."
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000196",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Tyrosine kinase activity is present in:",
+     "options": "A. Cortisol receptor\nB. Thyroid hormone receptor\nC. Aldosterone receptor\nD. Insulin receptor",
+     "answer": "D — Insulin receptor.",
+     "explanation": "مستقبل الإنسولين مستقبل غشائي ذو نشاط tyrosine kinase داخلي في الوحدتين β، بينما مستقبلات الكورتيزول والألدوستيرون وهرمونات الدرقية مستقبلات داخل خلوية/نووية منظمة للنسخ؛ تقارب مع سؤالَي 57 و62 وPhysiology سؤال 561.",
+     "lesson": "Chemistry and synthesis of thyroid and steroid hormones (محاضرة Biochemistry 3176) — signal transduction — receptor tyrosine kinase",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3376",
+       "raw": "DocReader Dr Elhoshi Q https://doc-reader-guide.com/mcq-quizzes/3376 (داخل محاضرة https://doc-reader-guide.com/lectures/3176) — سؤال 6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000197",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Insulin receptor is a:",
+     "options": "A. Monomer\nB. Dimer\nC. Trimer\nD. Tetramer",
+     "answer": "D — Tetramer (المقصودة) — معلّم مبسطًا.",
+     "explanation": "المستقبل الناضج مركب α2β2: وحدتان α خارج الخلية للارتباط ووحدتان β عبر الغشاء بنشاط كيناز، تربطها روابط ثنائية الكبريتيد؛ تقارب مع Physiology سؤال 152. [مبسط: الأدق heterotetramer مكوّن من ثنائيين αβ، ويوصف أحيانًا بأنه dimer of αβ heterodimers.]",
+     "lesson": "Chemistry and synthesis of thyroid and steroid hormones (محاضرة Biochemistry 3176) — signal transduction — insulin receptor structure",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3376",
+       "raw": "DocReader Dr Elhoshi Q https://doc-reader-guide.com/mcq-quizzes/3376 (داخل محاضرة https://doc-reader-guide.com/lectures/3176) — سؤال 7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000198",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Which receptor possesses intrinsic tyrosine kinase activity in its own intracellular domain?",
+     "options": "A. GH receptor\nB. PDGF receptor\nC. Prolactin receptor\nD. Oxytocin receptor",
+     "answer": "B. PDGF receptor",
+     "explanation": "مستقبل PDGF مستقبل تيروزين كيناز ذو نشاط إنزيمي ذاتي، بينما يرتبط مستقبلا هرمون النمو والبرولاكتين بإنزيم JAK2 ولا يملكان نشاط كيناز داخليًا.",
+     "lesson": "Chemistry and synthesis of thyroid and steroid hormones (محاضرة Biochemistry 3176) — signal transduction — receptor tyrosine kinase",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3376",
+       "raw": "DocReader Dr Elhoshi Q https://doc-reader-guide.com/mcq-quizzes/3376 (داخل محاضرة https://doc-reader-guide.com/lectures/3176) — سؤال 8"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000199",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Protein kinase C is activated by:",
+     "options": "A. cAMP\nB. cGMP\nC. Diacylglycerol (DAG)\nD. ATP",
+     "answer": "C — Diacylglycerol (DAG).",
+     "explanation": "يشق phospholipase C جزيء PIP2 إلى IP3 المحرر لـCa2+ وDAG الباقي بالغشاء والمنشط لـprotein kinase C مع Ca2+ والفوسفاتيديل سيرين بحسب النوع؛ cAMP ينشط PKA وcGMP ينشط PKG؛ تقارب مع سؤال 147 وPhysiology سؤال 131.",
+     "lesson": "Chemistry and synthesis of thyroid and steroid hormones (محاضرة Biochemistry 3176) — signal transduction — second messengers — DAG/PKC",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3376",
+       "raw": "DocReader Dr Elhoshi Q https://doc-reader-guide.com/mcq-quizzes/3376 (داخل محاضرة https://doc-reader-guide.com/lectures/3176) — سؤال 9"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000200",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Which of the following is characteristic of Group II hormone action?",
+     "options": "A. Direct gene activation\nB. Intracellular receptor binding\nC. Generation of second messengers like cAMP\nD. Lipid solubility",
+     "answer": "C — Generation of second messengers like cAMP.",
+     "explanation": "هرمونات Group II ذوابة في الماء غالبًا وترتبط بمستقبلات غشائية تولّد رسلًا ثانية كـcAMP وcGMP وIP3/DAG وCa2+، بينما Group I دهنية الذوبان وتعمل بمستقبلات داخل الخلية على النسخ؛ تقارب مع سؤالَي 142 و143. [مبسط: التصنيف تعليمي، وبعض مستقبلات Group II كينازات أو guanylyl cyclase لا تولّد cAMP تحديدًا.]",
+     "lesson": "Chemistry and synthesis of thyroid and steroid hormones (محاضرة Biochemistry 3176) — signal transduction — Group II hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3376",
+       "raw": "DocReader Dr Elhoshi Q https://doc-reader-guide.com/mcq-quizzes/3376 (داخل محاضرة https://doc-reader-guide.com/lectures/3176) — سؤال 10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000201",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Which of the following is NOT a second messenger for Group II hormones?",
+     "options": "A. cAMP\nB. cGMP\nC. IP3\nD. Steroid receptors",
+     "answer": "D — Steroid receptors.",
+     "explanation": "cAMP وcGMP وIP3 رسل ثانية داخل الخلية، أما مستقبلات الستيرويدات فبروتينات مستقبلة داخل الخلية لهرمونات Group I وليست رسلًا ثانية؛ تقارب مع سؤالَي 4 و144.",
+     "lesson": "Chemistry and synthesis of thyroid and steroid hormones (محاضرة Biochemistry 3176) — signal transduction — second messengers",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3376",
+       "raw": "DocReader Dr Elhoshi Q https://doc-reader-guide.com/mcq-quizzes/3376 (داخل محاضرة https://doc-reader-guide.com/lectures/3176) — سؤال 12"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000202",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Which hormone acts through the generation of second messengers?",
+     "options": "A. Cortisol\nB. Thyroxine\nC. Epinephrine\nD. Aldosterone",
+     "answer": "C — Epinephrine.",
+     "explanation": "يعمل الأدرينالين عبر مستقبلات أدرينالية غشائية: β بـGs/cAMP، وα1 بـGq/IP3-DAG، وα2 بـGi وتقليل cAMP؛ الكورتيزول والألدوستيرون والثيروكسين تعمل أساسًا بمستقبلات داخل خلوية/نووية. [مبسط: للستيرويدات وهرمونات الدرقية أيضًا آثار سريعة غير جينومية في بعض الأنسجة.]",
+     "lesson": "Chemistry and synthesis of thyroid and steroid hormones (محاضرة Biochemistry 3176) — signal transduction — second messengers — epinephrine",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3376",
+       "raw": "DocReader Dr Elhoshi Q https://doc-reader-guide.com/mcq-quizzes/3376 (داخل محاضرة https://doc-reader-guide.com/lectures/3176) — سؤال 13"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000203",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "The \"second messenger\" hypothesis applies to:",
+     "options": "A. Steroid hormones\nB. Thyroid hormones\nC. Peptide hormones\nD. Vitamin D",
+     "answer": "C — Peptide hormones.",
+     "explanation": "الهرمونات الببتيدية ذوابة في الماء فترتبط بمستقبلات سطحية (الرسول الأول) وتولّد رسلًا ثانية داخل الخلية، بينما الستيرويدات وهرمونات الدرقية وفيتامين D تعمل أساسًا بمستقبلات داخل خلوية منظمة للنسخ؛ تقارب مع سؤالَي 142 و143. [مبسط: الإنسولين ببتيدي لكن مستقبله كيناز، وANP يولّد cGMP، فالرسول الثاني يختلف بحسب المستقبل.]",
+     "lesson": "Chemistry and synthesis of thyroid and steroid hormones (محاضرة Biochemistry 3176) — signal transduction — second messenger hypothesis",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3376",
+       "raw": "DocReader Dr Elhoshi Q https://doc-reader-guide.com/mcq-quizzes/3376 (داخل محاضرة https://doc-reader-guide.com/lectures/3176) — سؤال 14"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000204",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Which of the following is a key difference between Group I and Group II hormones?",
+     "options": "A. Both use membrane receptors\nB. Group II bind membrane receptors; Group I bind intracellular receptors\nC. Group I use cAMP\nD. Group II enter the nucleus directly",
+     "answer": "B — Group II bind membrane receptors; Group I bind intracellular receptors.",
+     "explanation": "Group I دهنية الذوبان تعبر الغشاء لمستقبلات سيتوبلازمية/نووية وتغير النسخ، وGroup II ذوابة في الماء غالبًا فترتبط بمستقبلات غشائية وتولّد رسلًا ثانية؛ تقارب مع سؤالَي 142 و143. [مبسط: مستقبلات هرمونات الدرقية نووية أساسًا، ومستقبلات الستيرويدات سيتوبلازمية/نووية بحسب النوع.]",
+     "lesson": "Chemistry and synthesis of thyroid and steroid hormones (محاضرة Biochemistry 3176) — signal transduction — Group I vs Group II hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3376",
+       "raw": "DocReader Dr Elhoshi Q https://doc-reader-guide.com/mcq-quizzes/3376 (داخل محاضرة https://doc-reader-guide.com/lectures/3176) — سؤال 16"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Chemistry and synthesis of thyroid and steroid hormones"
+  },
+  {
+   "index": 31,
+   "module": "Endocrine",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Dr ElHoshi",
+   "name_evidence": "DocReader item title as shown: Dr ElHoshi | Chemistry and synthesis of thyroid and steroid hormones",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "1358",
+   "quiz_url": "https://doc-reader-guide.com/written-quizzes/1358",
+   "questions_in_file_documented": "1",
+   "unique_counted_questions_documented": "4",
+   "matched_count": 4,
+   "question_ids": [
+    "END-BIOC-000205",
+    "END-BIOC-000206",
+    "END-BIOC-000207",
+    "END-BIOC-000208"
+   ],
+   "extracted_questions": [
+    {
+     "id": "END-BIOC-000205",
+     "format": "written",
+     "type_raw": "مقالي تعدادي (Enumerate)",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "[Enumerate] Hormones that use calcium and phospholipids as a second messenger.",
+     "options": "لا يوجد/مقالي",
+     "answer": "الهرمونات العاملة أساسًا عبر Gq–phospholipase C فتشق PIP2 إلى IP3 وDAG وترفع Ca2+: TRH، وGnRH، والأنجيوتنسين II عبر AT1، والفازوبريسين عبر V1، والأوكسيتوسين، والجاسترين وCCK، والكاتيكولامينات عبر α1؛ ويشارك Ca2+–calmodulin أيضًا في إشارات أخرى.",
+     "explanation": "يحرر IP3 الكالسيوم من الشبكة الإندوبلازمية، وينشط DAG مع Ca2+ إنزيم PKC، فيتغير نشاط البروتينات والإفراز والانقباض؛ تقارب مع سؤالَي 195 و199 وPhysiology سؤالَي 4 و131. [القائمة تعليمية: بعض الهرمونات كـPTH والكالسيتونين لها اقتران Gs وGq معًا بحسب النسيج والمستقبل.]",
+     "lesson": "Chemistry and synthesis of thyroid and steroid hormones (محاضرة Biochemistry 3176) — signal transduction — Ca2+/phospholipid second messengers",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/written-quizzes/1358",
+       "raw": "DocReader Dr ElHoshi Written IMP https://doc-reader-guide.com/written-quizzes/1358 (داخل محاضرة https://doc-reader-guide.com/lectures/3176) — سؤال 1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000206",
+     "format": "written",
+     "type_raw": "مقالي تعدادي (Enumerate)",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Hormones that stimulate adenylate cyclase and promote cAMP formation.",
+     "options": "لا يوجد/مقالي",
+     "answer": "عبر Gs: الجلوكاجون، وACTH، وTSH، وFSH، وLH/hCG، وPTH، والكالسيتونين، وCRH، وGHRH، وMSH، والفازوبريسين عبر V2، والكاتيكولامينات عبر مستقبلات β، والسيكريتين وVIP.",
+     "explanation": "ينشط Gs إنزيم adenylyl cyclase فيحول ATP إلى cAMP المنشط لـPKA؛ تقارب مع سؤالَي 153 و191 وPhysiology سؤالَي 3 و130. [القائمة تعليمية وليست حصرية، والأثر يحدده نوع المستقبل.]",
+     "lesson": "Chemistry and synthesis of thyroid and steroid hormones (محاضرة Biochemistry 3176) — signal transduction — Gs/adenylyl cyclase/cAMP",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/written-quizzes/1358",
+       "raw": "DocReader Dr ElHoshi Written IMP https://doc-reader-guide.com/written-quizzes/1358 (داخل محاضرة https://doc-reader-guide.com/lectures/3176) — سؤال 2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000207",
+     "format": "written",
+     "type_raw": "مقالي تعدادي (Enumerate)",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Hormones that inhibit adenylate cyclase and stop cAMP formation.",
+     "options": "لا يوجد/مقالي",
+     "answer": "عبر Gi: السوماتوستاتين، والكاتيكولامينات عبر مستقبلات α2، والدوبامين عبر D2، والأفيونات الداخلية، والأدينوزين عبر A1، وبعض الببتيدات كـPYY والجالانين؛ وتعمل مستقبلات مسكارينية M2/M4 بالآلية نفسها وإن لم تكن هرمونات.",
+     "explanation": "يقلل Gi نشاط adenylyl cyclase فينخفض cAMP وPKA، وقد يفتح قنوات K+ ويغلق قنوات Ca2+ أيضًا؛ تقارب مع سؤال 146 وPhysiology سؤال 129. [عبارة stop مبالغ فيها: التثبيط يقلل التكوين ولا يوقفه مطلقًا، ويكسر phosphodiesterase الـcAMP الموجود.]",
+     "lesson": "Chemistry and synthesis of thyroid and steroid hormones (محاضرة Biochemistry 3176) — signal transduction — Gi/adenylyl cyclase inhibition",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/written-quizzes/1358",
+       "raw": "DocReader Dr ElHoshi Written IMP https://doc-reader-guide.com/written-quizzes/1358 (داخل محاضرة https://doc-reader-guide.com/lectures/3176) — سؤال 3"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-BIOC-000208",
+     "format": "written",
+     "type_raw": "مقالي (Mention)",
+     "module": "endocrine",
+     "subject": "Biochemistry",
+     "q": "Functions of calmodulin.",
+     "options": "لا يوجد/مقالي",
+     "answer": "الكالمودولين (calmodulin) بروتين حساس يرتبط بـCa2+ فيغير شكله وينشط أهدافًا منها Ca2+/calmodulin-dependent protein kinases، وmyosin light-chain kinase في العضلات الملساء، وcalcineurin (فوسفاتاز)، وبعض adenylyl cyclases وphosphodiesterases، وnitric oxide synthase، وقنوات ومضخات أيونية، وphosphorylase kinase (وحدته δ هي calmodulin)؛ وبذلك ينظم الانقباض والإفراز والتمثيل الغذائي وإطلاق النواقل العصبية ودورة الخلية.",
+     "explanation": "يعمل الكالمودولين مترجمًا لارتفاع Ca2+ داخل الخلية إلى تنشيط إنزيمات وبروتينات مستهدفة؛ تقارب مع Physiology سؤال 129.",
+     "lesson": "Chemistry and synthesis of thyroid and steroid hormones (محاضرة Biochemistry 3176) — signal transduction — calmodulin functions",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/written-quizzes/1358",
+       "raw": "DocReader Dr ElHoshi Written IMP https://doc-reader-guide.com/written-quizzes/1358 (داخل محاضرة https://doc-reader-guide.com/lectures/3176) — سؤال 4"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Chemistry and synthesis of thyroid and steroid hormones"
+  },
+  {
+   "index": 32,
+   "module": "Endocrine",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Dr Mahmoud",
+   "name_evidence": "DocReader item title as shown: Dr Mahmoud | DM",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "681",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/681",
+   "questions_in_file_documented": "12",
+   "unique_counted_questions_documented": "0",
+   "matched_count": 0,
+   "question_ids": [],
+   "extracted_questions": [],
+   "notes": "DM"
+  },
+  {
+   "index": 33,
+   "module": "Endocrine",
+   "subject": "Pharmacology",
+   "doctor_name_as_written": "Dr El Gamal",
+   "name_evidence": "DocReader item title as shown: Dr El Gamal | Anterior and posterior pituitary hormones and their role. - Pituitary hormones",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "1313",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/1313",
+   "questions_in_file_documented": "13",
+   "unique_counted_questions_documented": "13",
+   "matched_count": 13,
+   "question_ids": [
+    "END-PHAR-000094",
+    "END-PHAR-000224",
+    "END-PHAR-000295",
+    "END-PHAR-000296",
+    "END-PHAR-000297",
+    "END-PHAR-000298",
+    "END-PHAR-000299",
+    "END-PHAR-000300",
+    "END-PHAR-000301",
+    "END-PHAR-000302",
+    "END-PHAR-000303",
+    "END-PHAR-000304",
+    "END-PHAR-000305"
+   ],
+   "extracted_questions": [
+    {
+     "id": "END-PHAR-000094",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "All of the following statements about octreotide are true EXCEPT:",
+     "options": "A. It is effective orally\nB. It is used for the treatment of acromegaly\nC. It can be used for the management of secretory diarrhea\nD. It can be used in bleeding esophageal varices",
+     "answer": "A. It is effective orally",
+     "explanation": "Octreotide يعطى حقنًا (SC/IV/depot) لا فمويًا بفعالية.",
+     "lesson": "المحاضرة: أدوية الغدة النخامية والهيبوثالامس (Pituitary & hypothalamic drugs) (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Department book",
+       "file": "Pharmacology MCQ Book 2023.pdf",
+       "raw": "Pharmacology MCQ Book 2023.pdf — سؤال المصدر 54، صفحة 8 (2023)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000224",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Octreotide is used in:",
+     "options": "A. Acromegaly\nB. Diabetes mellitus\nC. Hypothyroidism\nD. Addison disease\nE. Cushing syndrome",
+     "answer": "A. Acromegaly",
+     "explanation": "الأوكتريوتيد نظير سوماتوستاتين يثبط إفراز هرمون النمو ويستعمل في ضخامة الأطراف.",
+     "lesson": "هرمونات النخامية والوطاء (Pituitary and hypothalamic hormones)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/715",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/715 — سؤال 42"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000295",
+     "format": "mcq",
+     "type_raw": "MCQ — مبسط",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Octreotide is used in all of the following conditions except:",
+     "options": "A. Glucagonoma\nB. Insulinoma\nC. Carcinoid syndrome\nD. Glioma",
+     "answer": "D — Glioma — معلّم مبسطًا.",
+     "explanation": "الأوكتريوتيد نظير سوماتوستاتين يثبط إفراز هرمونات أورام الغدد الصم العصبية، فيفيد في متلازمة الكارسينويد والجلوكاجونوما وبعض حالات الإنسولينوما؛ ولا يستعمل لعلاج glioma. [مبسط: في الإنسولينوما قد يفاقم نقص السكر عند بعض المرضى بتثبيط الجلوكاجون، وdiazoxide والجراحة أهم بحسب الحالة.]",
+     "lesson": "Anterior and posterior pituitary hormones and their role. - Pituitary hormones (محاضرة Pharmacology 3206) — octreotide uses",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/555",
+       "raw": "DocReader BASMAGA Quiz https://doc-reader-guide.com/mcq-quizzes/555 (داخل محاضرة https://doc-reader-guide.com/lectures/3206) — سؤال 1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000296",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Cabergoline is used in:",
+     "options": "A. Acromegaly\nB. Hyperprolactinemia\nC. Both A and B\nD. None",
+     "answer": "C — Both A and B.",
+     "explanation": "الكابيرجولين ناهض دوبامين D2 طويل المفعول؛ استعماله الرئيس فرط البرولاكتين والورم البرولاكتيني، وقد يفيد مساعدًا في ضخامة الأطراف خاصة مع إفراز برولاكتين مصاحب أو مرض خفيف.",
+     "lesson": "Anterior and posterior pituitary hormones and their role. - Pituitary hormones (محاضرة Pharmacology 3206) — cabergoline uses",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/555",
+       "raw": "DocReader BASMAGA Quiz https://doc-reader-guide.com/mcq-quizzes/555 (داخل محاضرة https://doc-reader-guide.com/lectures/3206) — سؤال 4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000297",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Pegvisomant is a:",
+     "options": "A. GH receptor agonist\nB. GH receptor antagonist\nC. GHRH agonist\nD. GHRH analog",
+     "answer": "B — GH receptor antagonist.",
+     "explanation": "البيغفيسومانت مضاد لمستقبل هرمون النمو في الأنسجة، فيمنع توليد IGF-1 ويعالج ضخامة الأطراف دون أن يثبط إفراز GH من النخامية مباشرة.",
+     "lesson": "Anterior and posterior pituitary hormones and their role. - Pituitary hormones (محاضرة Pharmacology 3206) — pegvisomant mechanism",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/555",
+       "raw": "DocReader BASMAGA Quiz https://doc-reader-guide.com/mcq-quizzes/555 (داخل محاضرة https://doc-reader-guide.com/lectures/3206) — سؤال 5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000298",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which drug treats acromegaly?",
+     "options": "A. Cosyntropin\nB. Lanreotide\nC. Oxytocin\nD. Somatropin",
+     "answer": "B — Lanreotide.",
+     "explanation": "اللانريوتيد نظير سوماتوستاتين طويل المفعول يثبط إفراز هرمون النمو من ورم النخامية؛ أما somatropin فهو هرمون النمو نفسه ويفاقم الحالة، وcosyntropin نظير ACTH تشخيصي، والأوكسيتوسين لانقباض الرحم وقذف اللبن.",
+     "lesson": "Anterior and posterior pituitary hormones and their role. - Pituitary hormones (محاضرة Pharmacology 3206) — lanreotide — acromegaly",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/555",
+       "raw": "DocReader BASMAGA Quiz https://doc-reader-guide.com/mcq-quizzes/555 (داخل محاضرة https://doc-reader-guide.com/lectures/3206) — سؤال 6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000299",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which agent mimics LH to trigger ovulation?",
+     "options": "A. Cetrorelix\nB. Choriogonadotropin alfa\nC. Ganirelix\nD. Leuprolide",
+     "answer": "B — Choriogonadotropin alfa.",
+     "explanation": "الكوريوجونادوتروبين ألفا هو hCG مصنع ينشط مستقبل LH/hCG فيحاكي موجة LH ويحفز نضج البويضة والتبويض؛ أما cetrorelix وganirelix فمضادا GnRH يمنعان موجة LH المبكرة، وleuprolide المستمر يثبط محور GnRH–الغدد التناسلية بعد تحفيز أولي.",
+     "lesson": "Anterior and posterior pituitary hormones and their role. - Pituitary hormones (محاضرة Pharmacology 3206) — hCG — ovulation trigger",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/555",
+       "raw": "DocReader BASMAGA Quiz https://doc-reader-guide.com/mcq-quizzes/555 (داخل محاضرة https://doc-reader-guide.com/lectures/3206) — سؤال 7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000300",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which is a common side effect that should be communicated to a patient prescribed octreotide?",
+     "options": "A. Weight gain\nB. Dry cough\nC. Myalgia\nD. Abdominal pain",
+     "answer": "D. Abdominal pain",
+     "explanation": "الآثار الهضمية كألم البطن والغثيان والإسهال شائعة مع الأوكتريوتيد، إضافة إلى حصوات المرارة واضطراب جلوكوز الدم.",
+     "lesson": "Anterior and posterior pituitary hormones and their role. - Pituitary hormones (محاضرة Pharmacology 3206) — octreotide side effects",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/555",
+       "raw": "DocReader BASMAGA Quiz https://doc-reader-guide.com/mcq-quizzes/555 (داخل محاضرة https://doc-reader-guide.com/lectures/3206) — سؤال 8"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000301",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "A patient felt well after surgical resection of his growth hormone–secreting adenoma. However, because of the residual tumor, his GH and IGF-1 levels were still high. He started a therapy with a somatostatin analogue. Which of the following drugs was most likely prescribed?",
+     "options": "A. Octreotide\nB. Lansoprazole\nC. Somatropin\nD. Sunitinib\nE. Leuprolide",
+     "answer": "A — Octreotide.",
+     "explanation": "بقاء GH وIGF-1 مرتفعين بعد جراحة ورم مفرز لهرمون النمو يعني ضخامة أطراف متبقية، ونظائر السوماتوستاتين كالأوكتريوتيد تثبط إفراز GH؛ أما somatropin فيفاقمها، وبقية الاختيارات لا تعالج فرط GH.",
+     "lesson": "Anterior and posterior pituitary hormones and their role. - Pituitary hormones (محاضرة Pharmacology 3206) — residual acromegaly — somatostatin analogue",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/555",
+       "raw": "DocReader BASMAGA Quiz https://doc-reader-guide.com/mcq-quizzes/555 (داخل محاضرة https://doc-reader-guide.com/lectures/3206) — سؤال 9"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000302",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which long-acting dopamine agonist, given once or twice weekly, is preferred as adjunctive therapy in acromegaly and for prolactinoma?",
+     "options": "A. Bromocriptine\nB. Cabergoline\nC. Olanzapine\nD. Sumatriptan\nE. Buspirone",
+     "answer": "B. Cabergoline",
+     "explanation": "الكابيرجولين ناهض دوبامين طويل المفعول يُعطى مرة أو مرتين أسبوعيًا ويُفضل لتحمله، بخلاف البروموكريبتين الأقصر مفعولًا.",
+     "lesson": "Anterior and posterior pituitary hormones and their role. - Pituitary hormones (محاضرة Pharmacology 3206) — dopamine agonist — acromegaly",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/555",
+       "raw": "DocReader BASMAGA Quiz https://doc-reader-guide.com/mcq-quizzes/555 (داخل محاضرة https://doc-reader-guide.com/lectures/3206) — سؤال 10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000303",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "The patient did not respond adequately to the octreotide and cabergoline therapy. He was subsequently prescribed pegvisomant. Which of the following phrases best describes the mechanism of action of pegvisomant?",
+     "options": "A. Inhibition of growth hormone release\nB. Blockade of somatostatin receptors\nC. Activation of insulin-like growth factor 1 receptors\nD. Activation of growth hormone receptor\nE. Blockade of growth hormone receptors",
+     "answer": "E — Blockade of growth hormone receptors.",
+     "explanation": "البيغفيسومانت يحجب مستقبل هرمون النمو في الأنسجة فيخفض IGF-1 رغم بقاء إفراز GH من الورم، ولذلك يفيد عند عدم كفاية نظائر السوماتوستاتين وناهضات الدوبامين. قريب موضوعيًا من سؤال 297 وسؤال 173.",
+     "lesson": "Anterior and posterior pituitary hormones and their role. - Pituitary hormones (محاضرة Pharmacology 3206) — pegvisomant mechanism",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/555",
+       "raw": "DocReader BASMAGA Quiz https://doc-reader-guide.com/mcq-quizzes/555 (داخل محاضرة https://doc-reader-guide.com/lectures/3206) — سؤال 11"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000304",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "A 62-year-old man with osteosclerotic bone metastases from prostate carcinoma, whose pain was controlled with NSAIDs, starts the GnRH agonist goserelin 3.6 mg subcutaneously monthly. One week later his bone pain worsens, with no evidence of spinal cord compression. Which statement about this deterioration is NOT correct?",
+     "options": "A. It is a tumor flare reaction\nB. It follows an acute surge of FSH and LH secretion\nC. It follows an initial rise in testosterone\nD. It is due to increased spinal disc herniation",
+     "answer": "D. It is due to increased spinal disc herniation",
+     "explanation": "ناهض GnRH يسبب أولًا موجة FSH وLH وارتفاعًا عابرًا في التستوستيرون خلال الأسبوع الأول، فيحدث اشتعال للورم يفاقم ألم النقائل قبل التثبيط اللاحق؛ ولا علاقة له بانزلاق الغضروف الفقري.",
+     "lesson": "Anterior and posterior pituitary hormones and their role. - Pituitary hormones (محاضرة Pharmacology 3206) — GnRH agonist flare — prostate cancer",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/555",
+       "raw": "DocReader BASMAGA Quiz https://doc-reader-guide.com/mcq-quizzes/555 (داخل محاضرة https://doc-reader-guide.com/lectures/3206) — سؤال 12"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000305",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "A man with metastatic prostate cancer and back pain is to start a GnRH agonist. Which statement is NOT appropriate?",
+     "options": "A. Give an androgen receptor antagonist before and during the initial flare period\nB. Provide appropriate analgesia for back pain\nC. Use goserelin alone as the initial analgesic treatment for back pain\nD. Warn that symptoms may transiently worsen during the testosterone flare",
+     "answer": "C. Use goserelin alone as the initial analgesic treatment for back pain",
+     "explanation": "الجوسيريلين علاج هرموني لا مسكن، وقد يفاقم الألم مؤقتًا بالـflare ما لم يُغطَّ بمضاد أندروجين ومسكن.",
+     "lesson": "Anterior and posterior pituitary hormones and their role. - Pituitary hormones (محاضرة Pharmacology 3206) — GnRH agonist flare prevention",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/555",
+       "raw": "DocReader BASMAGA Quiz https://doc-reader-guide.com/mcq-quizzes/555 (داخل محاضرة https://doc-reader-guide.com/lectures/3206) — سؤال 13"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Anterior and posterior pituitary hormones and their role. - Pituitary hormones"
+  },
+  {
+   "index": 34,
+   "module": "Endocrine",
+   "subject": "Pharmacology",
+   "doctor_name_as_written": "Dr El Gamal",
+   "name_evidence": "DocReader item title as shown: Dr El Gamal | Glucocorticoids and mineralocorticoids",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "695",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/695",
+   "questions_in_file_documented": "50",
+   "unique_counted_questions_documented": "50",
+   "matched_count": 50,
+   "question_ids": [
+    "END-PHAR-000115",
+    "END-PHAR-000119",
+    "END-PHAR-000121",
+    "END-PHAR-000123",
+    "END-PHAR-000124",
+    "END-PHAR-000181",
+    "END-PHAR-000327",
+    "END-PHAR-000328",
+    "END-PHAR-000329",
+    "END-PHAR-000330",
+    "END-PHAR-000331",
+    "END-PHAR-000332",
+    "END-PHAR-000333",
+    "END-PHAR-000334",
+    "END-PHAR-000335",
+    "END-PHAR-000336",
+    "END-PHAR-000337",
+    "END-PHAR-000338",
+    "END-PHAR-000339",
+    "END-PHAR-000340",
+    "END-PHAR-000341",
+    "END-PHAR-000342",
+    "END-PHAR-000343",
+    "END-PHAR-000344",
+    "END-PHAR-000345",
+    "END-PHAR-000346",
+    "END-PHAR-000347",
+    "END-PHAR-000348",
+    "END-PHAR-000349",
+    "END-PHAR-000350",
+    "END-PHAR-000351",
+    "END-PHAR-000352",
+    "END-PHAR-000353",
+    "END-PHAR-000354",
+    "END-PHAR-000355",
+    "END-PHAR-000356",
+    "END-PHAR-000357",
+    "END-PHAR-000358",
+    "END-PHAR-000359",
+    "END-PHAR-000360",
+    "END-PHAR-000361",
+    "END-PHAR-000362",
+    "END-PHAR-000363",
+    "END-PHAR-000364",
+    "END-PHAR-000365",
+    "END-PHAR-000366",
+    "END-PHAR-000367",
+    "END-PHAR-000368",
+    "END-PHAR-000369",
+    "END-PHAR-000370"
+   ],
+   "extracted_questions": [
+    {
+     "id": "END-PHAR-000115",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which of the following zones of the adrenal gland is correctly paired with the type of substance it secretes?",
+     "options": "A. Adrenal medulla—corticotropin\nB. Zona fasciculata—cortisol\nC. Zona glomerulosa—androgens\nD. Zona reticularis—catecholamines",
+     "answer": "B. Zona fasciculata—cortisol",
+     "explanation": "Fasciculata تفرز cortisol، وglomerulosa aldosterone، وreticularis androgens، والنخاع catecholamines.",
+     "lesson": "المحاضرة: الستيرويدات القشرية الكظرية (Adrenocortical steroids) (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Department book",
+       "file": "Pharmacology MCQ Book 2023.pdf",
+       "raw": "Pharmacology MCQ Book 2023.pdf — سؤال المصدر 44، صفحة 6 (2023)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000119",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "A child with severe asthma is being treated with high doses of inhaled corticosteroids. Which of the following adverse effects is of particular concern?",
+     "options": "A. Hypoglycemia\nB. Hirsutism\nC. Growth suppression\nD. Cushing syndrome\nE. Cataract formation",
+     "answer": "C. Growth suppression",
+     "explanation": "تثبيط النمو أهم قلق عند الأطفال بجرعات مستنشقة عالية طويلة.",
+     "lesson": "المحاضرة: الستيرويدات القشرية الكظرية (Adrenocortical steroids) (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Department book",
+       "file": "Pharmacology MCQ Book 2023.pdf",
+       "raw": "Pharmacology MCQ Book 2023.pdf — سؤال المصدر 48، صفحة 7 (2023)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000121",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "A patient with Addison disease is being treated with hydrocortisone but is still having problems with dehydration and hyponatremia. Which of the following drugs would be best to add to the patient's therapy?",
+     "options": "A. Dexamethasone\nB. Fludrocortisone\nC. Prednisone\nD. Triamcinolone",
+     "answer": "B. Fludrocortisone",
+     "explanation": "Fludrocortisone mineralocorticoid يعوض aldosterone فيحفظ الصوديوم والماء.",
+     "lesson": "المحاضرة: الستيرويدات القشرية الكظرية (Adrenocortical steroids) (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Department book",
+       "file": "Pharmacology MCQ Book 2023.pdf",
+       "raw": "Pharmacology MCQ Book 2023.pdf — سؤال المصدر 50، صفحة 7 (2023)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000123",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which of the following patients would most likely have suppression of the HPA axis and require a slow taper of corticosteroid therapy?",
+     "options": "A. A patient taking 40 mg of prednisone daily for 7 days to treat an asthma exacerbation\nB. A patient taking 10 mg of prednisone daily for 3 months for rheumatoid arthritis\nC. A patient using mometasone nasal spray daily for 6 months for allergic rhinitis\nD. A patient receiving an intra-articular injection of methylprednisolone for osteoarthritis",
+     "answer": "B. A patient taking 10 mg of prednisone daily for 3 months for rheumatoid arthritis",
+     "explanation": "الاستعمال الجهازي لأشهر يكبح المحور ويستوجب سحبًا تدريجيًا؛ أسبوع واحد عادة لا يحتاج taper.",
+     "lesson": "المحاضرة: الستيرويدات القشرية الكظرية (Adrenocortical steroids) (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Department book",
+       "file": "Pharmacology MCQ Book 2023.pdf",
+       "raw": "Pharmacology MCQ Book 2023.pdf — سؤال المصدر 52، صفحة 7 (2023)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000124",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which of the following corticosteroids is most appropriate to administer to a woman in preterm labor to accelerate fetal lung maturation?",
+     "options": "A. Betamethasone\nB. Fludrocortisone\nC. Hydrocortisone\nD. Prednisone",
+     "answer": "A. Betamethasone",
+     "explanation": "Betamethasone (أو dexamethasone) يعبر المشيمة وينضج رئة الجنين؛ يقارن بسؤال المصدر الأول المضلل عن منعه في الحمل.",
+     "lesson": "المحاضرة: الستيرويدات القشرية الكظرية (Adrenocortical steroids) (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Department book",
+       "file": "Pharmacology MCQ Book 2023.pdf",
+       "raw": "Pharmacology MCQ Book 2023.pdf — سؤال المصدر 53، صفحة 8 (2023)"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000181",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Anti-inflammatory action of corticosteroids is due to blocking of:",
+     "options": "A. 5 lipoxygenase\nB. Prostaglandin synthetase\nC. Thromboxane synthetase\nD. Break down of phospholipids",
+     "answer": "D. Break down of phospholipids",
+     "explanation": "الكورتيكوستيرويدات تحفز lipocortin/annexin-1 فتثبط phospholipase A2 وتمنع تحرر حمض الأراكيدونيك من الفوسفوليبيدات، فتقل البروستاجلاندينات والليوكوترينات معًا.",
+     "lesson": "الستيرويدات القشرية الكظرية (Adrenocortical steroids) (مطابقة DocReader غير مؤكدة)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Past exam",
+       "file": "End Endocrine May 2025.pdf",
+       "raw": "End Endocrine May 2025.pdf (2025) — صفحة 8، سؤال 34"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000327",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which strategy minimizes HPA axis suppression in long-term high-dose corticosteroid therapy?",
+     "options": "A. Alternate-day administration\nB. Topical/inhalation route when possible\nC. Immediate cessation\nD. Two-thirds morning, one-third afternoon dosing",
+     "answer": "A — Alternate-day administration (المقصودة على الأرجح) — معلّم معيبًا/متعدد الصحيح.",
+     "explanation": "الإعطاء يومًا بعد يوم يقلل كبح محور HPA مقارنة بالإعطاء اليومي المقسم، لكن الاختيار B صحيح أيضًا: الطريق الموضعي/الاستنشاقي عند الإمكان يقلل التعرض الجهازي وكبح المحور، فلا إجابة وحيدة نظيفة. أما الإيقاف المفاجئ فخطير بعد علاج طويل، وتقسيم الجرعة لبعد الظهر يزيد الكبح. يقارن بسؤال 122 الموجود بصيغة EXCEPT وإجابته D.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — تقليل كبح محور HPA",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/677",
+       "raw": "DocReader BASMAGA Quiz https://doc-reader-guide.com/mcq-quizzes/677 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000328",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which is appropriate for treatment of congenital adrenal hyperplasia in a child?",
+     "options": "A. ACTH\nB. Ketoconazole\nC. Prednisone\nD. Spironolactone",
+     "answer": "C — Prednisone (المقصودة بين الاختيارات) — معلّم مبسطًا.",
+     "explanation": "علاج فرط تنسج الكظر الخلقي أساسه الجلوكوكورتيكويد لتعويض نقص الكورتيزول وكبح ACTH الزائد وفرط الأندروجين، والبريدنيزون هو الجلوكوكورتيكويد الوحيد المعروض؛ لكن عند الأطفال يُفضَّل عادة الهيدروكورتيزون لقلة أثره على النمو، فالصياغة مبسطة. يقارن بسؤال 120 الموجود (administering a glucocorticoid).",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — علاج congenital adrenal hyperplasia",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/677",
+       "raw": "DocReader BASMAGA Quiz https://doc-reader-guide.com/mcq-quizzes/677 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000329",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which adverse effect commonly occurs with glucocorticoid therapy?",
+     "options": "A. Glaucoma\nB. Hyperkalemia\nC. Weight loss\nD. Osteoarthritis",
+     "answer": "A — Glaucoma — معلّم مبسطًا في كلمة commonly.",
+     "explanation": "الجلوكوكورتيكويدات قد ترفع ضغط العين وتسبب glaucoma (وكذلك cataract) خاصة مع الاستعمال الطويل/الموضعي العيني؛ وهي تسبب نقص بوتاسيوم لا فرطه، وزيادة وزن لا نقصه، وهشاشة عظم osteoporosis لا osteoarthritis. يقارن بسؤال 117 الموجود بصيغة EXCEPT.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — الآثار الجانبية للجلوكوكورتيكويدات",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/677",
+       "raw": "DocReader BASMAGA Quiz https://doc-reader-guide.com/mcq-quizzes/677 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000330",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Corticosteroids are useful in treating which disorder?",
+     "options": "A. Cushing syndrome\nB. Diabetes\nC. Hypertension\nD. Inflammatory bowel disease",
+     "answer": "D — Inflammatory bowel disease.",
+     "explanation": "الكورتيكوستيرويدات مضادة للالتهاب وتفيد في نوبات داء الأمعاء الالتهابي؛ أما متلازمة كوشينغ ففرط كورتيزول، والستيرويدات ترفع جلوكوز الدم وضغطه فتفاقم السكري وارتفاع الضغط. يقارن بسؤال 116 الموجود بصيغة EXCEPT وإجابته Cushing syndrome.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — استعمالات الكورتيكوستيرويدات",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/677",
+       "raw": "DocReader BASMAGA Quiz https://doc-reader-guide.com/mcq-quizzes/677 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 9 DocReader محاضرة Glucocorticoids and mineralocorticoids https://doc-reader-guide.com/lectures/3210، عناصر Questions(5): BASMAGA Quiz https://doc-reader-guide.com/mcq-quizzes/677 (9 أسئلة)، وDr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695، وBASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3321، وBASMAGA Quiz 2026 Written https://doc-reader-guide.com/written-quizzes/1305، وملف Dr El Gamal Questions 2025 (زر ملف). لا سؤال في 677 يعتمد على صورة، ولا إجابات في المصدر. جديد هنا: 327–330 (أسئلة 4 و5 و7 و9 من 677 بصياغات/اختيارات مختلفة عن الموجود). تكرارات حرفية/شبه حرفية موثقة دون إعادة كتابة (5): سؤال 1 (كبح HPA والسحب التدريجي) = سؤال 123 الموجود، وفيه monetasone في المصدر والمقصود mometasone"
+      },
+      {
+       "type": "Other",
+       "file": "وسؤال 2 (betamethasone لإنضاج رئة الجنين) = 124",
+       "raw": "وسؤال 2 (betamethasone لإنضاج رئة الجنين) = 124"
+      },
+      {
+       "type": "Other",
+       "file": "وسؤال 3 (إضافة fludrocortisone في Addison) = 121",
+       "raw": "وسؤال 3 (إضافة fludrocortisone في Addison) = 121"
+      },
+      {
+       "type": "Other",
+       "file": "وسؤال 6 (تثبيط النمو بالكورتيكويدات المستنشقة عالية الجرعة عند طفل) ≈ 119",
+       "raw": "وسؤال 6 (تثبيط النمو بالكورتيكويدات المستنشقة عالية الجرعة عند طفل) ≈ 119"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/written-quizzes/1309",
+       "raw": "وسؤال 8 (zona fasciculata—cortisol) = 115. معيب/مبسط معلّم في الجديد: 327 متعدد الصحيح (A وB)، و328 مبسط (الهيدروكورتيزون مفضل عند الأطفال على prednisone)، و329 مبسط في commonly. عنصر 1305 هو العنصر نفسه الذي ظهر داخل محاضرة Anatomy 3189 وسُلّم سابقًا، فلم يُكرر هنا. باقي محاضرة 3207: BASMAGA Quiz 2026 Written https://doc-reader-guide.com/written-quizzes/1309 لم يعرض أسئلة"
+      },
+      {
+       "type": "Other",
+       "file": "صفحة فارغة/خطأ في محاولتين (فتح ثم إعادة تحميل)، فلا عدد أو أسئلة موثقة له، ويبقى لإعادة المحاولة لاحقًا. بذلك اكتملت 3207 عدا هذا العنصر المعطّل. المتبقي من مح",
+       "raw": "صفحة فارغة/خطأ في محاولتين (فتح ثم إعادة تحميل)، فلا عدد أو أسئلة موثقة له، ويبقى لإعادة المحاولة لاحقًا. بذلك اكتملت 3207 عدا هذا العنصر المعطّل. المتبقي من محاضرة 3210: 695 و3321 وملف Dr El Gamal Questions 2025. ### توثيق دفعة محاضرة Pharmacology 3210 — Dr El Gamal MCQs 2025 ‏695 الأسئلة 1–8 (لا جديد"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "لم تُعد كتابة التكرارات) DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة Glucocorticoids and mineralocorticoids https://doc-reader-guide.com/lectures/3210)، 50 سؤالًا"
+      },
+      {
+       "type": "Other-Telegram",
+       "file": "هذه الدفعة الأسئلة 1–8 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: صفر",
+       "raw": "هذه الدفعة الأسئلة 1–8 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: صفر"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "الأسئلة الثمانية كلها تكرارات حرفية/شبه حرفية لأسئلة موجودة أصلًا بإجاباتها وتعليلاتها العربية في هذا الملف، فوُثقت دون إعادة كتابة: سؤال 1 (zona fasciculata—co",
+       "raw": "الأسئلة الثمانية كلها تكرارات حرفية/شبه حرفية لأسئلة موجودة أصلًا بإجاباتها وتعليلاتها العربية في هذا الملف، فوُثقت دون إعادة كتابة: سؤال 1 (zona fasciculata—cortisol) = سؤال 115 الموجود حرفيًا تقريبًا (وكان أيضًا سؤال 8 من BASMAGA Quiz 677)"
+      },
+      {
+       "type": "Other",
+       "file": "الإجابة B هنا وهناك. سؤال 2 (corticosteroids useful — inflammatory bowel disease) = سؤال 330 الموجود (سؤال 9 من 677) بصياغة أطول قليلًا ونفس الاختيارات",
+       "raw": "الإجابة B هنا وهناك. سؤال 2 (corticosteroids useful — inflammatory bowel disease) = سؤال 330 الموجود (سؤال 9 من 677) بصياغة أطول قليلًا ونفس الاختيارات"
+      },
+      {
+       "type": "Other",
+       "file": "الإجابة D هنا وهناك",
+       "raw": "الإجابة D هنا وهناك"
+      },
+      {
+       "type": "Other",
+       "file": "ويقارن بسؤال 116 بصيغة EXCEPT. سؤال 3 (adverse effect commonly — glaucoma) = سؤال 329 الموجود (سؤال 7 من 677) حرفيًا",
+       "raw": "ويقارن بسؤال 116 بصيغة EXCEPT. سؤال 3 (adverse effect commonly — glaucoma) = سؤال 329 الموجود (سؤال 7 من 677) حرفيًا"
+      },
+      {
+       "type": "Other",
+       "file": "الإجابة A هنا وهناك، معلّم مبسطًا في كلمة commonly كما في 329. سؤال 4 (child, high-dose inhaled corticosteroids — growth suppression) ≈ سؤال 119 الموجود شبه حرف",
+       "raw": "الإجابة A هنا وهناك، معلّم مبسطًا في كلمة commonly كما في 329. سؤال 4 (child, high-dose inhaled corticosteroids — growth suppression) ≈ سؤال 119 الموجود شبه حرفيًا (اختياراته هنا A–D دون cataract formation)"
+      },
+      {
+       "type": "Other",
+       "file": "الإجابة C هنا وهناك. سؤال 5 (treatment of congenital adrenal hyperplasia in a child — prednisone) = سؤال 328 الموجود (سؤال 5 من 677) حرفيًا",
+       "raw": "الإجابة C هنا وهناك. سؤال 5 (treatment of congenital adrenal hyperplasia in a child — prednisone) = سؤال 328 الموجود (سؤال 5 من 677) حرفيًا"
+      },
+      {
+       "type": "Other",
+       "file": "الإجابة C هنا وهناك، معلّم مبسطًا كما في 328 (الهيدروكورتيزون مفضل عادة عند الأطفال). سؤال 6 (Addison on hydrocortisone, dehydration/hyponatremia — add fludroco",
+       "raw": "الإجابة C هنا وهناك، معلّم مبسطًا كما في 328 (الهيدروكورتيزون مفضل عادة عند الأطفال). سؤال 6 (Addison on hydrocortisone, dehydration/hyponatremia — add fludrocortisone) = سؤال 121 الموجود حرفيًا"
+      },
+      {
+       "type": "Other",
+       "file": "الإجابة B هنا وهناك. سؤال 7 (strategy to minimize HPA axis suppression in rheumatoid arthritis on long-term high-dose corticosteroid) ≈ سؤال 327 الموجود (سؤال 4",
+       "raw": "الإجابة B هنا وهناك. سؤال 7 (strategy to minimize HPA axis suppression in rheumatoid arthritis on long-term high-dose corticosteroid) ≈ سؤال 327 الموجود (سؤال 4 من 677) بنفس الاختيارات وصياغة موسعة"
+      },
+      {
+       "type": "Other",
+       "file": "معلّم معيبًا/متعدد الصحيح كما في 327: alternate-day administration (A) وtopical/inhalation route when possible (B) كلاهما صحيح، فلا إجابة وحيدة نظيفة. سؤال 8 (m",
+       "raw": "معلّم معيبًا/متعدد الصحيح كما في 327: alternate-day administration (A) وtopical/inhalation route when possible (B) كلاهما صحيح، فلا إجابة وحيدة نظيفة. سؤال 8 (most likely HPA suppression, slow taper — 10 mg prednisone daily for 3 months) = سؤال 123 الموجود حرفيًا"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3321",
+       "raw": "الإجابة B هنا وهناك. المتبقي: 695 الأسئلة 9–50، ثم BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3321 وملف Dr El Gamal Questions 2025 من محاضرة 3210."
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000331",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which of the following drug is a corticosteroid synthesis inhibitor?",
+     "options": "A. Metyrapone\nB. Finasteride\nC. Flutamide\nD. Mifepristone",
+     "answer": "A — Metyrapone.",
+     "explanation": "الميتيرابون يثبط 11β-hydroxylase فيقل تصنيع الكورتيزول، ويستعمل لخفضه في متلازمة كوشينغ ولاختبار احتياطي محور HPA. أما mifepristone فمضاد مستقبل الجلوكوكورتيكويد لا مثبط تصنيع، وfinasteride مثبط 5α-reductase، وflutamide مضاد أندروجين. يقارن بسؤال 220 الموجود عن ketoconazole مثبطًا للتصنيع.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — مثبطات تصنيع الكورتيكوستيرويدات",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000332",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which of the following drug is not used in treatment of Cushing's disease?",
+     "options": "A. Ketoconazole\nB. Spironolactone\nC. Metyrapone\nD. Mifepristone",
+     "answer": "B — Spironolactone — معلّم مبسطًا.",
+     "explanation": "Ketoconazole وmetyrapone يخفضان تصنيع الكورتيزول، وmifepristone يضاد مستقبله ويستعمل خاصة لفرط سكر الدم المصاحب لمتلازمة كوشينغ؛ أما spironolactone فمضاد ألدوستيرون/أندروجين لا يعالج فرط الكورتيزول نفسه، وإن أمكن استعماله مساعدًا لارتفاع الضغط أو نقص البوتاسيوم، فالصياغة مبسطة. كما أن العلاج الدوائي عمومًا مساعد أو عند تعذر/فشل الجراحة في داء كوشينغ النخامي.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — علاج داء/متلازمة كوشينغ",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 11"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000333",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Least glucocorticoid activity is found in:",
+     "options": "A. Fludrocortisone\nB. Dexamethasone\nC. Aldosterone\nD. DOCA",
+     "answer": "C — Aldosterone (المقصودة على الأرجح) — معلّم معيبًا/ملتبسًا.",
+     "explanation": "الألدوستيرون معدني قشري أساسًا ونشاطه الجلوكوكورتيكويدي ضئيل جدًا، بينما dexamethasone قوي جدًا وfludrocortisone له نشاط جلوكوكورتيكويدي ملموس؛ لكن DOCA (deoxycorticosterone acetate) أيضًا معدني قشري شبه نقي ونشاطه الجلوكوكورتيكويدي مهمل، فلا إجابة وحيدة نظيفة بين C وD. يقارن بسؤال 216 الموجود عن أعلى نشاط معدني قشري.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — النشاط الجلوكوكورتيكويدي النسبي",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 12"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000334",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Longest acting glucocorticoid is:",
+     "options": "A. Prednisone\nB. Prednisolone\nC. Cortisone\nD. Dexamethasone",
+     "answer": "D — Dexamethasone.",
+     "explanation": "الديكساميثازون (ومثله betamethasone غير المعروض) طويل المفعول بيولوجيًا مقارنة بـprednisone/prednisolone متوسطي المفعول وcortisone قصير المفعول. يقارن بسؤالَي 108 و109 الموجودين عن قصير ومتوسط المفعول.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — مدة مفعول الجلوكوكورتيكويدات",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 13"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000335",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "All of the following therapeutic uses of corticosteroids are appropriate except:",
+     "options": "A. Beclomethasone in bronchial asthma\nB. Cortisone for Cushing's syndrome\nC. Prednisolone for rheumatoid arthritis\nD. Dexamethasone for reducing intracranial pressure",
+     "answer": "B — Cortisone for Cushing's syndrome — معلّم مبسطًا في اختيار D.",
+     "explanation": "متلازمة كوشينغ فرط كورتيزول فلا تعالج بإعطاء كورتيكوستيرويد؛ والبيكلوميثازون المستنشق للربو والبريدنيزولون لالتهاب المفاصل الروماتويدي استعمالان صحيحان. أما dexamethasone فيفيد في الوذمة الوعائية المنشأ حول أورام الدماغ وخفض الضغط داخل الجمجمة في هذا السياق، لا في إصابة الدماغ الرضية عمومًا، فاختيار D يحتاج تقييدًا. يقارن بسؤالَي 116 و330 الموجودين.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — استعمالات الكورتيكوستيرويدات",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 14"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000336",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which of the following is the most potent topical corticosteroid preparation?",
+     "options": "A. Hydrocortisone butyrate cream 0.1%\nB. Betamethasone valerate cream 0.1%\nC. Clobetasone butyrate cream 0.05%\nD. Clobetasol propionate cream 0.05%",
+     "answer": "D. Clobetasol propionate cream 0.05%",
+     "explanation": "الكلوبيتازول بروبيونات 0.05% من أقوى الكورتيكوستيرويدات الموضعية فائقة القوة، وأقوى من الهيدروكورتيزون والكلوبيتازون والبيتاميثازون فاليرات بالتركيزات المذكورة.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — قوة الكورتيكوستيرويدات الموضعية",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 15 DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة Glucocorticoids and mineralocorticoids https://doc-reader-guide.com/lectures/3210)، 50 سؤالًا"
+      },
+      {
+       "type": "Other-Telegram",
+       "file": "هذه الدفعة الأسئلة 9–15 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 331–336 (أسئلة 10–15 من 695 بصياغات/اختيارات مختلفة ",
+       "raw": "هذه الدفعة الأسئلة 9–15 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 331–336 (أسئلة 10–15 من 695 بصياغات/اختيارات مختلفة عن الموجود). تكرار حرفي موثق دون إعادة كتابة (1): سؤال 9 (betamethasone لإنضاج رئة الجنين في الولادة المبكرة) = سؤال 124 الموجود حرفيًا"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3321",
+       "raw": "الإجابة A هنا وهناك. معيب/مبسط معلّم في الجديد: 332 مبسط (spironolactone قد يستعمل مساعدًا للضغط/البوتاسيوم لا لفرط الكورتيزول)، و333 معيب لالتباس aldosterone وDOCA، و335 مبسط في dexamethasone للضغط داخل الجمجمة (الوذمة الوعائية حول الأورام فقط)، و336 معيب في اسم clobetasol وتركيزات الاختيارات. المتبقي: 695 الأسئلة 16–50، ثم BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3321 وملف Dr El Gamal Questions 2025 من محاضرة 3210."
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000337",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which of the following drugs causes osteoporosis on long term use:",
+     "options": "A. Etidronate\nB. Prednisolone\nC. Phenytoin\nD. Calcitriol",
+     "answer": "B — Prednisolone (المقصودة) — معلّم معيبًا/متعدد الصحيح.",
+     "explanation": "الجلوكوكورتيكويدات الطويلة كالبريدنيزولون تسبب هشاشة عظم بتثبيط بناء العظم وزيادة ارتشافه ونقص امتصاص الكالسيوم، بينما etidronate بيسفوسفونات لعلاج الهشاشة وcalcitriol صورة فعالة لفيتامين D؛ لكن phenytoin الطويل أيضًا يضعف العظم/يسبب هشاشة أو لين عظم بتحفيز أيض فيتامين D، فلا إجابة وحيدة نظيفة بين B وC.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — آثار الجلوكوكورتيكويدات على العظم",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 16"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000338",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "The primary goal of glucocorticoid treatment in rheumatoid arthritis is:",
+     "options": "A. Suppression of inflammation and improvement in functional capacity\nB. Reversal of the degenerative process\nC. Development of a sense of well-being in the patient\nD. Prevention of suppression of the hypothalamic-pituitary-adrenal axis",
+     "answer": "A — Suppression of inflammation and improvement in functional capacity.",
+     "explanation": "الجلوكوكورتيكويدات في التهاب المفاصل الروماتويدي تكبح الالتهاب والألم والتيبس وتحسّن الوظيفة، وتستعمل غالبًا جسرًا حتى تعمل الأدوية المعدّلة للمرض أو لنوبات النشاط؛ وهي لا تعكس التلف/التآكل المفصلي ولا تغني عن DMARDs، والإحساس بالتحسن أثر مصاحب لا الهدف الأساسي، واستعمالها الطويل نفسه قد يكبح محور HPA لا يمنع كبحه.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — استعمالات الجلوكوكورتيكويدات",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 17"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000339",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Long term administration of glucocorticoids can cause all of the following except:",
+     "options": "A. Proximal myopathy\nB. Hyperkalemia\nC. Hypertension\nD. Cataract",
+     "answer": "B — Hyperkalemia.",
+     "explanation": "الاستعمال الطويل للجلوكوكورتيكويدات قد يسبب اعتلال عضلات قريبًا وارتفاع ضغط الدم وسادًّا (cataract)؛ أما البوتاسيوم فيميل للنقص لا الفرط بسبب النشاط المعدني القشري واحتباس الصوديوم وطرح البوتاسيوم، خاصة مع المركبات ذات النشاط المعدني الأعلى. يقارن بسؤالَي 117 و329 الموجودين.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — الآثار الجانبية للجلوكوكورتيكويدات",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 18"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000340",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Corticosteroid with maximum sodium retaining potential is:",
+     "options": "A. Dexamethasone\nB. Prednisolone\nC. Aldosterone\nD. Betamethasone",
+     "answer": "C — Aldosterone.",
+     "explanation": "الألدوستيرون هو المعدني القشري الداخلي الأقوى في احتباس الصوديوم والماء وطرح البوتاسيوم؛ أما dexamethasone وbetamethasone فنشاطهما المعدني القشري شبه معدوم، وprednisolone نشاطه المعدني أقل بكثير. يقارن بسؤال 216 الموجود (highest mineralocorticoid activity) باختيارات مختلفة.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — النشاط المعدني القشري واحتباس الصوديوم",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 19"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000341",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "All of the following are topical steroids except:",
+     "options": "A. Hydrocortisone valerate\nB. Fluticasone propionate\nC. Triamcinolone\nD. Prednisolone",
+     "answer": "D — Prednisolone (المقصودة) — معلّم مبسطًا.",
+     "explanation": "Hydrocortisone valerate وfluticasone propionate وtriamcinolone acetonide مستحضرات موضعية معروفة، بينما prednisolone يستعمل أساسًا جهازيًا بالفم/الحقن؛ لكن توجد مستحضرات عينية موضعية من prednisolone acetate، فالمستثنى مقصود تعليميًا في سياق الستيرويدات الجلدية لا مطلقًا. يقارن بسؤال 336 الموجود عن أقوى ستيرويد موضعي.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — الكورتيكوستيرويدات الموضعية",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 20 DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة Glucocorticoids and mineralocorticoids https://doc-reader-guide.com/lectures/3210)، 50 سؤالًا"
+      },
+      {
+       "type": "Other-Telegram",
+       "file": "هذه الدفعة الأسئلة 16–20 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 337–341 (الأسئلة 16–20 كلها بصياغات/اختيارات مختلفة",
+       "raw": "هذه الدفعة الأسئلة 16–20 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 337–341 (الأسئلة 16–20 كلها بصياغات/اختيارات مختلفة عن الموجود"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3321",
+       "raw": "لا تكرار حرفي في هذه الدفعة). معيب/مبسط معلّم في الجديد: 337 متعدد الصحيح (prednisolone وphenytoin الطويل كلاهما يضعف العظم)، و341 مبسط (prednisolone جهازي أساسًا لكن له مستحضرات عينية موضعية). المتبقي: 695 الأسئلة 21–50، ثم BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3321 وملف Dr El Gamal Questions 2025 من محاضرة 3210."
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000342",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Drug of choice for acute adrenal insufficiency is?",
+     "options": "A. Oral prednisone\nB. IV hydrocortisone\nC. IV betamethasone\nD. IV dexamethasone",
+     "answer": "B — IV hydrocortisone.",
+     "explanation": "في الأزمة الكظرية يعطى hydrocortisone وريديًا فورًا دون انتظار تأكيد التشخيص، لأنه يجمع نشاطًا جلوكوكورتيكويديًا ومعدنيًا قشريًا، مع سوائل وريدية (محلول ملحي وغلوكوز عند الحاجة) وعلاج السبب المُحرّض. أما dexamethasone وbetamethasone فنشاطهما المعدني القشري شبه معدوم، وprednisone الفموي غير مناسب لحالة حادة/صدمة. يقارن بسؤال 100 الموجود عن استعمال hydrocortisone في الأزمة الكظرية.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — علاج الأزمة الكظرية",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 21"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000343",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Compared to hydrocortisone, maximum glucocorticoid activity is seen in:",
+     "options": "A. Cortisone\nB. Prednisolone\nC. Dexamethasone\nD. Methylprednisolone",
+     "answer": "C — Dexamethasone.",
+     "explanation": "بين الاختيارات المعروضة dexamethasone الأقوى جلوكوكورتيكويديًا مقارنة بـhydrocortisone، ويليه methylprednisolone ثم prednisolone، بينما cortisone أضعف ويحتاج تحويلًا كبديًا إلى cortisol الفعال. يقارن بسؤال 334 الموجود عن أطول الجلوكوكورتيكويدات مفعولًا.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — القوة الجلوكوكورتيكويدية النسبية",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 22"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000344",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Steroid with 12-36 hrs half life is:",
+     "options": "A. Betamethasone\nB. Prednisolone\nC. Hydrocortisone\nD. Dexamethasone",
+     "answer": "B — Prednisolone — معلّم مبسطًا في مصطلح half life.",
+     "explanation": "المقصود العمر النصفي البيولوجي/مدة المفعول: prednisolone متوسط المفعول نحو 12–36 ساعة، بينما hydrocortisone قصير (نحو 8–12 ساعة) وdexamethasone وbetamethasone طويلا المفعول (نحو 36–72 ساعة). أما العمر النصفي البلازمي نفسه فأقصر بكثير، لذا الصياغة مبسطة. يقارن بسؤالَي 108 و109 الموجودين عن قصير ومتوسط المفعول.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — مدة مفعول الجلوكوكورتيكويدات",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 23 DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة Glucocorticoids and mineralocorticoids https://doc-reader-guide.com/lectures/3210)، 50 سؤالًا"
+      },
+      {
+       "type": "Other-Telegram",
+       "file": "هذه الدفعة الأسئلة 21–23 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 342–344 (الأسئلة 21–23 كلها بصياغات/اختيارات مختلفة",
+       "raw": "هذه الدفعة الأسئلة 21–23 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 342–344 (الأسئلة 21–23 كلها بصياغات/اختيارات مختلفة عن الموجود"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3321",
+       "raw": "لا تكرار حرفي في هذه الدفعة). معيب/مبسط معلّم في الجديد: 344 مبسط في مصطلح half life (المقصود العمر النصفي البيولوجي/مدة المفعول 12–36 ساعة للبريدنيزولون، لا العمر النصفي البلازمي). المتبقي: 695 الأسئلة 24–50، ثم BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3321 وملف Dr El Gamal Questions 2025 من محاضرة 3210."
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000345",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Using relative glucocorticoid potency (hydrocortisone = 1), which agent has the LEAST glucocorticoid potency?",
+     "options": "A. Fludrocortisone\nB. Cortisone\nC. Dexamethasone\nD. Betamethasone",
+     "answer": "B. Cortisone",
+     "explanation": "قوة الكورتيزون نحو 0.8، بينما الفلودروكورتيزون نحو 10 والديكساميثازون والبيتاميثازون نحو 25.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — القوة الجلوكوكورتيكويدية النسبية",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 24"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000346",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "In which of the following disease is corticosteroids indicated?",
+     "options": "A. Osteoporosis\nB. Peptic ulcer\nC. Collagen vascular diseases\nD. Tuberculosis",
+     "answer": "C — Collagen vascular diseases — معلّم مبسطًا.",
+     "explanation": "الكورتيكوستيرويدات تستعمل لكبح الالتهاب/المناعة في أمراض الكولاجين الوعائية (أمراض النسيج الضام المناعية مثل الذئبة والتهاب العضلات) بحسب النشاط والعضو المصاب؛ أما هشاشة العظم والقرحة الهضمية فمن آثارها الجانبية لا دواعيها. والسل ليس داعيًا عامًا، وإن استعملت الكورتيكوستيرويدات مساعدًا مع علاج السل في صور محددة كالتهاب السحايا أو التامور السلي، لذا الصياغة مبسطة.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — استعمالات الكورتيكوستيرويدات",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 25 DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة Glucocorticoids and mineralocorticoids https://doc-reader-guide.com/lectures/3210)، 50 سؤالًا"
+      },
+      {
+       "type": "Other-Telegram",
+       "file": "هذه الدفعة الأسئلة 24–25 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 345–346 (لا تكرار حرفي",
+       "raw": "هذه الدفعة الأسئلة 24–25 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 345–346 (لا تكرار حرفي"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3321",
+       "raw": "345 يقارن بـ333 الموجود باختيارات وإجابة مختلفتين). معيب/مبسط معلّم في الجديد: 345 معيب/ملتبس (المقصودة على الأرجح fludrocortisone لغلبة نشاطه المعدني، لكن الأقل جلوكوكورتيكويديًا بجداول القوة cortisone نحو 0.8 مقابل fludrocortisone نحو 10)، و346 مبسط (الكورتيكوستيرويدات مساعد محدود في بعض صور السل كالسحايا/التامور). المتبقي: 695 الأسئلة 26–50، ثم BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3321 وملف Dr El Gamal Questions 2025 من محاضرة 3210."
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000347",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which one has least mineralocorticoid activity?",
+     "options": "A. Cortisol\nB. Prednisolone\nC. Fludrocortisone\nD. Methylprednisolone",
+     "answer": "D — Methylprednisolone.",
+     "explanation": "بجداول القوة النسبية (hydrocortisone/cortisol = 1 في النشاط المعدني القشري) نشاط prednisolone نحو 0.8 وmethylprednisolone نحو 0.5، فهو الأقل بين الاختيارات، بينما fludrocortisone معدني قشري شديد القوة (نحو 125). ولا يعني ذلك أن نشاط methylprednisolone المعدني معدوم؛ فالمركبات شبه المعدومة النشاط المعدني هي dexamethasone وbetamethasone وغير مدرجة هنا. يقارن بسؤال 216 الموجود (highest mineralocorticoid activity) وبسؤال 178 عن dexamethasone.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — النشاط المعدني القشري النسبي",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 26"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000348",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Side effect of steroids are all except:",
+     "options": "A. Hypoglycemia\nB. Hypertension\nC. Psychosis\nD. Growth retardation",
+     "answer": "A — Hypoglycemia.",
+     "explanation": "الكورتيكوستيرويدات ترفع جلوكوز الدم (زيادة استحداث الجلوكوز ومقاومة الإنسولين) وقد تسبب سكريًا محدثًا بالستيرويدات، لا نقص سكر. أما ارتفاع ضغط الدم فيحدث خاصة مع النشاط المعدني القشري واحتباس الصوديوم والماء، والذهان/الاضطرابات النفسية أثر معروف مرتبط بالجرعة، وتأخر النمو أثر للاستعمال المزمن عند الأطفال. يقارن بسؤال 339 الموجود عن آثار الاستعمال الطويل.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — الآثار الجانبية للكورتيكوستيرويدات",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 27 DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة Glucocorticoids and mineralocorticoids https://doc-reader-guide.com/lectures/3210)، 50 سؤالًا"
+      },
+      {
+       "type": "Other-Telegram",
+       "file": "هذه الدفعة الأسئلة 26–27 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 347–348 (لا تكرار حرفي",
+       "raw": "هذه الدفعة الأسئلة 26–27 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 347–348 (لا تكرار حرفي"
+      },
+      {
+       "type": "Other",
+       "file": "347 يقارن بـ216 و178 الموجودين، و348 يقارن بـ339 الموجود). معيب/مبسط معلّم في الجديد: لا معيب",
+       "raw": "347 يقارن بـ216 و178 الموجودين، و348 يقارن بـ339 الموجود). معيب/مبسط معلّم في الجديد: لا معيب"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3321",
+       "raw": "وُضّح في 347 أن نشاط methylprednisolone المعدني الأقل بين الاختيارات لا المعدوم، وفي 348 أن تأخر النمو أثر الاستعمال المزمن عند الأطفال والذهان مرتبط بالجرعة. المتبقي: 695 الأسئلة 28–50، ثم BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3321 وملف Dr El Gamal Questions 2025 من محاضرة 3210."
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000349",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which of the following is the side effect of steroids due to its mineralocorticoid component?",
+     "options": "A. Skin striae\nB. Hypertension\nC. Osteoporosis\nD. Moon face",
+     "answer": "B — Hypertension.",
+     "explanation": "النشاط المعدني القشري يزيد إعادة امتصاص الصوديوم والماء في النبيبات الكلوية وطرح البوتاسيوم والهيدروجين، فيحدث احتباس سوائل وارتفاع ضغط الدم (وقد يصاحبه نقص بوتاسيوم وقلاء استقلابي). أما خطوط الجلد (striae) ووجه القمر (moon face) وهشاشة العظم فآثار جلوكوكورتيكويدية: هدم بروتين الجلد وإعادة توزيع الدهون وكبح بناء العظم. يقارن بسؤالَي 339 و348 الموجودين عن آثار الاستعمال الطويل.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — الآثار الجانبية بحسب النشاط المعدني/الجلوكوكورتيكويدي",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 28"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000350",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which of the following is used for medical adrenalectomy?",
+     "options": "A. Mitotane\nB. Methotrexate\nC. Doxorubicin\nD. 5-Fluorouracil",
+     "answer": "A — Mitotane — معلّم مبسطًا في مصطلح medical adrenalectomy.",
+     "explanation": "Mitotane دواء سام لخلايا قشرة الكظر (adrenocorticolytic) يثبط تصنيع الستيرويدات ويدمر خلايا القشرة، فيستعمل أساسًا في سرطان قشرة الكظر المتقدم، وقد يستعمل لخفض فرط الكورتيزول الشديد في متلازمة كوشينغ حين لا تنفع/لا تتاح الجراحة؛ ومن هنا وصف «الاستئصال الكظري الدوائي» تبسيطًا تعليميًا. ويحتاج المريض عادة تعويضًا جلوكوكورتيكويديًا ومعدنيًا قشريًا مع متابعة مستويات الدواء لسميته الهضمية والعصبية. أما methotrexate وdoxorubicin و5-fluorouracil فأدوية مضادة للسرطان عامة لا تستهدف قشرة الكظر.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — مثبطات تصنيع الكورتيكوستيرويدات/علاج فرط الكورتيزول",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 29 DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة Glucocorticoids and mineralocorticoids https://doc-reader-guide.com/lectures/3210)، 50 سؤالًا"
+      },
+      {
+       "type": "Other-Telegram",
+       "file": "هذه الدفعة الأسئلة 28–30 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 349–350 (السؤالان 28 و29",
+       "raw": "هذه الدفعة الأسئلة 28–30 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 349–350 (السؤالان 28 و29"
+      },
+      {
+       "type": "Other",
+       "file": "لا تكرار حرفي، 349 يقارن بـ339 و348 الموجودين). تكرار شبه حرفي موثق دون إعادة كتابة: سؤال 30 (Anti-inflammatory action of corticosteroids is due to blocking of:",
+       "raw": "لا تكرار حرفي، 349 يقارن بـ339 و348 الموجودين). تكرار شبه حرفي موثق دون إعادة كتابة: سؤال 30 (Anti-inflammatory action of corticosteroids is due to blocking of: A. 15 lipoxygenase B. Prostaglandin synthetase C. Thromboxane synthetase D. Break down of phospholipids — الإجابة D) = سؤال 181 الموجود نفسه بجذع واختيارات مطابقة عدا «15 lipoxygenase» هنا مقابل «5 lipoxygenase» هناك، وإجابته وتعليله العربي موجودان (تثبيط phospholipase A2 عبر lipocortin/annexin-1). معيب/مبسط معلّم في الجديد: 350 مبسط في مصطلح medical adrenalectomy (mitotane سام لقشرة الكظر، استعماله الأساسي سرطان قشرة الكظر المتقدم، وقد يخفض فرط الكورتيزول الشديد"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3321",
+       "raw": "يحتاج تعويضًا ستيرويديًا ومتابعة سمية). المتبقي: 695 الأسئلة 31–50، ثم BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3321 وملف Dr El Gamal Questions 2025 من محاضرة 3210."
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000351",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "All are side effects of steroids except:",
+     "options": "A. Diabetes\nB. Osteoporosis\nC. Fragile skin\nD. Hypotension",
+     "answer": "D — Hypotension.",
+     "explanation": "الكورتيكوستيرويدات الجهازية ترفع جلوكوز الدم وقد تسبب سكريًا محدثًا بالستيرويدات، وتضعف العظم مسببة هشاشة، وترقق الجلد وتجعله هشًا سهل الكدمات بفعل هدم بروتينات الجلد والكولاجين. أما ضغط الدم فيميل للارتفاع لا الانخفاض، خاصة مع احتباس الصوديوم والماء؛ وانخفاض الضغط يظهر عند قصور الكظر أو سحب الستيرويد فجأة بعد كبح محور HPA، لا أثرًا مباشرًا لتناولها. يقارن بسؤالَي 339 و348 الموجودين عن آثار الاستعمال الطويل.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — الآثار الجانبية للكورتيكوستيرويدات",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 31"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000352",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "All of the following are side effects of steroids except:",
+     "options": "A. Hyperglycemia\nB. Infection\nC. Osteomalacia\nD. Peptic ulcer",
+     "answer": "C — Osteomalacia — معلّم مبسطًا في اختيار peptic ulcer.",
+     "explanation": "الكورتيكوستيرويدات تسبب فرط سكر الدم، وتزيد قابلية العدوى بكبح المناعة والالتهاب، وترفع خطر القرحة الهضمية/مضاعفاتها خاصة مع مضادات الالتهاب غير الستيرويدية (أما وحدها فزيادة الخطر أكثر تواضعًا وتحتاج تقييدًا). أثرها العظمي المميز هو هشاشة العظم (osteoporosis: نقص كتلة العظم وبنيته) لا لين العظم (osteomalacia: عيب تمعدن العظم غالبًا لنقص فيتامين D)، لذا osteomalacia هي المستثنى. يقارن بسؤالَي 337 و351 الموجودين عن هشاشة العظم وآثار الستيرويدات.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — الآثار الجانبية للكورتيكوستيرويدات",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 32 DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة Glucocorticoids and mineralocorticoids https://doc-reader-guide.com/lectures/3210)، 50 سؤالًا"
+      },
+      {
+       "type": "Other-Telegram",
+       "file": "هذه الدفعة الأسئلة 31–32 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 351–352 (لا تكرار حرفي",
+       "raw": "هذه الدفعة الأسئلة 31–32 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 351–352 (لا تكرار حرفي"
+      },
+      {
+       "type": "Other",
+       "file": "351 يقارن بـ339 و348 الموجودين، و352 يقارن بـ337 و351). معيب/مبسط معلّم في الجديد: 352 مبسط في peptic ulcer (خطر القرحة بالكورتيكوستيرويدات أوضح مع NSAIDs، ووحد",
+       "raw": "351 يقارن بـ339 و348 الموجودين، و352 يقارن بـ337 و351). معيب/مبسط معلّم في الجديد: 352 مبسط في peptic ulcer (خطر القرحة بالكورتيكوستيرويدات أوضح مع NSAIDs، ووحدها زيادة الخطر أكثر تواضعًا)"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3321",
+       "raw": "والمستثنى osteomalacia صحيح لأن الأثر العظمي المميز osteoporosis. المتبقي: 695 الأسئلة 33–50، ثم BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3321 وملف Dr El Gamal Questions 2025 من محاضرة 3210."
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000353",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "All of the following glucocorticoids lack mineralocorticoid activity, except:",
+     "options": "A. Beclomethasone\nB. Triamcinolone\nC. Prednisolone\nD. Dexamethasone",
+     "answer": "C — Prednisolone — معلّم مبسطًا في كلمة lack.",
+     "explanation": "Prednisolone يحتفظ بنشاط معدني قشري بسيط (نحو 0.8 بجداول القوة النسبية مقابل hydrocortisone/cortisol = 1)، فيمكن أن يسبب احتباس صوديوم وماء بدرجة أقل من hydrocortisone. أما dexamethasone وtriamcinolone فنشاطهما المعدني شبه معدوم، وbeclomethasone يستعمل غالبًا موضعيًا/مستنشقًا بنشاط جهازي ومعدني مهمل عمليًا؛ لذا lack هنا تقريب تعليمي بمعنى شبه معدوم لا صفر مطلق لكل مركب. يقارن بسؤالَي 347 و178 الموجودين عن النشاط المعدني النسبي.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — النشاط المعدني القشري النسبي",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 33"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000354",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which of the following antifungal drug can be used in the treatment of Cushing syndrome?",
+     "options": "A. Ketoconazole\nB. Fluconazole\nC. Itraconazole\nD. Miconazole",
+     "answer": "A — Ketoconazole.",
+     "explanation": "Ketoconazole مضاد فطريات آزولي يثبط إنزيمات تصنيع الستيرويدات المعتمدة على CYP في قشرة الكظر (منها خطوات تصنيع الكورتيزول)، فيخفض إنتاج الكورتيزول ويستعمل لعلاج فرط الكورتيزول في متلازمة كوشينغ حين تتعذر/تتأخر الجراحة أو لا تكفي، مع متابعة سمية الكبد والتداخلات الدوائية ومستويات الكورتيزول. أما fluconazole وitraconazole وmiconazole فلا تستعمل لهذا الغرض علاجيًا معتمدًا رغم انتمائها للآزولات. يقارن بسؤالَي 220 و291 الموجودين عن ketoconazole مثبطًا لتصنيع الكورتيكوستيرويدات/مخفضًا للكورتيزول، لكن جذعه واختياراته مختلفان فليس تكرارًا حرفيًا.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — مثبطات تصنيع الكورتيكوستيرويدات/علاج فرط الكورتيزول",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 34 DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة Glucocorticoids and mineralocorticoids https://doc-reader-guide.com/lectures/3210)، 50 سؤالًا"
+      },
+      {
+       "type": "Other-Telegram",
+       "file": "هذه الدفعة الأسئلة 33–34 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 353–354 (لا تكرار حرفي",
+       "raw": "هذه الدفعة الأسئلة 33–34 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 353–354 (لا تكرار حرفي"
+      },
+      {
+       "type": "Other",
+       "file": "353 يقارن بـ347 و178 الموجودين، و354 يقارن بـ220 و291 الموجودين بجذع واختيارات مختلفة). معيب/مبسط معلّم في الجديد: 353 مبسط في lack (النشاط المعدني شبه معدوم في",
+       "raw": "353 يقارن بـ347 و178 الموجودين، و354 يقارن بـ220 و291 الموجودين بجذع واختيارات مختلفة). معيب/مبسط معلّم في الجديد: 353 مبسط في lack (النشاط المعدني شبه معدوم في dexamethasone/triamcinolone ومهمل عمليًا في beclomethasone، بينما prednisolone نحو 0.8)"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3321",
+       "raw": "و354 وُضّح فيه أن ketoconazole يحتاج متابعة سمية الكبد والتداخلات. المتبقي: 695 الأسئلة 35–50، ثم BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3321 وملف Dr El Gamal Questions 2025 من محاضرة 3210."
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000355",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Glucocorticoids with mineralocorticoid activity is seen in:",
+     "options": "A. Triamcinolone\nB. Betamethasone\nC. Cortisol\nD. Dexamethasone",
+     "answer": "C — Cortisol.",
+     "explanation": "Cortisol (hydrocortisone) هو الجلوكوكورتيكويد الطبيعي، وله نشاط معدني قشري معتبر يُتخذ مرجعًا في جداول القوة النسبية (النشاط المعدني = 1)، لذا قد يسبب احتباس الصوديوم والماء وارتفاع الضغط ونقص البوتاسيوم عند فرطه أو استعماله جهازيًا بجرعات عالية. أما dexamethasone وbetamethasone وtriamcinolone فجلوكوكورتيكويدات قوية ذات نشاط معدني قشري شبه معدوم. يقارن بسؤالَي 347 و353 الموجودين عن النشاط المعدني النسبي، لكن جذعه واختياراته مختلفان فليس تكرارًا حرفيًا.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — النشاط المعدني القشري النسبي",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 35"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000356",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Corticosteroids cause all except:",
+     "options": "A. Muscular hypertrophy\nB. Peptic ulceration\nC. Psychosis\nD. Suppression of pituitary-adrenal axis",
+     "answer": "A — Muscular hypertrophy — معلّم مبسطًا في اختيار peptic ulceration.",
+     "explanation": "الكورتيكوستيرويدات الجهازية المزمنة هدمية للبروتين وتسبب ضمور العضلات القريبة وضعفها (proximal myopathy) لا تضخمها. وقد تزيد خطر القرحة الهضمية/مضاعفاتها، خاصة مع مضادات الالتهاب غير الستيرويدية (أما وحدها فزيادة الخطر أكثر تواضعًا وتحتاج تقييدًا)، وتسبب اضطرابات نفسية قد تبلغ الذهان خاصة بالجرعات العالية، وتكبح محور الوطاء-النخامية-الكظر (HPA) فيحدث قصور كظري ثانوي عند السحب الفجائي بعد استعمال مطول. يقارن بسؤالَي 339 و352 الموجودين عن آثار الستيرويدات والقرحة.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — الآثار الجانبية للكورتيكوستيرويدات",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 36 DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة Glucocorticoids and mineralocorticoids https://doc-reader-guide.com/lectures/3210)، 50 سؤالًا"
+      },
+      {
+       "type": "Other-Telegram",
+       "file": "هذه الدفعة الأسئلة 35–36 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 355–356 (لا تكرار حرفي",
+       "raw": "هذه الدفعة الأسئلة 35–36 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 355–356 (لا تكرار حرفي"
+      },
+      {
+       "type": "Other",
+       "file": "355 يقارن بـ347 و353 الموجودين، و356 يقارن بـ339 و352 الموجودين). معيب/مبسط معلّم في الجديد: 356 مبسط في peptic ulceration (خطر القرحة بالكورتيكوستيرويدات أوضح ",
+       "raw": "355 يقارن بـ347 و353 الموجودين، و356 يقارن بـ339 و352 الموجودين). معيب/مبسط معلّم في الجديد: 356 مبسط في peptic ulceration (خطر القرحة بالكورتيكوستيرويدات أوضح مع NSAIDs، ووحدها زيادة الخطر أكثر تواضعًا)"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3321",
+       "raw": "والمستثنى muscular hypertrophy صحيح لأن الأثر المميز ضمور العضلات القريبة وضعفها. المتبقي: 695 الأسئلة 37–50، ثم BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3321 وملف Dr El Gamal Questions 2025 من محاضرة 3210."
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000357",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "In Addison's disease drug to be given is:",
+     "options": "A. Hydrocortisone\nB. Betamethasone\nC. Prednisolone\nD. DOCA",
+     "answer": "A — Hydrocortisone — معلّم مبسطًا (التعويض الكامل يحتاج أيضًا mineralocorticoid).",
+     "explanation": "داء أديسون قصور كظري أولي بنقص الكورتيزول والألدوستيرون، والتعويض الجلوكوكورتيكويدي الأساسي هو hydrocortisone (الكورتيزول نفسه) لأنه يجمع نشاطًا جلوكوكورتيكويديًا ومعدنيًا قشريًا، ويُضاف عادة fludrocortisone لتعويض الألدوستيرون وحفظ الصوديوم والماء وضغط الدم؛ لذا السؤال مبسط إذ يختار دواءً واحدًا من الاختيارات. أما betamethasone وprednisolone فجلوكوكورتيكويدان بنشاط معدني شبه معدوم/بسيط ولا يغنيان عن التعويض المعدني، وDOCA (deoxycorticosterone acetate) معدني قشري قديم لا يعوض الكورتيزول. يقارن بسؤالَي 219 و121 الموجودين عن تعويض أديسون بالهيدروكورتيزون والفلودروكورتيزون، لكن جذعه واختياراته مختلفان فليس تكرارًا حرفيًا.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — تعويض قصور الكظر/داء أديسون",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 37"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000358",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Systemic glucocorticoids require particular caution in all of the following conditions EXCEPT:",
+     "options": "A. Diabetes mellitus\nB. Hypertension\nC. Eczematous skin disease treated topically\nD. Peptic ulcer disease",
+     "answer": "C. Eczematous skin disease treated topically",
+     "explanation": "الأمراض الجلدية الإكزيمية من دواعي الكورتيكوستيرويدات الموضعية، بينما تستدعي الستيرويدات الجهازية الحذر في السكري وارتفاع الضغط والقرحة الهضمية لأنها قد تفاقمها.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — موانع/محاذير الكورتيكوستيرويدات ودواعيها الجلدية",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 38 DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة Glucocorticoids and mineralocorticoids https://doc-reader-guide.com/lectures/3210)، 50 سؤالًا"
+      },
+      {
+       "type": "Other-Telegram",
+       "file": "هذه الدفعة الأسئلة 37–38 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 357–358 (لا تكرار حرفي",
+       "raw": "هذه الدفعة الأسئلة 37–38 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 357–358 (لا تكرار حرفي"
+      },
+      {
+       "type": "Other",
+       "file": "357 يقارن بـ219 و121 الموجودين، و358 يقارن بـ339 و351 و352 الموجودة). معيب/مبسط معلّم في الجديد: 357 مبسط (تعويض أديسون يحتاج hydrocortisone + fludrocortisone ع",
+       "raw": "357 يقارن بـ219 و121 الموجودين، و358 يقارن بـ339 و351 و352 الموجودة). معيب/مبسط معلّم في الجديد: 357 مبسط (تعويض أديسون يحتاج hydrocortisone + fludrocortisone عادة)"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3321",
+       "raw": "و358 معيب الصياغة (السكري وارتفاع الضغط والقرحة محاذير نسبية للستيرويدات الجهازية لا موانع مطلقة، والمستثنى المقصود eczematous skin disease). المتبقي: 695 الأسئلة 39–50، ثم BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3321 وملف Dr El Gamal Questions 2025 من محاضرة 3210."
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000359",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "All are side effects of steroids except:",
+     "options": "A. Skin atrophy\nB. Telangiectasia\nC. Folliculitis\nD. Photosensitivity",
+     "answer": "D — Photosensitivity.",
+     "explanation": "الكورتيكوستيرويدات الموضعية خاصة مع الاستعمال المطول أو القوي أو على مناطق رقيقة الجلد تسبب ترقق/ضمور الجلد (skin atrophy)، وبروز الشعيرات (telangiectasia)، والتهاب جريبات شبيهًا بحب الشباب (steroid folliculitis). أما الحساسية الضوئية فليست أثرًا مميزًا للكورتيكوستيرويدات، بل ترتبط بأدوية أخرى مثل بعض التتراسيكلينات والثيازيدات. يقارن بسؤالَي 351 و358 الموجودين عن هشاشة الجلد ودواعي الستيرويدات الجلدية.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — الآثار الجلدية للكورتيكوستيرويدات",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 39"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000360",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which of the following has the greatest mineralocorticoid potency?",
+     "options": "A. Aldosterone.\nB. DOCA.\nC. Fludrocortisone.\nD. Triamcinolone.",
+     "answer": "A. Aldosterone.",
+     "explanation": "الألدوستيرون هو الهرمون المعدني القشري الطبيعي الأقوى. للفلودروكورتيزون نشاط معدني قشري قوي لكنه أقل من الألدوستيرون في المقارنة النسبية المعتادة، وDOCA أضعف، بينما النشاط المعدني للتريامسينولون ضئيل جدًا.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — قوة النشاط المعدني القشري",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 40"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000361",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which is not true about beclomethasone?",
+     "options": "A. Indicated for chronic use\nB. Inhalational steroid\nC. Effective in acute asthma\nD. Predispose to fungal infections",
+     "answer": "C — Effective in acute asthma.",
+     "explanation": "Beclomethasone كورتيكوستيرويد مستنشق يستعمل علاجًا وقائيًا/مسيطرًا طويل الأمد في الربو المزمن لتقليل التهاب مجرى الهواء ونوبات التفاقم، ولا يستعمل منقذًا سريعًا في نوبة الربو الحادة؛ فالنوبة الحادة تعالج أساسًا بموسعات الشعب قصيرة المفعول مثل salbutamol مع الأكسجين والكورتيكوستيرويد الجهازي عند الحاجة. ومن آثاره الموضعية داء المبيضات الفموي/البلعومي وبحة الصوت، ويقل خطرها بالمضمضة بعد الاستنشاق واستعمال الحجرة الفاصلة. يقارن بسؤال 353 الموجود عن استعمال beclomethasone الموضعي/المستنشق.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — الكورتيكوستيرويدات المستنشقة",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 41"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000362",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "All of the following are correct about steroids except:",
+     "options": "A. Inhibit the release of arachidonic acid from vessel wall through action on phospholipase A\nB. Binds to the plasma membrane receptors and following internalization influence nuclear changes\nC. Inhibit vascular membrane permeability\nD. Increase glucose synthesis in liver",
+     "answer": "B — Binds to the plasma membrane receptors and following internalization influence nuclear changes — معلّم مبسطًا في صياغة الاختيار A.",
+     "explanation": "الآلية الكلاسيكية للكورتيكوستيرويدات أنها تعبر غشاء الخلية وترتبط بمستقبلات جلوكوكورتيكويدية داخل خلوية (سيتوبلازمية)، فينتقل المركب إلى النواة ويعدل نسخ الجينات، لا أنها ترتبط بمستقبلات غشاء بلازمي ثم تُدخَل لتؤثر في النواة على غرار بعض مستقبلات عوامل النمو؛ وإن وُجدت آثار سريعة غير جينومية عبر مسارات غشائية فليست الصورة الموصوفة هنا. وتكبح الستيرويدات تحرر حمض الأراكيدونيك بتثبيط phospholipase A2 عبر annexin-1/lipocortin (واختيار A مبسط إذ قال phospholipase A وخص جدار الوعاء)، فتقل البروستاجلاندينات واللوكوترينات ونفاذية الأوعية، وتزيد استحداث الجلوكوز في الكبد. يقارن بسؤال 181 الموجود عن كبح تحلل الفوسفوليبيدات وحمض الأراكيدونيك.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — آلية عمل الكورتيكوستيرويدات",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 42 DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة Glucocorticoids and mineralocorticoids https://doc-reader-guide.com/lectures/3210)، 50 سؤالًا"
+      },
+      {
+       "type": "Other-Telegram",
+       "file": "هذه الدفعة الأسئلة 39–42 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 359–362 (لا تكرار حرفي",
+       "raw": "هذه الدفعة الأسئلة 39–42 فقط. لا سؤال يعتمد على صورة، ولا إجابات في المصدر، ولا ملف/Telegram ظاهر. جديد هنا: 359–362 (لا تكرار حرفي"
+      },
+      {
+       "type": "Other",
+       "file": "359 يقارن بـ351 و358، و360 بـ216 و340 و347، و361 بـ353، و362 بـ181 الموجودة). معيب/مبسط معلّم في الجديد: 360 معيب/ملتبس (جذع «Most potent is» لا يحدد نوع النشاط",
+       "raw": "359 يقارن بـ351 و358، و360 بـ216 و340 و347، و361 بـ353، و362 بـ181 الموجودة). معيب/مبسط معلّم في الجديد: 360 معيب/ملتبس (جذع «Most potent is» لا يحدد نوع النشاط"
+      },
+      {
+       "type": "Other",
+       "file": "المقصود المعدني القشري aldosterone)",
+       "raw": "المقصود المعدني القشري aldosterone)"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3321",
+       "raw": "و362 مبسط في اختيار A (phospholipase A2 وتحرر حمض الأراكيدونيك لا يخص جدار الوعاء). المتبقي: 695 الأسئلة 43–50، ثم BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3321 وملف Dr El Gamal Questions 2025 من محاضرة 3210."
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000363",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which of the following is TRUE of adrenal suppression due to steroid therapy?",
+     "options": "A. It is not associated with atrophy of the adrenal glands\nB. It is less likely to occur in patients receiving inhaled steroids\nC. It should be expected in anyone receiving >5 mg prednisolone daily\nD. Following cessation, the stress response normalizes after 8 weeks",
+     "answer": "B — It is less likely to occur in patients receiving inhaled steroids — معلّم مبسطًا في الاختيارين C وD.",
+     "explanation": "الكورتيكوستيرويدات المستنشقة بالجرعات المعتادة تعرض جهازي أقل من الجهازية، فخطر كبح محور HPA وضمور قشرة الكظر أقل، وإن لم ينعدم مع الجرعات العالية المطولة. الكبح المزمن يرتبط بضمور القشرة، ولا يصح توقعه حتمًا في كل من يأخذ أكثر من 5 mg prednisolone يوميًا إذ يعتمد على الجرعة والمدة والتوقيت، واستعادة الاستجابة للضغط بعد الإيقاف قد تستغرق شهورًا لا 8 أسابيع ثابتة. يقارن بسؤالَي 123 و327 الموجودين عن كبح المحور وتقليله.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — كبح محور HPA",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 43"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000364",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Steroids are indicated in all of the following forms of tuberculosis except:",
+     "options": "A. Meningitis\nB. Pericarditis\nC. Ileo-caecal tuberculosis\nD. Adrenal involvement",
+     "answer": "C — Ileo-caecal tuberculosis.",
+     "explanation": "مع العلاج الفعال المضاد للدرن، للكورتيكوستيرويدات دور مساعد في التهاب السحايا الدرني، وحالات مختارة من التهاب التامور الدرني، وتعويضي عند إصابة الكظر وقصورها. أما درن اللفائفي والأعور فلا يستدعي الستيرويدات روتينيًا، وقد تفاقم العدوى دون علاج نوعي. يقارن بسؤال 97 الموجود عن استثناءات الستيرويدات في الدرن.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — الستيرويدات في الدرن",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 44"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000365",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "At same concentration of steroid which of the following is most potent?",
+     "options": "A. Ointment\nB. Cream\nC. Lotion\nD. Gel",
+     "answer": "A — Ointment.",
+     "explanation": "عند التركيز نفسه يكون المرهم عمومًا أقوى نفاذًا وفعالية لأنه دهني وحابس للرطوبة فيرطب الطبقة القرنية ويزيد امتصاص الستيرويد، بينما الكريم واللوشن والجل أقل حبسًا غالبًا. يقارن بسؤالَي 336 و341 الموجودين عن الستيرويدات الموضعية.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — المستحضرات الموضعية",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 45"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000366",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pathology",
+     "q": "Hyperaldosteronism causes all except:",
+     "options": "A. Hypernatremia\nB. Hypokalemia\nC. Hypertension\nD. Metabolic acidosis",
+     "answer": "D — Metabolic acidosis.",
+     "explanation": "فرط الألدوستيرون يزيد إعادة امتصاص الصوديوم والماء وطرح البوتاسيوم وأيونات الهيدروجين في الأنبوبة الجامعة، فيسبب ميلًا لفرط صوديوم الدم (غالبًا خفيفًا)، ونقص البوتاسيوم، وارتفاع الضغط، وقلاءً استقلابيًا لا حماضًا استقلابيًا. يقارن بسؤالَي 340 و360 الموجودين عن النشاط المعدني القشري.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — فرط الألدوستيرون",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 46"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000367",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Dose of dexamethasone given to mother in anticipated preterm delivery:",
+     "options": "A. 12 mg 12 hourly 2 doses\nB. 12 mg 24 hourly 4 doses\nC. 6 mg 24 hourly 2 doses\nD. 6 mg 12 hourly 4 doses",
+     "answer": "D — 6 mg 12 hourly 4 doses.",
+     "explanation": "النظام القياسي للديكساميثازون قبل الولادة لإنضاج رئة الجنين هو 6 mg عضليًا كل 12 ساعة لأربع جرعات. أما betamethasone فنظامه 12 mg عضليًا كل 24 ساعة لجرعتين. يقارن بسؤالَي 98 و124 الموجودين عن الستيرويدات قبل الولادة.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — إنضاج رئة الجنين",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 47"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000368",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pathology",
+     "q": "All of the following are seen in adrenal insufficiency except?",
+     "options": "A. Hyperkalemia\nB. Fever\nC. Weight gain\nD. Postural hypotension",
+     "answer": "C — Weight gain — معلّم مبسطًا في اختيار الحمى.",
+     "explanation": "قصور الكظر الأولي يسبب نقص الألدوستيرون والكورتيزول، فيحدث فرط بوتاسيوم الدم، وفقد صوديوم وماء، وانخفاض ضغط وضعي، وفقد وزن لا زيادته. الحمى ليست علامة أساسية لقصور الكظر بذاته لكنها قد تظهر في الأزمة الكظرية أو بسبب العدوى المحرضة لها. يقارن بسؤالَي 342 و357 الموجودين عن قصور الكظر وأديسون.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — قصور الكظر",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 48"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000369",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Steroids are used in all of the following conditions except?",
+     "options": "A. Chronic Lymphoid Leukemia\nB. Hodgkin's lymphoma\nC. Multiple myeloma\nD. Kaposi's sarcoma",
+     "answer": "D — Kaposi's sarcoma.",
+     "explanation": "الكورتيكوستيرويدات جزء من علاجات بعض الأورام اللمفاوية واللوكيميا اللمفاوية والورم النقوي المتعدد لفعلها المضاد لللمفاويات والبلازماويات. أما ساركوما كابوزي فهي ورم وعائي مرتبط بفيروس HHV-8 وكبت المناعة، والستيرويدات قد تفاقمها أو تحرضها ولا تستعمل لعلاجها. يقارن بسؤال 104 الموجود عن الستيرويدات في الأورام.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — استعمالات الستيرويدات في الأورام",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 49"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000370",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which of the following regimen of antenatal steroids is preferred for fetal lung maturation?",
+     "options": "A. Dexamethasone 6 mg 12 hourly 4 doses\nB. Betamethasone 6 mg 12 hourly 4 doses\nC. Dexamethasone 12 mg 12 hourly 4 doses\nD. Betamethasone 12 mg 12 hourly 4 doses",
+     "answer": "A — Dexamethasone 6 mg 12 hourly 4 doses — معلّم مبسطًا في كلمة preferred.",
+     "explanation": "بين الاختيارات هذا هو النظام الصحيح الوحيد: dexamethasone ‏6 mg عضليًا كل 12 ساعة لأربع جرعات. والنظام القياسي البديل betamethasone ‏12 mg عضليًا كل 24 ساعة لجرعتين، وهو غير معروض هنا؛ فكلمة «المفضل» مبسطة إذ كلا النظامين القياسيين مقبول. يقارن بسؤال 367 الجديد وسؤالَي 98 و124 الموجودين.",
+     "lesson": "Glucocorticoids and mineralocorticoids (محاضرة Pharmacology 3210) — إنضاج رئة الجنين",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/695",
+       "raw": "DocReader Dr El Gamal MCQs 2025 https://doc-reader-guide.com/mcq-quizzes/695 (داخل محاضرة https://doc-reader-guide.com/lectures/3210) — سؤال 50 DocReader BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3321 الأسئلة 5–8 من 15، داخل محاضرة Glucocorticoids and mineralocorticoids https://doc-reader-guide.com/lectures/3210. لا سؤال يعتمد على صورة، ولا إجابات في المصدر. سؤال 5 (ulcerative colitis والجلوكوكورتيكويدات طويلًا — toxic effect: osteoporosis) = سؤال 114 الموجود حرفيًا"
+      },
+      {
+       "type": "Other",
+       "file": "الإجابة D. سؤال 6 (zona fasciculata — cortisol) = سؤال 115 الموجود حرفيًا",
+       "raw": "الإجابة D. سؤال 6 (zona fasciculata — cortisol) = سؤال 115 الموجود حرفيًا"
+      },
+      {
+       "type": "Other",
+       "file": "الإجابة B. سؤال 7 (corticosteroids useful except Cushing syndrome) = سؤال 116 الموجود حرفيًا",
+       "raw": "الإجابة B. سؤال 7 (corticosteroids useful except Cushing syndrome) = سؤال 116 الموجود حرفيًا"
+      },
+      {
+       "type": "Other",
+       "file": "الإجابة C. [في نظيره الموجود تظليل المصدر الأصلي B خاطئ ومفتاحه C صحيح، وهو مصحح وموثق هناك.] سؤال 8 (adverse effects of glucocorticoid therapy except hypotensi",
+       "raw": "الإجابة C. [في نظيره الموجود تظليل المصدر الأصلي B خاطئ ومفتاحه C صحيح، وهو مصحح وموثق هناك.] سؤال 8 (adverse effects of glucocorticoid therapy except hypotension) = سؤال 117 الموجود حرفيًا"
+      },
+      {
+       "type": "Other",
+       "file": "الإجابة C. [مبسط في كلمة commonly: glaucoma والاضطرابات الانفعالية والوذمة الطرفية آثار ممكنة/معروفة، لكن تواترها يختلف بحسب الجرعة والمدة وطريق الإعطاء",
+       "raw": "الإجابة C. [مبسط في كلمة commonly: glaucoma والاضطرابات الانفعالية والوذمة الطرفية آثار ممكنة/معروفة، لكن تواترها يختلف بحسب الجرعة والمدة وطريق الإعطاء"
+      },
+      {
+       "type": "Other",
+       "file": "والمستثنى الواضح انخفاض الضغط، إذ تميل الجلوكوكورتيكويدات لرفعه.] الجديد في هذه الدفعة: صفر",
+       "raw": "والمستثنى الواضح انخفاض الضغط، إذ تميل الجلوكوكورتيكويدات لرفعه.] الجديد في هذه الدفعة: صفر"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "الأسئلة الأربعة كلها تكرارات حرفية لأسئلة موجودة بإجاباتها وتعليلاتها العربية. المتبقي: BASMAGA 3321 الأسئلة 9–15، وملف Dr El Gamal Questions 2025 لتوثيق Telegr",
+       "raw": "الأسئلة الأربعة كلها تكرارات حرفية لأسئلة موجودة بإجاباتها وتعليلاتها العربية. المتبقي: BASMAGA 3321 الأسئلة 9–15، وملف Dr El Gamal Questions 2025 لتوثيق Telegram. ### توثيق دفعة محاضرة Pharmacology 3210 — BASMAGA Quiz 2026 ‏3321 الأسئلة 9–11 (لا جديد"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3321",
+       "raw": "لم تُعد كتابة التكرارات) DocReader BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3321 الأسئلة 9–11 من 15، داخل محاضرة Glucocorticoids and mineralocorticoids https://doc-reader-guide.com/lectures/3210. لا سؤال يعتمد على صورة، ولا إجابات في المصدر. سؤال 9 (osteoporosis due to glucocorticoids — mechanism) = سؤال 118 الموجود حرفيًا باختياراته الخمسة نفسها"
+      },
+      {
+       "type": "Other",
+       "file": "معلّم معيبًا: لا إجابة وحيدة نظيفة، إذ A (زيادة طرح الكالسيوم) وB (تثبيط امتصاص الكالسيوم) وE (نقص تصنيع الكولاجين/تثبيط بناء العظم) كلها آليات حقيقية لهشاشة ال",
+       "raw": "معلّم معيبًا: لا إجابة وحيدة نظيفة، إذ A (زيادة طرح الكالسيوم) وB (تثبيط امتصاص الكالسيوم) وE (نقص تصنيع الكولاجين/تثبيط بناء العظم) كلها آليات حقيقية لهشاشة العظم الستيرويدية، بل تثبيط تكوين العظم ونقص الكولاجين هو الآلية المركزية"
+      },
+      {
+       "type": "Other",
+       "file": "مفتاح المصدر الأصلي في سؤال 118 هو B وأبقي مع التنبيه، فلا يصح اعتماد E وحدها ولا B وحدها إجابةً وحيدة. سؤال 10 (child, high-dose inhaled corticosteroids — adve",
+       "raw": "مفتاح المصدر الأصلي في سؤال 118 هو B وأبقي مع التنبيه، فلا يصح اعتماد E وحدها ولا B وحدها إجابةً وحيدة. سؤال 10 (child, high-dose inhaled corticosteroids — adverse effect of particular concern: growth suppression) = سؤال 119 الموجود حرفيًا"
+      },
+      {
+       "type": "Other",
+       "file": "الإجابة C. سؤال 11 (Addison disease on hydrocortisone, dehydration/hyponatremia — add fludrocortisone) = سؤال 121 الموجود حرفيًا",
+       "raw": "الإجابة C. سؤال 11 (Addison disease on hydrocortisone, dehydration/hyponatremia — add fludrocortisone) = سؤال 121 الموجود حرفيًا"
+      },
+      {
+       "type": "Other",
+       "file": "الإجابة B. الجديد في هذه الدفعة: صفر",
+       "raw": "الإجابة B. الجديد في هذه الدفعة: صفر"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3321",
+       "raw": "الأسئلة الثلاثة كلها تكرارات حرفية لأسئلة موجودة بإجاباتها وتعليلاتها العربية. المتبقي: BASMAGA 3321 الأسئلة 12–15، وملف Dr El Gamal Questions 2025 لتوثيق Telegram. ### توثيق نهاية محاضرة Pharmacology 3210 — BASMAGA Quiz 2026 ‏3321 الأسئلة 12–15 (تكرارات، لم تُعد كتابتها) DocReader BASMAGA Quiz 2026 https://doc-reader-guide.com/mcq-quizzes/3321 (داخل محاضرة Pharmacology 3210 Glucocorticoids and mineralocorticoids https://doc-reader-guide.com/lectures/3210)، الأسئلة 12–15 ختام العنصر (15 سؤالًا). لا سؤال يعتمد على صورة، ولا إجابات في المصدر. الجديد في هذه الدفعة: صفر"
+      },
+      {
+       "type": "Other",
+       "file": "الأسئلة الأربعة كلها تكرارات حرفية لأسئلة موجودة بإجاباتها وتعليلاتها العربية: سؤال 12 (most likely HPA suppression, slow taper — 10 mg prednisone daily for 3 m",
+       "raw": "الأسئلة الأربعة كلها تكرارات حرفية لأسئلة موجودة بإجاباتها وتعليلاتها العربية: سؤال 12 (most likely HPA suppression, slow taper — 10 mg prednisone daily for 3 months) = سؤال 123 الموجود حرفيًا"
+      },
+      {
+       "type": "Other",
+       "file": "الإجابة B. سؤال 13 (preterm labor, fetal lung maturation — betamethasone) = سؤال 124 الموجود حرفيًا",
+       "raw": "الإجابة B. سؤال 13 (preterm labor, fetal lung maturation — betamethasone) = سؤال 124 الموجود حرفيًا"
+      },
+      {
+       "type": "Other",
+       "file": "الإجابة A. سؤال 14 (50-year-old woman, chronic glucocorticoid osteoporosis — decreased calcium absorption and inhibition of collagen formation) = سؤال 179 الموج",
+       "raw": "الإجابة A. سؤال 14 (50-year-old woman, chronic glucocorticoid osteoporosis — decreased calcium absorption and inhibition of collagen formation) = سؤال 179 الموجود حرفيًا"
+      },
+      {
+       "type": "Other",
+       "file": "الإجابة B. مبسط معلّم: «primary cause» اختصار تعليمي",
+       "raw": "الإجابة B. مبسط معلّم: «primary cause» اختصار تعليمي"
+      },
+      {
+       "type": "Other",
+       "file": "هشاشة العظم الستيرويدية متعددة الآليات (تثبيط بناء العظم والكولاجين مركزي، مع نقص امتصاص الكالسيوم وزيادة طرحه)، كما وُثق في سؤال 118 المعيب. سؤال 15 (anti-infl",
+       "raw": "هشاشة العظم الستيرويدية متعددة الآليات (تثبيط بناء العظم والكولاجين مركزي، مع نقص امتصاص الكالسيوم وزيادة طرحه)، كما وُثق في سؤال 118 المعيب. سؤال 15 (anti-inflammatory action — blocking break down of phospholipids) = سؤال 181 الموجود حرفيًا"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://t.me/DocReader_Guide_Data/4617",
+       "raw": "الإجابة D (تثبيط phospholipase A2 عبر lipocortin/annexin-1). بذلك اكتمل عنصر BASMAGA 3321 ومحاضرة 3210 كل عناصر Questions(5) عدا ملف Dr El Gamal Questions 2025 على Telegram https://t.me/DocReader_Guide_Data/4617 (فُتح للتوثيق فقط ولم يُنزّل بعد)"
+      },
+      {
+       "type": "Practical-excluded-flag",
+       "file": "https://doc-reader-guide.com/lectures/3171",
+       "raw": "واكتملت محاضرات Endocrine Pharmacology الأربع عدا Written 1309 المعطّل في 3207. ### توثيق Endocrine Pharmacology Practical 3171 صفحة Endocrine Pharmacology Practical https://doc-reader-guide.com/lectures/3171 ظهر فيها حرفيًا: «No sources have been added yet»"
+      },
+      {
+       "type": "Practical-excluded-flag",
+       "file": "https://t.me/DocReader_Guide_Practical/1102",
+       "raw": "لا عناصر Questions ولا جديد مرقم منها. للسياق: اكتمل Endocrine Pathology Practical 3169 وعنصر Quiz فيه يفتح https://t.me/DocReader_Guide_Practical/1102 ولم يُنزّل بعد"
+      },
+      {
+       "type": "Practical-excluded-flag",
+       "file": "https://doc-reader-guide.com/written-quizzes/1366",
+       "raw": "وEndocrine Exams & Collections Practical 3173 فيه Practical 2025 https://doc-reader-guide.com/written-quizzes/1366 ولم يُقرأ بعد. إجماليات Endocrine دون تغيير: Anatomy 168 + Physiology 650 + Histology 200 + Biochemistry 252 + Pathology 142 + Pharmacology 370 = 1,782 سؤالًا."
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Glucocorticoids and mineralocorticoids"
+  },
+  {
+   "index": 35,
+   "module": "Endocrine",
+   "subject": "Pharmacology",
+   "doctor_name_as_written": "Dr El Gamal",
+   "name_evidence": "DocReader item title as shown: Dr El Gamal | Pituitary hormones (Dr El Gamal Questions 2025 file)",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "4616",
+   "quiz_url": "",
+   "questions_in_file_documented": "",
+   "unique_counted_questions_documented": "2",
+   "matched_count": 2,
+   "question_ids": [
+    "END-PHAR-000371",
+    "END-PHAR-000372"
+   ],
+   "extracted_questions": [
+    {
+     "id": "END-PHAR-000371",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Which of the following statements about octreotide is true?",
+     "options": "A. Stimulates growth hormone\nB. Used in secretory diarrhea\nC. Used orally\nD. Contraindicated in acromegaly",
+     "answer": "B — Used in secretory diarrhea.",
+     "explanation": "الأوكتريوتيد نظير سوماتوستاتين يثبط إفراز هرمونات الجهاز الهضمي والبنكرياس، فيفيد في الإسهال الإفرازي المصاحب لأورام مثل VIPoma والكارسينويد، وهو علاج لضخامة الأطراف لا مضاد استطباب فيها، ويعطى حقنًا لا فمويًا عادة. يقارن بسؤال 94 الموجود بصيغة EXCEPT.",
+     "lesson": "Anterior and posterior pituitary hormones and their role — Pituitary hormones (محاضرة Pharmacology 3206) — octreotide uses",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "pituitary (1).pdf",
+       "raw": "pituitary (1).pdf — Telegram https://t.me/DocReader_Guide_Data/4616 — صفحة PDF 2، سؤال 7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "END-PHAR-000372",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "endocrine",
+     "subject": "Pharmacology",
+     "q": "Octreotide is used for:",
+     "options": "A. Acromegaly\nB. Osteoarthritis\nC. Pancreatitis\nD. Constipation",
+     "answer": "A — Acromegaly.",
+     "explanation": "يثبط الأوكتريوتيد إفراز هرمون النمو من ورم النخامية فيخفض GH وIGF-1 في ضخامة الأطراف؛ وليس علاجًا لالتهاب المفاصل العظمي أو الإمساك، وقد يسبب اضطرابًا هضميًا وحصيات مرارية. يقارن بسؤال 224 الموجود باختيارات مختلفة.",
+     "lesson": "Anterior and posterior pituitary hormones and their role — Pituitary hormones (محاضرة Pharmacology 3206) — octreotide in acromegaly",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "pituitary (1).pdf",
+       "raw": "pituitary (1).pdf — Telegram https://t.me/DocReader_Guide_Data/4616 — صفحتا PDF 2–3، سؤال 8"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Pituitary hormones (Dr El Gamal Questions 2025 file)"
+  },
+  {
+   "index": 36,
+   "module": "Endocrine",
+   "subject": "Pharmacology",
+   "doctor_name_as_written": "Dr El Gamal",
+   "name_evidence": "DocReader item title as shown: Dr El Gamal | Glucocorticoids and mineralocorticoids (Dr El Gamal Questions 2025 file)",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "4617",
+   "quiz_url": "",
+   "questions_in_file_documented": "",
+   "unique_counted_questions_documented": "0",
+   "matched_count": 0,
+   "question_ids": [],
+   "extracted_questions": [],
+   "notes": "Glucocorticoids and mineralocorticoids (Dr El Gamal Questions 2025 file)"
+  }
+ ]
+}

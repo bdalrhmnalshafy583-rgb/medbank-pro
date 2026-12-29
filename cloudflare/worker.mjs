@@ -1,4 +1,4 @@
-import { access, currentAccess, allowedModule } from './access.mjs';
+import { access, currentAccess, allowedModule, SEMESTER2_MODULES, semester2State } from './access.mjs';
 const firebaseProject = 'elshafey-medbank';
 const model = '@cf/openai/gpt-oss-20b';
 const noStore = { 'Cache-Control': 'no-store' };
@@ -513,7 +513,9 @@ async function authenticatedApi(request, env) {
     if ([403, 404].includes(profileResponse.status)) return empty(403);
     if (!profileResponse.ok) return empty(503);
     const { fields } = await profileResponse.json();
-    if (!currentAccess(fields) || (!personalStudy && !allowedModule(fields, context.module)) ||
+    const semester2 = !personalStudy && SEMESTER2_MODULES.includes(context.module)
+      ? await semester2State(token, env, { Authorization: `Bearer ${token}` }) : {};
+    if (!currentAccess(fields) || (!personalStudy && !allowedModule(fields, context.module, semester2)) ||
         !fields.devices?.arrayValue?.values?.some(item => item.stringValue === request.headers.get('X-Device-Id'))) return empty(403);
 
     const { success } = await env.TUTOR_LIMIT.limit({ key: uid });

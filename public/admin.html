@@ -450,6 +450,9 @@
       <button class="btn btn-secondary" id="tab-btn-cms" onclick="switchAdminTab('cms')" style="padding: 10px 20px; font-weight: 800; font-size: 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px;">
         📝 إدارة المحتوى والأسئلة الفورية (Live CMS)
       </button>
+      <button class="btn btn-secondary" id="tab-btn-semester2" onclick="switchAdminTab('semester2')" style="padding: 10px 20px; font-weight: 800; font-size: 14px; border-radius: 12px; display: flex; align-items: center; gap: 8px;">
+        🔒 موديولات الترم الثاني (مخفية)
+      </button>
     </div>
 
     <!-- VIEW 1: STUDENTS MANAGEMENT -->
@@ -700,6 +703,33 @@
 
       </div>
     </div> <!-- END VIEW 2: CMS -->
+
+    <!-- VIEW 3: SEMESTER-2 MODULES (HIDDEN BY DEFAULT) -->
+    <div id="view-semester2" style="display: none;">
+      <div style="background: linear-gradient(135deg, rgba(212, 168, 74, 0.18) 0%, rgba(20, 24, 32, 0.8) 100%); border: 1.5px solid #d4a84a; border-radius: 16px; padding: 18px 24px; margin-bottom: 24px;">
+        <h2 style="font-size: 1.25rem; font-weight: 800; color: #d4a84a; margin-bottom: 6px;">🔒 موديولات الترم الثاني — مخفية افتراضيًا حتى بداية فبراير</h2>
+        <p style="font-size: 13px; color: var(--text-muted); margin: 0; line-height: 1.8;">
+          الطالب العادي لا يرى المحتوى ولا يقدر يفتحه من أي تطبيق. التفعيل العام يفتح الموديول لكل المشتركين الفعّالين،
+          والتفعيل الفردي يفتحه لطالب بعينه فقط، وأنت كأدمن تقدر تعاينه دائمًا.
+          التفعيل هنا لا يغيّر باقة أي طالب ولا اشتراكه (لا يمس package أو visibleModules).
+        </p>
+        <div id="semester2-status" role="status" style="font-size: 12px; margin-top: 10px; color: #5ba3c0;">جاري قراءة حالة التفعيل…</div>
+      </div>
+
+      <div class="card" style="margin-bottom: 24px;">
+        <h3 style="font-size: 16px; font-weight: 800; margin-bottom: 6px;">🌍 التفعيل العام (لكل الطلاب)</h3>
+        <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 14px;">كل موديول لوحده. الإيقاف يخفيه فورًا عن الطلاب (من فُعّل له فرديًا يفضل مفتوحًا له).</p>
+        <div id="semester2-global-list"></div>
+      </div>
+
+      <div class="card">
+        <h3 style="font-size: 16px; font-weight: 800; margin-bottom: 6px;">👤 التفعيل لطالب بعينه</h3>
+        <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 14px;">اختار الطالب وعلّم على الموديولات اللي تفتح له هو بس، حتى لو التفعيل العام مقفول.</p>
+        <select id="semester2-user-select" onchange="renderSemester2Admin()" style="width: 100%; max-width: 520px; padding: 9px; background: #0b1120; border: 1px solid var(--border); border-radius: 8px; color: #fff; margin-bottom: 14px;"></select>
+        <div id="semester2-user-list"></div>
+        <button class="btn btn-emerald" id="semester2-user-save" onclick="saveSemester2ForUser()" style="margin-top: 14px; font-weight: 800;">💾 حفظ تفعيل الطالب</button>
+      </div>
+    </div> <!-- END VIEW 3: SEMESTER2 -->
   </div>
 
   <!-- FIREBASE CONFIG MODAL -->
@@ -750,7 +780,7 @@
         </div>
         <div>
           <label style="font-size: 11px; color: var(--text-muted); display: block; margin-bottom: 4px;">رقم الواتساب:</label>
-          <input type="text" id="sim-phone" style="width: 100%; padding: 7px; background: #0b1120; border: 1px solid var(--border); border-radius: 6px; color: #fff; font-size: 12px;" value="01098765432">
+          <input type="text" id="sim-phone" style="width: 100%; padding: 7px; background: #0b1120; border: 1px solid var(--border); border-radius: 6px; color: #fff; font-size: 12px;" value="01000000000">
         </div>
       </div>
 
@@ -758,7 +788,7 @@
       <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px;">
         <div>
           <label style="font-size: 11px; color: var(--text-muted); display: block; margin-bottom: 4px;">البريد الإلكتروني الوهمي:</label>
-          <input type="text" id="sim-email" style="width: 100%; padding: 7px; background: #0b1120; border: 1px solid var(--border); border-radius: 6px; color: #fff; font-size: 11px; font-family: monospace;" value="test_student_1@medbank.pro">
+          <input type="text" id="sim-email" style="width: 100%; padding: 7px; background: #0b1120; border: 1px solid var(--border); border-radius: 6px; color: #fff; font-size: 11px; font-family: monospace;" value="demo@example.invalid">
         </div>
         <div>
           <label style="font-size: 11px; color: var(--text-muted); display: block; margin-bottom: 4px;">الباقة:</label>
@@ -1134,14 +1164,112 @@
     function switchAdminTab(tab) {
       document.getElementById('view-students').style.display = (tab === 'students') ? 'block' : 'none';
       document.getElementById('view-cms').style.display = (tab === 'cms') ? 'block' : 'none';
+      document.getElementById('view-semester2').style.display = (tab === 'semester2') ? 'block' : 'none';
 
       document.getElementById('tab-btn-students').className = (tab === 'students') ? 'btn btn-primary' : 'btn btn-secondary';
       document.getElementById('tab-btn-cms').className = (tab === 'cms') ? 'btn btn-primary' : 'btn btn-secondary';
+      document.getElementById('tab-btn-semester2').className = (tab === 'semester2') ? 'btn btn-primary' : 'btn btn-secondary';
 
       if (tab === 'cms') {
         populateCmsSubjects();
         populateCmsQSubjects();
         listenToCurriculumOverrides();
+      }
+      if (tab === 'semester2') {
+        listenSemester2Config();
+        renderSemester2Admin();
+      }
+    }
+
+    // ---- Semester-2 hidden modules (admin switches) ----
+    // Global: config/semester2.enabledModules. Per student:
+    // users/{uid}.semester2Modules. Neither touches package/visibleModules.
+    const SEMESTER2_QUESTION_COUNTS = { git: 3106, metabolism: 1819, endocrine: 1919, reproductive: 2787, others: 498 };
+    let semester2GlobalEnabled = [];
+    let semester2ConfigListening = false;
+    const semester2Catalog = () => moduleCatalog.filter(item => item.semester === 2);
+
+    function listenSemester2Config() {
+      if (!db || semester2ConfigListening) return;
+      semester2ConfigListening = true;
+      db.collection('config').doc('semester2').onSnapshot(doc => {
+        const enabled = doc.exists ? doc.data().enabledModules : [];
+        semester2GlobalEnabled = Array.isArray(enabled) ? enabled : [];
+        renderSemester2Admin();
+      }, err => {
+        semester2ConfigListening = false;
+        const el = document.getElementById('semester2-status');
+        if (el) el.textContent = '❌ تعذّرت قراءة حالة التفعيل: ' + err.message;
+      });
+    }
+
+    function semester2Row(item, checked, onchange, badge) {
+      return `<label style="display:flex;align-items:center;gap:12px;padding:12px;border-bottom:1px solid var(--border);cursor:pointer">
+        <input type="checkbox" ${checked ? 'checked' : ''} onchange="${onchange}" style="width:18px;height:18px">
+        <span style="font-size:20px">${item.icon}</span>
+        <span dir="ltr" style="font-weight:800">${item.name}</span>
+        <small style="color:var(--text-muted)">${(SEMESTER2_QUESTION_COUNTS[item.id] || 0).toLocaleString('en')} سؤال</small>
+        <small style="margin-inline-start:auto;color:${checked ? '#4db88a' : '#fb7185'};font-weight:700">${badge}</small>
+      </label>`;
+    }
+
+    function renderSemester2Admin() {
+      const globalList = document.getElementById('semester2-global-list');
+      if (!globalList) return;
+      globalList.innerHTML = semester2Catalog().map(item => {
+        const on = semester2GlobalEnabled.includes(item.id);
+        return semester2Row(item, on, `toggleSemester2Global('${item.id}', this.checked)`,
+          on ? 'مفعّل عمومًا ✓' : 'مخفي 🔒');
+      }).join('');
+      const status = document.getElementById('semester2-status');
+      if (status) status.textContent = semester2GlobalEnabled.length
+        ? 'المفعّل عمومًا الآن: ' + semester2GlobalEnabled.join(' · ')
+        : 'كل موديولات الترم الثاني مخفية عن الطلاب حاليًا.';
+      const select = document.getElementById('semester2-user-select');
+      const chosen = select.value;
+      select.innerHTML = allUsers.map(u =>
+        `<option value="${escapeAdminHtml(u.id)}">${escapeAdminHtml(u.displayName || u.email || u.id)}${u.email ? ' — ' + escapeAdminHtml(u.email) : ''}</option>`).join('')
+        || '<option value="">لا يوجد طلاب بعد</option>';
+      if (chosen && allUsers.some(u => u.id === chosen)) select.value = chosen;
+      const student = allUsers.find(u => u.id === select.value);
+      const granted = Array.isArray(student?.semester2Modules) ? student.semester2Modules : [];
+      document.getElementById('semester2-user-list').innerHTML = semester2Catalog().map(item =>
+        semester2Row(item, granted.includes(item.id), '', granted.includes(item.id) ? 'مفعّل له ✓' : 'مقفل له 🔒')
+          .replace('<input type="checkbox"', `<input type="checkbox" name="semester2-user-module" value="${item.id}"`)
+      ).join('');
+    }
+
+    async function toggleSemester2Global(id, enabled) {
+      const next = enabled
+        ? [...new Set([...semester2GlobalEnabled, id])]
+        : semester2GlobalEnabled.filter(item => item !== id);
+      try {
+        if (db) await db.collection('config').doc('semester2').set(
+          { enabledModules: next, updatedAt: firebase.firestore.FieldValue.serverTimestamp() }, { merge: true });
+        semester2GlobalEnabled = next;
+      } catch (err) {
+        alert('تعذّر حفظ التفعيل العام: ' + err.message);
+      }
+      renderSemester2Admin();
+    }
+
+    async function saveSemester2ForUser() {
+      const uid = document.getElementById('semester2-user-select').value;
+      const student = allUsers.find(u => u.id === uid);
+      if (!student) return alert('اختار طالبًا أولًا.');
+      const ids = [...document.querySelectorAll('[name="semester2-user-module"]:checked')].map(el => el.value);
+      const save = document.getElementById('semester2-user-save');
+      save.disabled = true;
+      try {
+        // Only the semester-2 grant changes; package/visibleModules untouched.
+        if (db) await db.collection('users').doc(uid).update({ semester2Modules: ids });
+        student.semester2Modules = ids;
+        alert(ids.length ? '✅ اتفعّل للطالب: ' + ids.join(' · ') : '🔒 اتقفلت كل موديولات الترم الثاني عن الطالب.');
+      } catch (err) {
+        alert('تعذّر الحفظ: ' + err.message);
+      } finally {
+        save.disabled = false;
+        renderSemester2Admin();
       }
     }
 
@@ -1766,6 +1894,7 @@
           return tB - tA;
         });
         renderUsersTable();
+        renderSemester2Admin();
       }, err => {
         console.error("Firestore users error:", err);
         const statusEl = document.getElementById('firebase-status');
@@ -1853,8 +1982,8 @@
         {
           id: 'mock_1',
           displayName: 'د. أحمد الشناوي',
-          email: 'ahmed.elshinawy@gmail.com',
-          whatsapp: '01012345678',
+          email: 'demo@example.invalid',
+          whatsapp: '01000000000',
           status: 'pending',
           package: 'BUNDLE',
           devices: ['DEV-8F4A-92C1'],
@@ -1864,8 +1993,8 @@
         {
           id: 'mock_2',
           displayName: 'د. سارة محمود',
-          email: 'sara.mahmoud@gmail.com',
-          whatsapp: '01123456789',
+          email: 'demo@example.invalid',
+          whatsapp: '01000000000',
           status: 'active',
           package: 'CVS',
           devices: ['DEV-33A1-BC02'],
@@ -2256,7 +2385,7 @@
           <input type="checkbox" name="modules" value="${item.id}" ${selected.includes(item) ? 'checked' : ''}>
           <span dir="ltr">${item.name}</span>${item.soon ? '<small style="color:#ffc861">Soon</small>' : ''}
         </label>`).join('')}
-        <div style="margin:14px 0;font-size:13px">الموديولات بعلامة Soon بتظهر للطالب من غير فتح المحتوى. لو شلت كل الاختيارات هتخفي كل الموديولات.</div>
+        <div style="margin:14px 0;font-size:13px">الموديولات بعلامة Soon بتظهر للطالب من غير فتح المحتوى؛ فتح محتوى الترم الثاني من تبويب «موديولات الترم الثاني» بس. لو شلت كل الاختيارات هتخفي كل الموديولات.</div>
         <button class="btn btn-emerald" type="submit">حفظ</button>
         <button class="btn btn-secondary" type="button">إلغاء</button>
         <output role="status"></output>
@@ -2270,8 +2399,9 @@
         save.disabled = true;
         const ids = new FormData(form).getAll('modules');
         const ready = moduleCatalog.filter(item => !item.soon && ids.includes(item.id));
-        const pkg = ready.length === 2 ? 'BUNDLE' : (ready[0]?.id || ids[0] || 'NONE').toUpperCase();
-        const changes = { visibleModules: ids, package: pkg };
+        const changes = { visibleModules: ids };
+        // Never rewrite the subscription package from Soon-only selections.
+        if (ready.length) changes.package = ready.length === 2 ? 'BUNDLE' : ready[0].id.toUpperCase();
         try {
           if (db) await db.collection('users').doc(userId).update(changes);
           else {

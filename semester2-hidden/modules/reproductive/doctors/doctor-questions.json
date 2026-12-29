@@ -1,0 +1,3772 @@
+{
+ "schema": 1,
+ "visibility": "hidden",
+ "status": "staging-not-published",
+ "module": "reproductive",
+ "title": "تجميعات دكاترة",
+ "modes": [
+  "practice",
+  "exam",
+  "revision",
+  "flashcard",
+  "lesson",
+  "mastery"
+ ],
+ "items_total": 10,
+ "items_included": 9,
+ "items": [
+  {
+   "index": 5,
+   "module": "Reproductive",
+   "subject": "Microbiology",
+   "doctor_name_as_written": "Dr. M. Morshdy",
+   "name_evidence": "source filename: 2nd year rep. micro. mcq bank Dr. M. Morshdy 2025.pdf; stored filename keeps Morshdy only",
+   "source_type": "Telegram file",
+   "status": "included",
+   "stored_file_name": "Reproductive Microbiology MCQ Bank Morshdy 2025.pdf",
+   "stored_path": "files/4th Semester/Reproductive/Reproductive Microbiology MCQ Bank Morshdy 2025.pdf",
+   "source_file_name_telegram": "2nd year rep. micro. mcq bank Dr. M. Morshdy 2025.pdf",
+   "telegram_url": "https://t.me/DocReader_Guide_Data/4476",
+   "quiz_id": "",
+   "quiz_url": "",
+   "questions_in_file_documented": "41",
+   "unique_counted_questions_documented": "0",
+   "matched_count": 41,
+   "question_ids": [
+    "REP-MICR-000001",
+    "REP-MICR-000002",
+    "REP-MICR-000003",
+    "REP-MICR-000004",
+    "REP-MICR-000005",
+    "REP-MICR-000006",
+    "REP-MICR-000007",
+    "REP-MICR-000008",
+    "REP-MICR-000009",
+    "REP-MICR-000010",
+    "REP-MICR-000011",
+    "REP-MICR-000018",
+    "REP-MICR-000020",
+    "REP-MICR-000021",
+    "REP-MICR-000022",
+    "REP-MICR-000023",
+    "REP-MICR-000024",
+    "REP-MICR-000025",
+    "REP-MICR-000026",
+    "REP-MICR-000027",
+    "REP-MICR-000028",
+    "REP-MICR-000029",
+    "REP-MICR-000030",
+    "REP-MICR-000037",
+    "REP-MICR-000038",
+    "REP-MICR-000039",
+    "REP-MICR-000040",
+    "REP-MICR-000041",
+    "REP-MICR-000042",
+    "REP-MICR-000043",
+    "REP-MICR-000044",
+    "REP-MICR-000045",
+    "REP-MICR-000046",
+    "REP-MICR-000047",
+    "REP-MICR-000048",
+    "REP-MICR-000049",
+    "REP-MICR-000050",
+    "REP-MICR-000051",
+    "REP-MICR-000057",
+    "REP-MICR-000058",
+    "REP-MICR-000059"
+   ],
+   "extracted_questions": [
+    {
+     "id": "REP-MICR-000001",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Neisseria gonorrhoeae causes:",
+     "options": "a. Urethritis | b. Conjunctivitis | c. Arthritis | d. All of the above",
+     "answer": "d",
+     "explanation": "يسبب التهاب الإحليل والملتحمة (خاصة الوليد) والتهاب مفاصل منتشر.",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 1، ص1"
+      },
+      {
+       "type": "Other-file",
+       "file": "نفسه في Reproductive Microbiology MCQ Bank Morshdy 2025.pdf",
+       "raw": "نفسه في Reproductive Microbiology MCQ Bank Morshdy 2025.pdf"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000002",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Test differentiating N. gonorrhoeae from N. meningitidis:",
+     "options": "a. Sugar fermentation | b. Coagulase | c. Oxidase | d. Urease",
+     "answer": "a",
+     "explanation": "التمييز بتخمير السكريات (gonococcus يخمر الجلوكوز فقط).",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 2، ص1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000003",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Selective media for isolation of N. gonorrhoeae:",
+     "options": "a. Thayer-Martin | b. Chocolate agar | c. Nutrient agar | d. Blood agar",
+     "answer": "a",
+     "explanation": "Thayer-Martin انتقائي بالمضادات.",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 3، ص1"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 1 في RPD Microbiology Written.pdf",
+       "raw": "Complete 1 في RPD Microbiology Written.pdf ص5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000004",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Enriched media for isolation of N. gonorrhoeae:",
+     "options": "a. Thayer-Martin | b. Chocolate agar | c. Nutrient agar | d. Mannitol salt agar",
+     "answer": "b",
+     "explanation": "Chocolate agar وسط مُغنٍ غير انتقائي.",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 4، ص1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000005",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Gonorrhea involves the following except:",
+     "options": "a. Male urethra | b. Female cervix | c. Prostate | d. Adult vagina",
+     "answer": "d",
+     "explanation": "مهبل البالغة مقاوم للحموضة والفلورا الطبيعية.",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 5، ص2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000006",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "N. gonorrhoeae organism is found in:",
+     "options": "a. Nasopharynx | b. Urethra | c. Oral cavity | d. Skin",
+     "answer": "b",
+     "explanation": "موضعه النموذجي الإحليل والجهاز التناسلي.",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 6، ص2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000007",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Virulence in gonococcus is due to:",
+     "options": "a. Pili | b. Cell membrane | c. Exotoxins | d. High motility",
+     "answer": "a",
+     "explanation": "الشعيرات للالتصاق ومقاومة البلعمة.",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 7، ص2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000008",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Gonorrhea is transmitted by which one of the following routes?",
+     "options": "b. Air-borne | c. Water-borne | d. Sexually transmitted venereal disease | e. Both a and c",
+     "answer": "d",
+     "explanation": "مرض منقول جنسيًا؛ ملحوظة: ترقيم الاختيارات في المصدر يبدأ من b (عيب طباعي).",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 8، ص2"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 2 في RPD Microbiology Written.pdf",
+       "raw": "Complete 2 في RPD Microbiology Written.pdf ص5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000009",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Difference between N. gonorrhoeae and N. meningitidis lies in:",
+     "options": "a. Glucose fermentation | b. Capsule formation | c. Lactose fermentation | d. Gram stain",
+     "answer": "b",
+     "explanation": "meningitidis له كبسولة ويخمر المالتوز أيضًا؛ كلاهما يخمر الجلوكوز فلا يصلح a فارقًا.",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 9، ص3"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000010",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Development of a vaccine against gonorrhea is difficult mainly because Neisseria gonorrhoeae shows:",
+     "options": "A. Extensive antigenic variation of pili and Opa proteins\nB. Production of a heat-stable enterotoxin\nC. Only one stable antigenic type\nD. Complete absence of surface antigens",
+     "answer": "A. Extensive antigenic variation of pili and Opa proteins",
+     "explanation": "يغير المكور البني مستضدات الشعيرات وبروتينات Opa باستمرار، فيفلت من المناعة ويصعب تطوير لقاح فعال ضده.",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 10، ص3"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000011",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "N. gonorrhoeae is cultured selectively on:",
+     "options": "a. Nutrient agar | b. Blood agar | c. Chocolate agar | d. Thayer-Martin media",
+     "answer": "d",
+     "explanation": "تكرار موضوعي لسؤال 3 بصياغة أخرى، أُبقي كما في المصدر.",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 12، ص3"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000018",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "All are bacterial causes of urethritis except:",
+     "options": "a. N. gonorrhoeae | b. Trichomonas vaginalis | c. Chlamydia trachomatis | d. Ureaplasma urealyticum",
+     "answer": "b",
+     "explanation": "Trichomonas طفيلي أولي لا بكتيريا.",
+     "lesson": "Sexually transmitted infections (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 11، ص3"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 13 في RPD Microbiology Written.pdf",
+       "raw": "Complete 13 في RPD Microbiology Written.pdf ص5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000020",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Which Haemophilus species requires only X growth factor?",
+     "options": "a. H. parainfluenzae | b. H. influenzae | c. H. ducreyi | d. H. parahaemolyticus",
+     "answer": "c",
+     "explanation": "ducreyi يحتاج X (hemin) فقط.",
+     "lesson": "Haemophilus ducreyi and chancroid (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 13، ص4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000021",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "All statements about chancroid agent are correct except:",
+     "options": "a. Small gram-negative rod | b. Requires X factor only | c. It is Haemophilus influenzae | d. Susceptible to azithromycin",
+     "answer": "c",
+     "explanation": "العامل H. ducreyi لا influenzae.",
+     "lesson": "Haemophilus ducreyi and chancroid (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 14، ص4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000022",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Haemophilus ducreyi is causative agent of:",
+     "options": "a. Hard chancre | b. Urethritis | c. Soft chancre | d. Granuloma inguinale",
+     "answer": "c",
+     "explanation": "القرحة الرخوة chancroid.",
+     "lesson": "Haemophilus ducreyi and chancroid (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 15، ص4"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 3 في RPD Microbiology Written.pdf",
+       "raw": "Complete 3 في RPD Microbiology Written.pdf ص5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000023",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Chancre (hard) is caused by:",
+     "options": "a. Treponema pallidum | b. Haemophilus influenzae | c. Haemophilus ducreyi | d. Chlamydia",
+     "answer": "a",
+     "explanation": "القرحة الصلبة في الزهري الأولي.",
+     "lesson": "Treponema pallidum and syphilis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 16، ص4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000024",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Each statement concerning Treponema is correct except:",
+     "options": "a. T. pallidum produces exotoxin stimulating adenylate cyclase | b. Cannot be grown on conventional media | c. Treponemas are normal oropharyngeal flora | d. Patients produce antibodies reacting with beef-heart cardiolipin",
+     "answer": "a",
+     "explanation": "لا ينتج exotoxin من هذا النوع.",
+     "lesson": "Treponema pallidum and syphilis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 17، ص5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000025",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Most reliable method for diagnosis of syphilis (among options):",
+     "options": "a. Bacterial culture on tissue culture | b. Gram stain | c. Screening with cardiolipin antigen antibody tests | d. Culture on nutrient agar",
+     "answer": "c",
+     "explanation": "بين الخيارات: الاختبارات المصلية؛ ملحوظة: التأكيد بالاختبارات التريبونيمية النوعية، والسؤال مبسّط.",
+     "lesson": "Treponema pallidum and syphilis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 18، ص5"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 4 في RPD Microbiology Written.pdf",
+       "raw": "Complete 4 في RPD Microbiology Written.pdf ص5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000026",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Each statement concerning VDRL is correct except:",
+     "options": "a. Antigen is inactivated T. pallidum | b. Usually positive in secondary syphilis | c. False positives more frequent than FTA-ABS | d. Titer declines with adequate therapy",
+     "answer": "a",
+     "explanation": "مستضد VDRL كارديوليبين لا تريبونيما معطلة.",
+     "lesson": "Treponema pallidum and syphilis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 20، ص6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000027",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Diseases caused by spirochetes except:",
+     "options": "a. Syphilis | b. Lyme disease | c. Relapsing fevers | d. Malta fever",
+     "answer": "d",
+     "explanation": "Malta fever من Brucella.",
+     "lesson": "Treponema pallidum and syphilis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 21، ص6"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 5 في RPD Microbiology Written.pdf",
+       "raw": "Complete 5 في RPD Microbiology Written.pdf ص5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000028",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Each statement concerning Treponema pallidum is correct EXCEPT:",
+     "options": "A. It has slender, regular spiral corkscrew-shaped cells\nB. Its periplasmic flagella lie beneath the outer membrane\nC. It cannot be stained by the Gram stain\nD. It grows readily on routine artificial culture media",
+     "answer": "D. It grows readily on routine artificial culture media",
+     "explanation": "اللولبية الشاحبة رفيعة حلزونية لا تُصبغ بغرام ولا تنمو بسهولة على أوساط صناعية روتينية.",
+     "lesson": "Treponema pallidum and syphilis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 22، ص6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000029",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "26-year-old female, genital ulcer, motile spirochetes not stained by Gram; recommended stain?",
+     "options": "a. ZN | b. Giemsa | c. Capsular | d. MB stain",
+     "answer": "b",
+     "explanation": "بين الخيارات Giemsa؛ الأفضل عمليًا dark-ground/immunofluorescence غير المذكورين.",
+     "lesson": "Treponema pallidum and syphilis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 23، ص7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000030",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Each statement concerning T. pallidum is correct except:",
+     "options": "a. Pathogenic treponemas not yet cultured in vitro | b. Microaerophilic | c. High lipid content (cardiolipin, cholesterol) | d. Multiply by mitosis",
+     "answer": "d",
+     "explanation": "تتكاثر بالانشطار الثنائي لا الانقسام الخيطي.",
+     "lesson": "Treponema pallidum and syphilis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 24، ص7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000037",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Each statement concerning C. trachomatis is correct except:",
+     "options": "a. Important cause of non-gonococcal urethritis | b. Cause of LGV | c. Important cause of subacute bacterial endocarditis | d. Important cause of conjunctivitis",
+     "answer": "c",
+     "explanation": "لا يسبب التهاب شغاف تحت حاد مهمًا.",
+     "lesson": "Chlamydia trachomatis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 19، ص5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000038",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Each statement concerning chlamydiae is correct except:",
+     "options": "a. Obligate intracellular parasites | b. Possess DNA and RNA | c. C. trachomatis has multiple serotypes | d. Can be cultivated on ordinary media",
+     "answer": "d",
+     "explanation": "لا تنمو على أوساط عادية.",
+     "lesson": "Chlamydia trachomatis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 25، ص7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000039",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "30-year-old man, urethral discharge, Gram stain neutrophils but no bacteria; most likely organism?",
+     "options": "a. T. pallidum | b. C. trachomatis | c. Candida albicans | d. Coxiella burnetii",
+     "answer": "b",
+     "explanation": "التهاب إحليل غير سيلاني نموذجي للكلاميديا.",
+     "lesson": "Chlamydia trachomatis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 26، ص8"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000040",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "LGV is caused by:",
+     "options": "a. C. trachomatis L1, L2, L3 | b. C. trachomatis D-K | c. T. pallidum | d. H. ducreyi",
+     "answer": "a",
+     "explanation": "الأنماط L1-L3 للورم الحبيبي اللمفي.",
+     "lesson": "Chlamydia trachomatis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 27، ص8"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 6 في RPD Microbiology Written.pdf",
+       "raw": "Complete 6 في RPD Microbiology Written.pdf ص5-6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000041",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "All true about HIV except:",
+     "options": "a. Lentivirus subfamily of Retroviridae | b. Causes AIDS | c. Enveloped dsDNA virus | d. Core contains reverse transcriptase, protease, integrase",
+     "answer": "c",
+     "explanation": "فيروس RNA أحادي الشريط مزدوج النسخ.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 28، ص8"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000042",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Symptom of HIV infection?",
+     "options": "a. Swollen lymph nodes | b. Fever | c. Tiredness | d. All of the above",
+     "answer": "d",
+     "explanation": "عدوى HIV الحادة والمزمنة قد تظهر بأعراض عامة غير نوعية كتضخم العقد اللمفاوية والحمى والإرهاق نتيجة تنشيط الجهاز المناعي وتكاثر الفيروس، ولذلك فكل الأعراض المذكورة محتملة والإجابة هي جميع ما سبق.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 29، ص9"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 7 في RPD Microbiology Written.pdf",
+       "raw": "Complete 7 في RPD Microbiology Written.pdf ص6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000043",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "A person has AIDS when:",
+     "options": "a. Exposure to HIV | b. HIV antibodies found | c. CD4 < 200 or opportunistic infections develop | d. HIV for 5 years",
+     "answer": "c",
+     "explanation": "تعريف AIDS المناعي/السريري.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 30، ص9"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000044",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "HIV-positive means:",
+     "options": "a. Antibodies against HIV or virus particles present in blood | b. Tested for HIV | c. High WBC count | d. Informed about HIV",
+     "answer": "a",
+     "explanation": "وجود أجسام مضادة أو الفيروس.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 31، ص9"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 12 في RPD Microbiology Written.pdf",
+       "raw": "Complete 12 في RPD Microbiology Written.pdf ص6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000045",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "HIV attacks which immune cell?",
+     "options": "a. RBCs | b. T cells | c. Platelets | d. Epithelial cells",
+     "answer": "b",
+     "explanation": "خلايا T المساعدة CD4 أساسًا.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 32، ص9"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000046",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "During acute HIV infection:",
+     "options": "a. Antibodies usually positive | b. Diagnosis by viral RNA/proviral DNA PCR or p24 detection | c. Diagnosis by anti-p24 | d. More susceptibility to opportunistic infections",
+     "answer": "b",
+     "explanation": "النافذة المصلية تستلزم RNA/p24.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 33، ص10"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 11 في RPD Microbiology Written.pdf",
+       "raw": "Complete 11 في RPD Microbiology Written.pdf ص6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000047",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "HIV infects and colonizes cells in:",
+     "options": "a. Immune system and CNS | b. Endocrine | c. Respiratory | d. GIT",
+     "answer": "a",
+     "explanation": "المناعي والعصبي المركزي.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 34، ص10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000048",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Most specific test for HIV detection (among options):",
+     "options": "a. CD4 count | b. PCR | c. WBC count | d. ELISA for p15 antigen",
+     "answer": "b",
+     "explanation": "PCR الأخص بين الخيارات؛ الفحص المسحي المعتاد immunoassay.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 35، ص10"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 8 في RPD Microbiology Written.pdf",
+       "raw": "Complete 8 في RPD Microbiology Written.pdf ص6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000049",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Mutation of HIV is responsible for:",
+     "options": "a. Drug resistance | b. Escape from immune system | c. Increased replication potential | d. All of the above",
+     "answer": "d",
+     "explanation": "إنزيم النسخ العكسي في HIV كثير الأخطاء فيولد طفرات متكررة، تمنح الفيروس مقاومة للأدوية، وتساعده على الإفلات من الأجسام المضادة والمناعة الخلوية، وقد تزيد قدرته على التكاثر، فكل العواقب المذكورة صحيحة.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 36، ص10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000050",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "HIV infects which of the following types of cells in the human body?",
+     "options": "a. Neurons | b. T helper cells | c. Macrophages | d. All of the above",
+     "answer": "d",
+     "explanation": "المقصود المصدر d؛ تصحيح: إصابة الخلايا العصبية غير مباشرة أساسًا عبر microglia/macrophages.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 37، ص10"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 9 في RPD Microbiology Written.pdf",
+       "raw": "Complete 9 في RPD Microbiology Written.pdf ص6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000051",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Mode of transmission of HIV?",
+     "options": "a. Blood | b. Sexual | c. Transplacentally | d. All of the above",
+     "answer": "d",
+     "explanation": "ينتقل HIV بثلاث طرق رئيسة هي الاتصال الجنسي، والدم ومشتقاته الملوثة أو أدوات الحقن المشتركة، ومن الأم إلى طفلها عبر المشيمة أو الولادة أو الرضاعة، ولذلك فجميع الطرق المذكورة صحيحة.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 38، ص11"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 10 في RPD Microbiology Written.pdf",
+       "raw": "Complete 10 في RPD Microbiology Written.pdf ص6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000057",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Where do oncogenic HPVs especially replicate?",
+     "options": "a. Brain | b. Liver | c. Cervix | d. Larynx",
+     "answer": "c",
+     "explanation": "عنق الرحم موضع السرطان المرتبط بـHPV.",
+     "lesson": "HPV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 39، ص11"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000058",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Vaccine recommended to female doctor in gynecology department?",
+     "options": "a. Measles | b. Oral polio | c. Inactivated polio | d. HPV vaccine",
+     "answer": "d",
+     "explanation": "لقاح HPV وقاية من سرطان عنق الرحم.",
+     "lesson": "HPV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 40، ص11"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000059",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Cancer with protective vaccines decreasing its incidence?",
+     "options": "a. Cancer cervix | b. Cancer lung | c. Cancer skin | d. Cancer stomach",
+     "answer": "a",
+     "explanation": "لقاح HPV يقلل سرطان عنق الرحم.",
+     "lesson": "HPV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 41، ص11"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "unanswered/duplicate copy of the answered Dr. M. Morshdy bank; 0 additional unique questions"
+  },
+  {
+   "index": 6,
+   "module": "Reproductive",
+   "subject": "Microbiology",
+   "doctor_name_as_written": "Dr. M. Morshdy",
+   "name_evidence": "source filename: answered 2nd year rep. micro. mcq bank Dr. M. Morshdy 2025.pdf; stored filename has no doctor name",
+   "source_type": "Telegram file",
+   "status": "included",
+   "stored_file_name": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+   "stored_path": "files/4th Semester/Reproductive/Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+   "source_file_name_telegram": "answered 2nd year rep. micro. mcq bank Dr. M. Morshdy 2025.pdf",
+   "telegram_url": "https://t.me/DocReader_Guide_Data/4477",
+   "quiz_id": "",
+   "quiz_url": "",
+   "questions_in_file_documented": "41",
+   "unique_counted_questions_documented": "41",
+   "matched_count": 41,
+   "question_ids": [
+    "REP-MICR-000001",
+    "REP-MICR-000002",
+    "REP-MICR-000003",
+    "REP-MICR-000004",
+    "REP-MICR-000005",
+    "REP-MICR-000006",
+    "REP-MICR-000007",
+    "REP-MICR-000008",
+    "REP-MICR-000009",
+    "REP-MICR-000010",
+    "REP-MICR-000011",
+    "REP-MICR-000018",
+    "REP-MICR-000020",
+    "REP-MICR-000021",
+    "REP-MICR-000022",
+    "REP-MICR-000023",
+    "REP-MICR-000024",
+    "REP-MICR-000025",
+    "REP-MICR-000026",
+    "REP-MICR-000027",
+    "REP-MICR-000028",
+    "REP-MICR-000029",
+    "REP-MICR-000030",
+    "REP-MICR-000037",
+    "REP-MICR-000038",
+    "REP-MICR-000039",
+    "REP-MICR-000040",
+    "REP-MICR-000041",
+    "REP-MICR-000042",
+    "REP-MICR-000043",
+    "REP-MICR-000044",
+    "REP-MICR-000045",
+    "REP-MICR-000046",
+    "REP-MICR-000047",
+    "REP-MICR-000048",
+    "REP-MICR-000049",
+    "REP-MICR-000050",
+    "REP-MICR-000051",
+    "REP-MICR-000057",
+    "REP-MICR-000058",
+    "REP-MICR-000059"
+   ],
+   "extracted_questions": [
+    {
+     "id": "REP-MICR-000001",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Neisseria gonorrhoeae causes:",
+     "options": "a. Urethritis | b. Conjunctivitis | c. Arthritis | d. All of the above",
+     "answer": "d",
+     "explanation": "يسبب التهاب الإحليل والملتحمة (خاصة الوليد) والتهاب مفاصل منتشر.",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 1، ص1"
+      },
+      {
+       "type": "Other-file",
+       "file": "نفسه في Reproductive Microbiology MCQ Bank Morshdy 2025.pdf",
+       "raw": "نفسه في Reproductive Microbiology MCQ Bank Morshdy 2025.pdf"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000002",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Test differentiating N. gonorrhoeae from N. meningitidis:",
+     "options": "a. Sugar fermentation | b. Coagulase | c. Oxidase | d. Urease",
+     "answer": "a",
+     "explanation": "التمييز بتخمير السكريات (gonococcus يخمر الجلوكوز فقط).",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 2، ص1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000003",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Selective media for isolation of N. gonorrhoeae:",
+     "options": "a. Thayer-Martin | b. Chocolate agar | c. Nutrient agar | d. Blood agar",
+     "answer": "a",
+     "explanation": "Thayer-Martin انتقائي بالمضادات.",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 3، ص1"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 1 في RPD Microbiology Written.pdf",
+       "raw": "Complete 1 في RPD Microbiology Written.pdf ص5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000004",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Enriched media for isolation of N. gonorrhoeae:",
+     "options": "a. Thayer-Martin | b. Chocolate agar | c. Nutrient agar | d. Mannitol salt agar",
+     "answer": "b",
+     "explanation": "Chocolate agar وسط مُغنٍ غير انتقائي.",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 4، ص1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000005",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Gonorrhea involves the following except:",
+     "options": "a. Male urethra | b. Female cervix | c. Prostate | d. Adult vagina",
+     "answer": "d",
+     "explanation": "مهبل البالغة مقاوم للحموضة والفلورا الطبيعية.",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 5، ص2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000006",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "N. gonorrhoeae organism is found in:",
+     "options": "a. Nasopharynx | b. Urethra | c. Oral cavity | d. Skin",
+     "answer": "b",
+     "explanation": "موضعه النموذجي الإحليل والجهاز التناسلي.",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 6، ص2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000007",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Virulence in gonococcus is due to:",
+     "options": "a. Pili | b. Cell membrane | c. Exotoxins | d. High motility",
+     "answer": "a",
+     "explanation": "الشعيرات للالتصاق ومقاومة البلعمة.",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 7، ص2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000008",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Gonorrhea is transmitted by which one of the following routes?",
+     "options": "b. Air-borne | c. Water-borne | d. Sexually transmitted venereal disease | e. Both a and c",
+     "answer": "d",
+     "explanation": "مرض منقول جنسيًا؛ ملحوظة: ترقيم الاختيارات في المصدر يبدأ من b (عيب طباعي).",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 8، ص2"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 2 في RPD Microbiology Written.pdf",
+       "raw": "Complete 2 في RPD Microbiology Written.pdf ص5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000009",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Difference between N. gonorrhoeae and N. meningitidis lies in:",
+     "options": "a. Glucose fermentation | b. Capsule formation | c. Lactose fermentation | d. Gram stain",
+     "answer": "b",
+     "explanation": "meningitidis له كبسولة ويخمر المالتوز أيضًا؛ كلاهما يخمر الجلوكوز فلا يصلح a فارقًا.",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 9، ص3"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000010",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Development of a vaccine against gonorrhea is difficult mainly because Neisseria gonorrhoeae shows:",
+     "options": "A. Extensive antigenic variation of pili and Opa proteins\nB. Production of a heat-stable enterotoxin\nC. Only one stable antigenic type\nD. Complete absence of surface antigens",
+     "answer": "A. Extensive antigenic variation of pili and Opa proteins",
+     "explanation": "يغير المكور البني مستضدات الشعيرات وبروتينات Opa باستمرار، فيفلت من المناعة ويصعب تطوير لقاح فعال ضده.",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 10، ص3"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000011",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "N. gonorrhoeae is cultured selectively on:",
+     "options": "a. Nutrient agar | b. Blood agar | c. Chocolate agar | d. Thayer-Martin media",
+     "answer": "d",
+     "explanation": "تكرار موضوعي لسؤال 3 بصياغة أخرى، أُبقي كما في المصدر.",
+     "lesson": "Neisseria gonorrhoeae (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 12، ص3"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000018",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "All are bacterial causes of urethritis except:",
+     "options": "a. N. gonorrhoeae | b. Trichomonas vaginalis | c. Chlamydia trachomatis | d. Ureaplasma urealyticum",
+     "answer": "b",
+     "explanation": "Trichomonas طفيلي أولي لا بكتيريا.",
+     "lesson": "Sexually transmitted infections (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 11، ص3"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 13 في RPD Microbiology Written.pdf",
+       "raw": "Complete 13 في RPD Microbiology Written.pdf ص5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000020",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Which Haemophilus species requires only X growth factor?",
+     "options": "a. H. parainfluenzae | b. H. influenzae | c. H. ducreyi | d. H. parahaemolyticus",
+     "answer": "c",
+     "explanation": "ducreyi يحتاج X (hemin) فقط.",
+     "lesson": "Haemophilus ducreyi and chancroid (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 13، ص4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000021",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "All statements about chancroid agent are correct except:",
+     "options": "a. Small gram-negative rod | b. Requires X factor only | c. It is Haemophilus influenzae | d. Susceptible to azithromycin",
+     "answer": "c",
+     "explanation": "العامل H. ducreyi لا influenzae.",
+     "lesson": "Haemophilus ducreyi and chancroid (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 14، ص4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000022",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Haemophilus ducreyi is causative agent of:",
+     "options": "a. Hard chancre | b. Urethritis | c. Soft chancre | d. Granuloma inguinale",
+     "answer": "c",
+     "explanation": "القرحة الرخوة chancroid.",
+     "lesson": "Haemophilus ducreyi and chancroid (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 15، ص4"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 3 في RPD Microbiology Written.pdf",
+       "raw": "Complete 3 في RPD Microbiology Written.pdf ص5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000023",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Chancre (hard) is caused by:",
+     "options": "a. Treponema pallidum | b. Haemophilus influenzae | c. Haemophilus ducreyi | d. Chlamydia",
+     "answer": "a",
+     "explanation": "القرحة الصلبة في الزهري الأولي.",
+     "lesson": "Treponema pallidum and syphilis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 16، ص4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000024",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Each statement concerning Treponema is correct except:",
+     "options": "a. T. pallidum produces exotoxin stimulating adenylate cyclase | b. Cannot be grown on conventional media | c. Treponemas are normal oropharyngeal flora | d. Patients produce antibodies reacting with beef-heart cardiolipin",
+     "answer": "a",
+     "explanation": "لا ينتج exotoxin من هذا النوع.",
+     "lesson": "Treponema pallidum and syphilis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 17، ص5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000025",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Most reliable method for diagnosis of syphilis (among options):",
+     "options": "a. Bacterial culture on tissue culture | b. Gram stain | c. Screening with cardiolipin antigen antibody tests | d. Culture on nutrient agar",
+     "answer": "c",
+     "explanation": "بين الخيارات: الاختبارات المصلية؛ ملحوظة: التأكيد بالاختبارات التريبونيمية النوعية، والسؤال مبسّط.",
+     "lesson": "Treponema pallidum and syphilis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 18، ص5"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 4 في RPD Microbiology Written.pdf",
+       "raw": "Complete 4 في RPD Microbiology Written.pdf ص5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000026",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Each statement concerning VDRL is correct except:",
+     "options": "a. Antigen is inactivated T. pallidum | b. Usually positive in secondary syphilis | c. False positives more frequent than FTA-ABS | d. Titer declines with adequate therapy",
+     "answer": "a",
+     "explanation": "مستضد VDRL كارديوليبين لا تريبونيما معطلة.",
+     "lesson": "Treponema pallidum and syphilis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 20، ص6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000027",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Diseases caused by spirochetes except:",
+     "options": "a. Syphilis | b. Lyme disease | c. Relapsing fevers | d. Malta fever",
+     "answer": "d",
+     "explanation": "Malta fever من Brucella.",
+     "lesson": "Treponema pallidum and syphilis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 21، ص6"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 5 في RPD Microbiology Written.pdf",
+       "raw": "Complete 5 في RPD Microbiology Written.pdf ص5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000028",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Each statement concerning Treponema pallidum is correct EXCEPT:",
+     "options": "A. It has slender, regular spiral corkscrew-shaped cells\nB. Its periplasmic flagella lie beneath the outer membrane\nC. It cannot be stained by the Gram stain\nD. It grows readily on routine artificial culture media",
+     "answer": "D. It grows readily on routine artificial culture media",
+     "explanation": "اللولبية الشاحبة رفيعة حلزونية لا تُصبغ بغرام ولا تنمو بسهولة على أوساط صناعية روتينية.",
+     "lesson": "Treponema pallidum and syphilis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 22، ص6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000029",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "26-year-old female, genital ulcer, motile spirochetes not stained by Gram; recommended stain?",
+     "options": "a. ZN | b. Giemsa | c. Capsular | d. MB stain",
+     "answer": "b",
+     "explanation": "بين الخيارات Giemsa؛ الأفضل عمليًا dark-ground/immunofluorescence غير المذكورين.",
+     "lesson": "Treponema pallidum and syphilis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 23، ص7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000030",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Each statement concerning T. pallidum is correct except:",
+     "options": "a. Pathogenic treponemas not yet cultured in vitro | b. Microaerophilic | c. High lipid content (cardiolipin, cholesterol) | d. Multiply by mitosis",
+     "answer": "d",
+     "explanation": "تتكاثر بالانشطار الثنائي لا الانقسام الخيطي.",
+     "lesson": "Treponema pallidum and syphilis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 24، ص7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000037",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Each statement concerning C. trachomatis is correct except:",
+     "options": "a. Important cause of non-gonococcal urethritis | b. Cause of LGV | c. Important cause of subacute bacterial endocarditis | d. Important cause of conjunctivitis",
+     "answer": "c",
+     "explanation": "لا يسبب التهاب شغاف تحت حاد مهمًا.",
+     "lesson": "Chlamydia trachomatis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 19، ص5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000038",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Each statement concerning chlamydiae is correct except:",
+     "options": "a. Obligate intracellular parasites | b. Possess DNA and RNA | c. C. trachomatis has multiple serotypes | d. Can be cultivated on ordinary media",
+     "answer": "d",
+     "explanation": "لا تنمو على أوساط عادية.",
+     "lesson": "Chlamydia trachomatis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 25، ص7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000039",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "30-year-old man, urethral discharge, Gram stain neutrophils but no bacteria; most likely organism?",
+     "options": "a. T. pallidum | b. C. trachomatis | c. Candida albicans | d. Coxiella burnetii",
+     "answer": "b",
+     "explanation": "التهاب إحليل غير سيلاني نموذجي للكلاميديا.",
+     "lesson": "Chlamydia trachomatis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 26، ص8"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000040",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "LGV is caused by:",
+     "options": "a. C. trachomatis L1, L2, L3 | b. C. trachomatis D-K | c. T. pallidum | d. H. ducreyi",
+     "answer": "a",
+     "explanation": "الأنماط L1-L3 للورم الحبيبي اللمفي.",
+     "lesson": "Chlamydia trachomatis (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 27، ص8"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 6 في RPD Microbiology Written.pdf",
+       "raw": "Complete 6 في RPD Microbiology Written.pdf ص5-6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000041",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "All true about HIV except:",
+     "options": "a. Lentivirus subfamily of Retroviridae | b. Causes AIDS | c. Enveloped dsDNA virus | d. Core contains reverse transcriptase, protease, integrase",
+     "answer": "c",
+     "explanation": "فيروس RNA أحادي الشريط مزدوج النسخ.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 28، ص8"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000042",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Symptom of HIV infection?",
+     "options": "a. Swollen lymph nodes | b. Fever | c. Tiredness | d. All of the above",
+     "answer": "d",
+     "explanation": "عدوى HIV الحادة والمزمنة قد تظهر بأعراض عامة غير نوعية كتضخم العقد اللمفاوية والحمى والإرهاق نتيجة تنشيط الجهاز المناعي وتكاثر الفيروس، ولذلك فكل الأعراض المذكورة محتملة والإجابة هي جميع ما سبق.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 29، ص9"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 7 في RPD Microbiology Written.pdf",
+       "raw": "Complete 7 في RPD Microbiology Written.pdf ص6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000043",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "A person has AIDS when:",
+     "options": "a. Exposure to HIV | b. HIV antibodies found | c. CD4 < 200 or opportunistic infections develop | d. HIV for 5 years",
+     "answer": "c",
+     "explanation": "تعريف AIDS المناعي/السريري.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 30، ص9"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000044",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "HIV-positive means:",
+     "options": "a. Antibodies against HIV or virus particles present in blood | b. Tested for HIV | c. High WBC count | d. Informed about HIV",
+     "answer": "a",
+     "explanation": "وجود أجسام مضادة أو الفيروس.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 31، ص9"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 12 في RPD Microbiology Written.pdf",
+       "raw": "Complete 12 في RPD Microbiology Written.pdf ص6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000045",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "HIV attacks which immune cell?",
+     "options": "a. RBCs | b. T cells | c. Platelets | d. Epithelial cells",
+     "answer": "b",
+     "explanation": "خلايا T المساعدة CD4 أساسًا.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 32، ص9"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000046",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "During acute HIV infection:",
+     "options": "a. Antibodies usually positive | b. Diagnosis by viral RNA/proviral DNA PCR or p24 detection | c. Diagnosis by anti-p24 | d. More susceptibility to opportunistic infections",
+     "answer": "b",
+     "explanation": "النافذة المصلية تستلزم RNA/p24.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 33، ص10"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 11 في RPD Microbiology Written.pdf",
+       "raw": "Complete 11 في RPD Microbiology Written.pdf ص6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000047",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "HIV infects and colonizes cells in:",
+     "options": "a. Immune system and CNS | b. Endocrine | c. Respiratory | d. GIT",
+     "answer": "a",
+     "explanation": "المناعي والعصبي المركزي.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 34، ص10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000048",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Most specific test for HIV detection (among options):",
+     "options": "a. CD4 count | b. PCR | c. WBC count | d. ELISA for p15 antigen",
+     "answer": "b",
+     "explanation": "PCR الأخص بين الخيارات؛ الفحص المسحي المعتاد immunoassay.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 35، ص10"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 8 في RPD Microbiology Written.pdf",
+       "raw": "Complete 8 في RPD Microbiology Written.pdf ص6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000049",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Mutation of HIV is responsible for:",
+     "options": "a. Drug resistance | b. Escape from immune system | c. Increased replication potential | d. All of the above",
+     "answer": "d",
+     "explanation": "إنزيم النسخ العكسي في HIV كثير الأخطاء فيولد طفرات متكررة، تمنح الفيروس مقاومة للأدوية، وتساعده على الإفلات من الأجسام المضادة والمناعة الخلوية، وقد تزيد قدرته على التكاثر، فكل العواقب المذكورة صحيحة.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 36، ص10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000050",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "HIV infects which of the following types of cells in the human body?",
+     "options": "a. Neurons | b. T helper cells | c. Macrophages | d. All of the above",
+     "answer": "d",
+     "explanation": "المقصود المصدر d؛ تصحيح: إصابة الخلايا العصبية غير مباشرة أساسًا عبر microglia/macrophages.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 37، ص10"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 9 في RPD Microbiology Written.pdf",
+       "raw": "Complete 9 في RPD Microbiology Written.pdf ص6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000051",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Mode of transmission of HIV?",
+     "options": "a. Blood | b. Sexual | c. Transplacentally | d. All of the above",
+     "answer": "d",
+     "explanation": "ينتقل HIV بثلاث طرق رئيسة هي الاتصال الجنسي، والدم ومشتقاته الملوثة أو أدوات الحقن المشتركة، ومن الأم إلى طفلها عبر المشيمة أو الولادة أو الرضاعة، ولذلك فجميع الطرق المذكورة صحيحة.",
+     "lesson": "HIV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 38، ص11"
+      },
+      {
+       "type": "Other-file",
+       "file": "Complete 10 في RPD Microbiology Written.pdf",
+       "raw": "Complete 10 في RPD Microbiology Written.pdf ص6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000057",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Where do oncogenic HPVs especially replicate?",
+     "options": "a. Brain | b. Liver | c. Cervix | d. Larynx",
+     "answer": "c",
+     "explanation": "عنق الرحم موضع السرطان المرتبط بـHPV.",
+     "lesson": "HPV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 39، ص11"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000058",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Vaccine recommended to female doctor in gynecology department?",
+     "options": "a. Measles | b. Oral polio | c. Inactivated polio | d. HPV vaccine",
+     "answer": "d",
+     "explanation": "لقاح HPV وقاية من سرطان عنق الرحم.",
+     "lesson": "HPV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 40، ص11"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-MICR-000059",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Microbiology",
+     "q": "Cancer with protective vaccines decreasing its incidence?",
+     "options": "a. Cancer cervix | b. Cancer lung | c. Cancer skin | d. Cancer stomach",
+     "answer": "a",
+     "explanation": "لقاح HPV يقلل سرطان عنق الرحم.",
+     "lesson": "HPV (غير مؤكد المطابقة لعنوان DocReader)",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Other-file",
+       "file": "Answered Reproductive Microbiology MCQ Bank 2025.pdf",
+       "raw": "Answered Reproductive Microbiology MCQ Bank 2025.pdf — MCQ 41، ص11"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "answered copy; counted copy of the Dr. M. Morshdy bank"
+  },
+  {
+   "index": 8,
+   "module": "Reproductive",
+   "subject": "Pathology",
+   "doctor_name_as_written": "dr kareem",
+   "name_evidence": "source filename: Most imortant points repro patho dr kareem.pdf",
+   "source_type": "Telegram file",
+   "status": "documented-not-downloaded-summary",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "Most imortant points repro patho dr kareem.pdf",
+   "telegram_url": "",
+   "quiz_id": "",
+   "quiz_url": "",
+   "questions_in_file_documented": "",
+   "unique_counted_questions_documented": "0",
+   "matched_count": 0,
+   "question_ids": [],
+   "extracted_questions": [],
+   "notes": "documented only; not included as question collection"
+  },
+  {
+   "index": 37,
+   "module": "Reproductive",
+   "subject": "Anatomy",
+   "doctor_name_as_written": "Dr Khanfour",
+   "name_evidence": "DocReader item title as shown: Dr Khanfour | Peritoneum",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "3143",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/3143",
+   "questions_in_file_documented": "14",
+   "unique_counted_questions_documented": "14",
+   "matched_count": 14,
+   "question_ids": [
+    "REP-ANAT-000211",
+    "REP-ANAT-000212",
+    "REP-ANAT-000213",
+    "REP-ANAT-000214",
+    "REP-ANAT-000215",
+    "REP-ANAT-000216",
+    "REP-ANAT-000217",
+    "REP-ANAT-000218",
+    "REP-ANAT-000219",
+    "REP-ANAT-000220",
+    "REP-ANAT-000221",
+    "REP-ANAT-000222",
+    "REP-ANAT-000223",
+    "REP-ANAT-000224"
+   ],
+   "extracted_questions": [
+    {
+     "id": "REP-ANAT-000211",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Anatomy",
+     "q": "Which of the following structures is intraperitoneal?",
+     "options": "أ) Liver ب) Pancreas ج) Kidney د) Duodenum",
+     "answer": "أ) Liver",
+     "explanation": "الكبد مغطى بالبريتون عدا المنطقة العارية؛ البنكرياس والاثنا عشري غالبًا خلف البريتون والكلية خلفه.",
+     "lesson": "Peritoneum",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3143",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/3143 — سؤال المصدر 1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-ANAT-000212",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Anatomy",
+     "q": "The lesser sac is located posterior to:",
+     "options": "أ) Stomach ب) Liver ج) Spleen د) Pancreas",
+     "answer": "أ) Stomach",
+     "explanation": "الجيب الصغير خلف المعدة والثرب الصغير وأمام البنكرياس.",
+     "lesson": "Peritoneum",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3143",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/3143 — سؤال المصدر 2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-ANAT-000213",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Anatomy",
+     "q": "The greater omentum is attached to:",
+     "options": "أ) Greater curvature of stomach ب) Lesser curvature of stomach ج) Liver د) Spleen",
+     "answer": "أ) Greater curvature of stomach",
+     "explanation": "الثرب الكبير يتدلى من الانحناء الكبير للمعدة وأول الاثنا عشري.",
+     "lesson": "Peritoneum",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3143",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/3143 — سؤال المصدر 3"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-ANAT-000214",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Anatomy",
+     "q": "The epiploic foramen is bounded anteriorly by:",
+     "options": "أ) Free edge of lesser omentum ب) Inferior vena cava ج) Caudate lobe of liver د) Duodenum",
+     "answer": "أ) Free edge of lesser omentum",
+     "explanation": "الحد الأمامي لثقبة وينسلو الحافة الحرة للثرب الصغير الحاملة للثلاثي البابي.",
+     "lesson": "Peritoneum",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3143",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/3143 — سؤال المصدر 4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-ANAT-000215",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Anatomy",
+     "q": "Which of the following is a retroperitoneal structure?",
+     "options": "أ) Kidney ب) Stomach ج) Liver د) Spleen",
+     "answer": "أ) Kidney",
+     "explanation": "الكلية خلف البريتون؛ المعدة والطحال داخل بريتونيين والكبد مغطى به غالبًا.",
+     "lesson": "Peritoneum",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3143",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/3143 — سؤال المصدر 5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-ANAT-000216",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Anatomy",
+     "q": "The mesentery of small intestine contains:",
+     "options": "أ) Superior mesenteric vessels ب) Inferior mesenteric vessels ج) Portal vein د) Hepatic artery",
+     "answer": "أ) Superior mesenteric vessels",
+     "explanation": "مساريق الأمعاء الدقيقة تحمل الأوعية المساريقية العلوية وفروعها.",
+     "lesson": "Peritoneum",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3143",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/3143 — سؤال المصدر 6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-ANAT-000217",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Anatomy",
+     "q": "The transverse mesocolon contains:",
+     "options": "أ) Middle colic vessels ب) Right colic vessels ج) Left colic vessels د) Ileocolic vessels",
+     "answer": "أ) Middle colic vessels",
+     "explanation": "مساريق القولون المستعرض تحمل الأوعية القولونية الوسطى.",
+     "lesson": "Peritoneum",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3143",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/3143 — سؤال المصدر 7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-ANAT-000218",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Anatomy",
+     "q": "The sigmoid mesocolon contains:",
+     "options": "أ) Sigmoid vessels ب) Superior rectal vessels ج) Both of the above د) Middle colic vessels",
+     "answer": "ج) Both of the above",
+     "explanation": "مساريق القولون السيني تحمل الأوعية السينية، ويمر الشريان المستقيمي العلوي في جذرها.",
+     "lesson": "Peritoneum",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3143",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/3143 — سؤال المصدر 8"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-ANAT-000219",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Anatomy",
+     "q": "Which peritoneal fold connects liver to stomach?",
+     "options": "أ) Lesser omentum ب) Greater omentum ج) Falciform ligament د) Coronary ligament",
+     "answer": "أ) Lesser omentum",
+     "explanation": "الثرب الصغير بين الكبد والانحناء الصغير للمعدة وأول الاثنا عشري.",
+     "lesson": "Peritoneum",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3143",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/3143 — سؤال المصدر 9"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-ANAT-000220",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "reproductive",
+     "subject": "Anatomy",
+     "q": "The falciform ligament connects the liver to the:",
+     "options": "A. Anterior abdominal wall\nB. Gallbladder\nC. Stomach\nD. Duodenum",
+     "answer": "A. Anterior abdominal wall",
+     "explanation": "الرباط المنجلي يصل السطح الحجابي للكبد بجدار البطن الأمامي والحجاب الحاجز، وبين الخيارات المعروضة جدار البطن الأمامي هو الصحيح.",
+     "lesson": "Peritoneum",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3143",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/3143 — سؤال المصدر 10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-ANAT-000221",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Anatomy",
+     "q": "A CT scan of abdomen shows fluid collection in the lesser sac. Which structure is most likely perforated?",
+     "options": "أ) Stomach ب) Duodenum ج) Gall bladder د) Pancreas",
+     "answer": "أ) Stomach",
+     "explanation": "ثقب الجدار الخلفي للمعدة يفرغ في الجيب الصغير. الصورة: السؤال يذكر CT لكن الصورة غير معروضة في صفحة الـQuiz ولم تُستخرج؛ الإجابة من النص.",
+     "lesson": "Peritoneum",
+     "image": "يذكر CT غير معروضة في المصدر — لا صورة مرفقة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3143",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/3143 — سؤال المصدر 11"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-ANAT-000222",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Anatomy",
+     "q": "The rectouterine pouch is located between:",
+     "options": "أ) Rectum and uterus ب) Bladder and uterus ج) Rectum and bladder د) Uterus and vagina",
+     "answer": "أ) Rectum and uterus",
+     "explanation": "جيب دوغلاس انعكاس بريتوني بين الرحم/المهبل العلوي أمامًا والمستقيم خلفًا.",
+     "lesson": "Peritoneum / Pelvic cavity",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3143",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/3143 — سؤال المصدر 12"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-ANAT-000223",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Anatomy",
+     "q": "The most dependent part of peritoneal cavity in female is:",
+     "options": "أ) Rectouterine pouch ب) Vesicouterine pouch ج) Paracolic gutter د) Subphrenic space",
+     "answer": "أ) Rectouterine pouch",
+     "explanation": "جيب دوغلاس أعمق نقطة بريتونية في الأنثى قائمة فيتجمع فيه السائل والدم.",
+     "lesson": "Peritoneum / Pelvic cavity",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3143",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/3143 — سؤال المصدر 13"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-ANAT-000224",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Anatomy",
+     "q": "A female patient is found to have an ectopic (tubal pregnancy. To gain access to the peritoneal cavity endoscopically to remove the tubal embryo, the instrument can be passed through the posterior fornix of the vagina, piercing which of the following structures?",
+     "options": "أ) External os ب) Internal os ج) Rectouterine pouch د) Rectovesical pouch هـ) Vesicouterine pouch",
+     "answer": "ج) Rectouterine pouch",
+     "explanation": "الدخول عبر القبو الخلفي يخترق جدار المهبل إلى جيب دوغلاس. صياغة «piercing the pouch» تقريبية، والقوس في نص المصدر غير مغلق.",
+     "lesson": "Peritoneum / Pelvic cavity",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/3143",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/3143 — سؤال المصدر 14"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Peritoneum"
+  },
+  {
+   "index": 38,
+   "module": "Reproductive",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Dr Aml",
+   "name_evidence": "DocReader item title as shown: Dr Aml | Oncogenesis",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "890",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/890",
+   "questions_in_file_documented": "12",
+   "unique_counted_questions_documented": "0",
+   "matched_count": 0,
+   "question_ids": [],
+   "extracted_questions": [],
+   "notes": "Oncogenesis"
+  },
+  {
+   "index": 39,
+   "module": "Reproductive",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Dr Aml",
+   "name_evidence": "DocReader item title as shown: Dr Aml | Glycoproteins",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "909",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/909",
+   "questions_in_file_documented": "8",
+   "unique_counted_questions_documented": "0",
+   "matched_count": 0,
+   "question_ids": [],
+   "extracted_questions": [],
+   "notes": "Glycoproteins"
+  },
+  {
+   "index": 40,
+   "module": "Reproductive",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Dr Mahmoud",
+   "name_evidence": "DocReader item title as shown: Dr Mahmoud | Copper",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "1120",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/1120",
+   "questions_in_file_documented": "20",
+   "unique_counted_questions_documented": "0",
+   "matched_count": 0,
+   "question_ids": [],
+   "extracted_questions": [],
+   "notes": "Copper"
+  },
+  {
+   "index": 41,
+   "module": "Reproductive",
+   "subject": "Biochemistry",
+   "doctor_name_as_written": "Doctors",
+   "name_evidence": "DocReader item title as shown: Doctors | Doctors MCQs 2025",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "1106",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/1106",
+   "questions_in_file_documented": "40",
+   "unique_counted_questions_documented": "39",
+   "matched_count": 39,
+   "question_ids": [
+    "REP-BIOC-000119",
+    "REP-BIOC-000120",
+    "REP-BIOC-000121",
+    "REP-BIOC-000122",
+    "REP-BIOC-000124",
+    "REP-BIOC-000125",
+    "REP-BIOC-000126",
+    "REP-BIOC-000127",
+    "REP-BIOC-000128",
+    "REP-BIOC-000129",
+    "REP-BIOC-000130",
+    "REP-BIOC-000131",
+    "REP-BIOC-000132",
+    "REP-BIOC-000133",
+    "REP-BIOC-000134",
+    "REP-BIOC-000135",
+    "REP-BIOC-000136",
+    "REP-BIOC-000137",
+    "REP-BIOC-000138",
+    "REP-BIOC-000139",
+    "REP-BIOC-000140",
+    "REP-BIOC-000141",
+    "REP-BIOC-000142",
+    "REP-BIOC-000143",
+    "REP-BIOC-000144",
+    "REP-BIOC-000145",
+    "REP-BIOC-000146",
+    "REP-BIOC-000147",
+    "REP-BIOC-000148",
+    "REP-BIOC-000149",
+    "REP-BIOC-000150",
+    "REP-BIOC-000151",
+    "REP-BIOC-000152",
+    "REP-BIOC-000153",
+    "REP-BIOC-000154",
+    "REP-BIOC-000155",
+    "REP-BIOC-000156",
+    "REP-BIOC-000157",
+    "REP-PHYS-001175"
+   ],
+   "extracted_questions": [
+    {
+     "id": "REP-BIOC-000119",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Which compound is the starting substrate from which pregnenolone, the first steroid intermediate, is formed in steroid hormone synthesis?",
+     "options": "A. Cholesterol\nB. Pregnenolone\nC. Progesterone\nD. Testosterone",
+     "answer": "A. Cholesterol",
+     "explanation": "يبدأ تصنيع الهرمونات الستيرويدية من الكوليسترول الذي يتحول إلى البريجنينولون، أول وسيط ستيرويدي في المسار.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 1"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000120",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "The rate-limiting step in steroid hormone synthesis is:",
+     "options": "A. Conversion of cholesterol to pregnenolone | B. Conversion of pregnenolone to progesterone | C. Conversion of androstenedione to testosterone | D. Conversion of testosterone to estradiol",
+     "answer": "A. Conversion of cholesterol to pregnenolone",
+     "explanation": "إنزيم cholesterol side-chain cleavage (CYP11A1) في الميتوكوندريا هو الخطوة المحددة للمعدل وينظمها StAR.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000121",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Which enzyme converts testosterone to dihydrotestosterone?",
+     "options": "A. Aromatase | B. 5-alpha reductase | C. 17-beta hydroxysteroid dehydrogenase | D. 3-beta hydroxysteroid dehydrogenase",
+     "answer": "B. 5-alpha reductase",
+     "explanation": "يحول التستوستيرون إلى DHT الأقوى في البروستاتا والجلد.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 3"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000122",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Aromatase converts:",
+     "options": "A. Testosterone to estradiol | B. Cholesterol to pregnenolone | C. Progesterone to cortisol | D. DHEA to androstenedione",
+     "answer": "A. Testosterone to estradiol",
+     "explanation": "الأروماتاز (CYP19) يحوّل الأندروجينات إلى إستروجينات: التستوستيرون إلى إستراديول والأندروستينيديون إلى إسترون.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 4"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000124",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Which hormone is mainly produced by the corpus luteum?",
+     "options": "A. Estrogen | B. Progesterone | C. LH | D. FSH",
+     "answer": "B. Progesterone",
+     "explanation": "الجسم الأصفر يفرز البروجستيرون أساسًا مع بعض الإستراديول.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000125",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "reproductive",
+     "subject": "Physiology",
+     "q": "In the adult male, testicular androgens are produced mainly by:",
+     "options": "A. Sertoli cells\nB. Leydig cells\nC. Granulosa cells\nD. Theca cells",
+     "answer": "B. Leydig cells",
+     "explanation": "في خصية الذكر البالغ تفرز خلايا لايديج التستوستيرون استجابة لهرمون LH، أما خلايا سيرتولي فتدعم تكوين الحيوانات المنوية.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 7"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000126",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Which of the following is a weak androgen?",
+     "options": "A. Testosterone | B. Dihydrotestosterone | C. Dehydroepiandrosterone (DHEA) | D. Androstenedione",
+     "answer": "C. Dehydroepiandrosterone (DHEA)",
+     "explanation": "DHEA أندروجين ضعيف من قشرة الكظر. تنبيه: الأندروستينيديون أيضًا أندروجين ضعيف، فتوجد إجابتان دفاعيتان والمقصود DHEA.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 8"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000127",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Sex hormone-binding globulin (SHBG) binds mainly:",
+     "options": "A. Progesterone | B. Testosterone and estradiol | C. Cortisol | D. Aldosterone",
+     "answer": "B. Testosterone and estradiol",
+     "explanation": "SHBG من الكبد يرتبط بالتستوستيرون وDHT والإستراديول وينظم الجزء الحر؛ الكورتيزول يرتبط بـCBG.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 9"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000128",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Which vitamin is essential for spermatogenesis?",
+     "options": "A. Vitamin A | B. Vitamin C | C. Vitamin D | D. Vitamin K",
+     "answer": "A. Vitamin A",
+     "explanation": "حمض الريتينويك لازم لتمايز الخلايا الجرثومية ودخول الانقسام الميوزي؛ نقصه يسبب العقم.",
+     "lesson": "Pregnancy biochemistry",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000129",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Zinc deficiency in males may cause:",
+     "options": "A. Increased testosterone | B. Impaired spermatogenesis | C. Increased estrogen | D. Gynecomastia",
+     "answer": "B. Impaired spermatogenesis",
+     "explanation": "الزنك لازم لتكوين الحيوانات المنوية وتصنيع التستوستيرون، فنقصه يضعف الخصوبة.",
+     "lesson": "Pregnancy biochemistry",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 11"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000130",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Which mineral is important for sperm motility?",
+     "options": "A. Iron | B. Zinc | C. Copper | D. Iodine",
+     "answer": "B. Zinc",
+     "explanation": "الزنك في السائل المنوي يدعم استقرار كروماتين الحيوان المنوي وحركته كمضاد أكسدة.",
+     "lesson": "Pregnancy biochemistry",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 12"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000131",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Folic acid deficiency during pregnancy may cause:",
+     "options": "A. Neural tube defects | B. Gestational diabetes | C. Preeclampsia | D. Preterm labor",
+     "answer": "A. Neural tube defects",
+     "explanation": "نقص الفولات حول الحمل يسبب عيوب الأنبوب العصبي كالصلب المشقوق وانعدام الدماغ.",
+     "lesson": "Pregnancy biochemistry",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 13"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000132",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Which hormone is used for pregnancy testing?",
+     "options": "A. LH | B. hCG | C. FSH | D. Prolactin",
+     "answer": "B. hCG",
+     "explanation": "hCG من الأرومة الغاذية المخلوية هو علامة اختبار الحمل في الدم والبول.",
+     "lesson": "Pregnancy biochemistry",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 14"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000133",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Human placental lactogen is similar in structure to:",
+     "options": "A. Prolactin and growth hormone | B. Insulin | C. LH | D. FSH",
+     "answer": "A. Prolactin and growth hormone",
+     "explanation": "hPL يشبه بنيويًا هرمون النمو والبرولاكتين وله تأثيرات مشابهة لهما.",
+     "lesson": "Pregnancy biochemistry",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 15"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000134",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Estriol in pregnancy is produced mainly by:",
+     "options": "A. Ovary | B. Placenta using fetal precursors | C. Adrenal gland | D. Corpus luteum",
+     "answer": "B. Placenta using fetal precursors",
+     "explanation": "وحدة الجنين-المشيمة: DHEA-S من كظر الجنين يُهيدروكسَل في كبد الجنين ثم تحوله المشيمة إلى إستريول.",
+     "lesson": "Pregnancy biochemistry",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 16"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000135",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Which enzyme deficiency causes congenital adrenal hyperplasia most commonly?",
+     "options": "A. 21-hydroxylase | B. 11-beta hydroxylase | C. 17-alpha hydroxylase | D. Aromatase",
+     "answer": "A. 21-hydroxylase",
+     "explanation": "نقص 21-هيدروكسيلاز يمثل أكثر من 90% من حالات CAH.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 17"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000136",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "21-hydroxylase deficiency leads to increased:",
+     "options": "A. Cortisol | B. Androgens | C. Aldosterone | D. Estrogen",
+     "answer": "B. Androgens",
+     "explanation": "ينقص الكورتيزول والألدوستيرون فيرتفع ACTH وتتحول السلائف إلى أندروجينات زائدة.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 18"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000137",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Physiology",
+     "q": "Which hormone stimulates testosterone production?",
+     "options": "A. FSH | B. LH | C. Prolactin | D. Oxytocin",
+     "answer": "B. LH",
+     "explanation": "LH يحفز خلايا لايديج لإنتاج التستوستيرون.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 19"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000138",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Physiology",
+     "q": "Inhibin inhibits secretion of:",
+     "options": "A. LH | B. FSH | C. GnRH | D. Testosterone",
+     "answer": "B. FSH",
+     "explanation": "الإنهيبين من خلايا سيرتولي/الجرانولوزا يثبط إفراز FSH انتقائيًا من النخامية.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 20"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000139",
+     "format": "mcq",
+     "type_raw": "True/False",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Estrogen is synthesized from androgens by aromatase.",
+     "options": "A. True | B. False",
+     "answer": "A. True",
+     "explanation": "الأروماتاز يحوّل الأندروجينات إلى إستروجينات في المبيض والأنسجة الطرفية.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 21"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000140",
+     "format": "mcq",
+     "type_raw": "True/False",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Progesterone is synthesized only in the ovary.",
+     "options": "A. True | B. False",
+     "answer": "B. False",
+     "explanation": "يُصنع أيضًا في المشيمة وقشرة الكظر والخصية بكميات صغيرة.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 22"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000141",
+     "format": "mcq",
+     "type_raw": "True/False",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Testosterone can be converted to estradiol in peripheral tissues.",
+     "options": "A. True | B. False",
+     "answer": "A. True",
+     "explanation": "الأروماتاز في الدهون والدماغ والعظم يحوّل التستوستيرون إلى إستراديول موضعيًا.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 23"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000142",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "Which drug is a selective estrogen receptor modulator (SERM) that acts as an estrogen antagonist in breast tissue?",
+     "options": "A. Tamoxifen\nB. Mifepristone\nC. Finasteride\nD. Letrozole",
+     "answer": "A. Tamoxifen",
+     "explanation": "التاموكسيفين معدّل انتقائي لمستقبل الإستروجين ومضاد له في نسيج الثدي.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 24"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000143",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "Finasteride inhibits:",
+     "options": "A. Aromatase | B. 5-alpha reductase | C. 17-alpha hydroxylase | D. Cholesterol side-chain cleavage",
+     "answer": "B. 5-alpha reductase",
+     "explanation": "يمنع تحويل التستوستيرون إلى DHT ويستخدم في تضخم البروستاتا والصلع.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 25"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000144",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "Mifepristone is an antagonist of:",
+     "options": "A. Estrogen receptor | B. Progesterone receptor | C. Androgen receptor | D. LH receptor",
+     "answer": "B. Progesterone receptor",
+     "explanation": "مضاد لمستقبل البروجستيرون (RU-486) ويستخدم لإنهاء الحمل المبكر مع الميزوبروستول.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 26"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000145",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Physiology",
+     "q": "Which hormone increases during menopause?",
+     "options": "A. Estrogen | B. FSH | C. Progesterone | D. Inhibin",
+     "answer": "B. FSH",
+     "explanation": "نقص الإستروجين والإنهيبين يرفع FSH (وLH) بفقد التغذية الراجعة السلبية.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 27"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000146",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Polycystic ovary syndrome is associated with increased:",
+     "options": "A. Androgens and LH | B. Estrogen only | C. Progesterone | D. FSH only",
+     "answer": "A. Androgens and LH",
+     "explanation": "فرط الأندروجين مع ارتفاع LH نسبيًا ومقاومة الإنسولين من سمات PCOS، وإن لم يرتفع LH في كل الحالات.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 28"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000147",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Which biochemical marker is used to assess ovarian reserve?",
+     "options": "A. Anti-Müllerian hormone (AMH) | B. hCG | C. Prolactin | D. Testosterone",
+     "answer": "A. Anti-Müllerian hormone (AMH)",
+     "explanation": "AMH يعكس عدد الحويصلات الصغيرة النامية وبالتالي مخزون المبيض.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 29"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000148",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "AMH is secreted by:",
+     "options": "A. Granulosa cells of small follicles | B. Corpus luteum | C. Theca cells | D. Placenta",
+     "answer": "A. Granulosa cells of small follicles",
+     "explanation": "تفرزه خلايا الجرانولوزا في الحويصلات قبل الغارية والصغيرة الغارية.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 30"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000149",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Which vitamin deficiency may cause infertility in males?",
+     "options": "A. Vitamin E | B. Vitamin K | C. Vitamin B12 only | D. Vitamin C only",
+     "answer": "A. Vitamin E",
+     "explanation": "فيتامين E مضاد أكسدة يحمي أغشية الحيوانات المنوية، ونقصه يضعف الخصوبة في النماذج الحيوانية؛ صيغة only في ج/د تستبعدهما.",
+     "lesson": "Pregnancy biochemistry",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 31"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000150",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Selenium acts mainly as:",
+     "options": "A. Antioxidant | B. Hormone | C. Enzyme inhibitor | D. Vitamin",
+     "answer": "A. Antioxidant",
+     "explanation": "مكوّن لإنزيمات مضادة للأكسدة مثل glutathione peroxidase عبر السيلينوسيستين.",
+     "lesson": "Pregnancy biochemistry",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 32"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000151",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Which of the following is important for fetal brain development?",
+     "options": "A. Iodine | B. Zinc only | C. Iron only | D. Calcium only",
+     "answer": "A. Iodine",
+     "explanation": "اليود لازم لهرمونات الغدة الدرقية الضرورية لنمو دماغ الجنين؛ نقصه الشديد يسبب القماءة.",
+     "lesson": "Pregnancy biochemistry",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 33"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000152",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Gestational diabetes is associated with increased:",
+     "options": "A. Insulin resistance | B. Insulin sensitivity | C. Estrogen only | D. Progesterone only",
+     "answer": "A. Insulin resistance",
+     "explanation": "هرمونات المشيمة تزيد مقاومة الإنسولين، فإذا عجزت خلايا بيتا عن التعويض ظهر سكري الحمل.",
+     "lesson": "Pregnancy biochemistry",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 34"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000153",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Physiology",
+     "q": "Which hormone causes insulin resistance during pregnancy?",
+     "options": "A. Human placental lactogen | B. Prolactin only | C. Oxytocin | D. hCG only",
+     "answer": "A. Human placental lactogen",
+     "explanation": "hPL هو المحرك الرئيسي لمقاومة الإنسولين في الحمل لتوجيه الجلوكوز للجنين، وتساهم هرمونات أخرى.",
+     "lesson": "Pregnancy biochemistry",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 35"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000154",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Alpha-fetoprotein is used for screening of:",
+     "options": "A. Neural tube defects | B. Gestational diabetes | C. Preeclampsia | D. Preterm labor",
+     "answer": "A. Neural tube defects",
+     "explanation": "ارتفاع AFP في مصل الأم ينبه لعيوب الأنبوب العصبي المفتوحة.",
+     "lesson": "Pregnancy biochemistry",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 36"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000155",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Which marker is increased in Down syndrome screening in second trimester?",
+     "options": "A. hCG | B. AFP | C. Estriol | D. Inhibin only",
+     "answer": "A. hCG",
+     "explanation": "في متلازمة داون يرتفع hCG وينخفض AFP والإستريول. تنبيه: inhibin A أيضًا يرتفع في الفحص الرباعي، وصيغة only في د تجعل أ المقصودة.",
+     "lesson": "Pregnancy biochemistry",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 37"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000156",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Progesterone metabolite excreted in urine is:",
+     "options": "A. Pregnanediol | B. Estrone | C. Androsterone | D. Cortisol",
+     "answer": "A. Pregnanediol",
+     "explanation": "يُختزل البروجستيرون في الكبد ويُفرز كـpregnanediol glucuronide في البول.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 38"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-BIOC-000157",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Biochemistry",
+     "q": "Testosterone metabolite excreted in urine is:",
+     "options": "A. Androsterone | B. Pregnanediol | C. Estriol | D. Cortisone",
+     "answer": "A. Androsterone",
+     "explanation": "الأندروستيرون (مع etiocholanolone) من نواتج أيض التستوستيرون في البول.",
+     "lesson": "Sex hormones",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 39"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-PHYS-001175",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Physiology",
+     "q": "The main estrogen secreted by the ovary is:",
+     "options": "a. Estrone\n  b. Estradiol\n  c. Estriol\n  d. Progesterone",
+     "answer": "b. Estradiol",
+     "explanation": "الإستراديول هو الإستروجين الرئيسي والأقوى الذي يفرزه المبيض في سن الإنجاب.",
+     "lesson": "Female reproductive system",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1028",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1028 — سؤال المصدر 55"
+      },
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1106",
+       "raw": "DocReader https://doc-reader-guide.com/mcq-quizzes/1106 — سؤال المصدر 5"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Doctors MCQs 2025"
+  },
+  {
+   "index": 42,
+   "module": "Reproductive",
+   "subject": "Pathology",
+   "doctor_name_as_written": "Dr Kareem",
+   "name_evidence": "DocReader item title as shown: Dr Kareem | Cervix",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "1027",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/1027",
+   "questions_in_file_documented": "17",
+   "unique_counted_questions_documented": "0",
+   "matched_count": 0,
+   "question_ids": [],
+   "extracted_questions": [],
+   "notes": "Cervix"
+  },
+  {
+   "index": 43,
+   "module": "Reproductive",
+   "subject": "Pharmacology",
+   "doctor_name_as_written": "Dr El-Gamal",
+   "name_evidence": "DocReader item title as shown: Dr El-Gamal | Drugs affecting the uterus",
+   "source_type": "DocReader quiz",
+   "status": "included",
+   "stored_file_name": "",
+   "stored_path": "",
+   "source_file_name_telegram": "",
+   "telegram_url": "",
+   "quiz_id": "1066",
+   "quiz_url": "https://doc-reader-guide.com/mcq-quizzes/1066",
+   "questions_in_file_documented": "22",
+   "unique_counted_questions_documented": "19",
+   "matched_count": 19,
+   "question_ids": [
+    "REP-PHAR-000222",
+    "REP-PHAR-000223",
+    "REP-PHAR-000224",
+    "REP-PHAR-000225",
+    "REP-PHAR-000226",
+    "REP-PHAR-000227",
+    "REP-PHAR-000228",
+    "REP-PHAR-000229",
+    "REP-PHAR-000230",
+    "REP-PHAR-000231",
+    "REP-PHAR-000232",
+    "REP-PHAR-000233",
+    "REP-PHAR-000234",
+    "REP-PHAR-000235",
+    "REP-PHAR-000236",
+    "REP-PHAR-000237",
+    "REP-PHAR-000238",
+    "REP-PHAR-000239",
+    "REP-PHAR-000240"
+   ],
+   "extracted_questions": [
+    {
+     "id": "REP-PHAR-000222",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "Select the correct statement about oxytocin:",
+     "options": "أ) Sensitivity of uterus to oxytocin is maximum in second trimester of pregnancy  ب) It can be administered orally  ج) It is a steroid hormone  د) It can cause water intoxication by its mild ADH effect",
+     "answer": "د) It can cause water intoxication by its mild ADH effect",
+     "explanation": "الأوكسيتوسين ببتيد يُعطى حقنًا/تسريبًا، وحساسية الرحم له تبلغ ذروتها قرب الولادة، وبجرعات عالية/تسريب طويل مع سوائل ناقصة التوتر قد يسبب احتباس ماء ونقص صوديوم بتأثير شبيه بـADH.\nالمادة: Pharmacology",
+     "lesson": "Drugs affecting the uterus",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1066",
+       "raw": "DocReader Dr El-Gamal MCQs 2025 | Drugs affecting the uterus https://doc-reader-guide.com/mcq-quizzes/1066 — سؤال المصدر 2"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-PHAR-000223",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "Drug of choice for PPH in hypertensive patient:",
+     "options": "أ) Ergometrine  ب) Carboprost  ج) Ritodrine  د) Magnesium sulphate",
+     "answer": "ب) Carboprost",
+     "explanation": "الإرغومترين ممنوع/خطر مع ارتفاع الضغط لانقباض الأوعية، والريتودرين والمغنيسيوم مثبطا انقباض؛ من الخيارات الكاربoprost (PGF2α) هو المنشط الرحمي المناسب، مع الحذر في الربو. الأوكسيتوسين هو الخط الأول عمومًا لكنه غير مذكور.\nالمادة: Pharmacology",
+     "lesson": "Drugs affecting the uterus",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1066",
+       "raw": "DocReader Dr El-Gamal MCQs 2025 | Drugs affecting the uterus https://doc-reader-guide.com/mcq-quizzes/1066 — سؤال المصدر 3"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-PHAR-000224",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "The following statement about oxytocin is incorrect:",
+     "options": "أ) It is synthesized in hypothalamic nuclei  ب) It is used for induction of labour  ج) It can be administered intranasal for milk ejection  د) It cannot be administered orally because it undergoes extensive first pass metabolism",
+     "answer": "د) It cannot be administered orally because it undergoes extensive first pass metabolism",
+     "explanation": "العبارة غير الدقيقة هي تعليل عدم الفعالية فمويًا بالمرور الكبدي الأول؛ السبب الأساسي أنه ببتيد يتحلل بإنزيمات الجهاز الهضمي وضعيف الامتصاص. بقية العبارات صحيحة في سياق المصدر.\nالمادة: Pharmacology",
+     "lesson": "Drugs affecting the uterus",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1066",
+       "raw": "DocReader Dr El-Gamal MCQs 2025 | Drugs affecting the uterus https://doc-reader-guide.com/mcq-quizzes/1066 — سؤال المصدر 5"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-PHAR-000225",
+     "format": "mcq",
+     "type_raw": "MCQ (مُصلح)",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "Oxytocin can be used for all of the following EXCEPT:",
+     "options": "A. Uterine inertia during labor\nB. Postpartum hemorrhage\nC. Impaired milk ejection during lactation\nD. Suppression of preterm uterine contractions",
+     "answer": "D. Suppression of preterm uterine contractions",
+     "explanation": "يستخدم الأوكسيتوسين لتحفيز انقباض الرحم وعلاج نزف ما بعد الولادة والمساعدة في قذف اللبن، ولا يستخدم لكبح انقباضات الولادة المبكرة لأنه يزيدها.",
+     "lesson": "Drugs affecting the uterus",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1066",
+       "raw": "DocReader Dr El-Gamal MCQs 2025 | Drugs affecting the uterus https://doc-reader-guide.com/mcq-quizzes/1066 — سؤال المصدر 6"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-PHAR-000226",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "Which of the following drugs is not an ecbolic?",
+     "options": "أ) Ritodrine  ب) Oxytocin  ج) Prostaglandin F2 alpha  د) Ergometrine",
+     "answer": "أ) Ritodrine",
+     "explanation": "الريتودرين مناهض بيتا-2 مثبط لانقباض الرحم (tocolytic)، بينما الباقون منشطات رحمية.\nالمادة: Pharmacology",
+     "lesson": "Drugs affecting the uterus",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1066",
+       "raw": "DocReader Dr El-Gamal MCQs 2025 | Drugs affecting the uterus https://doc-reader-guide.com/mcq-quizzes/1066 — سؤال المصدر 8"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-PHAR-000227",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "The following drugs can be used as tocolytics, except:",
+     "options": "أ) Quinine  ب) Terbutaline  ج) Magnesium sulfate  د) Nifedipine",
+     "answer": "أ) Quinine",
+     "explanation": "الكينين منشط رحمي، بينما التيربوتالين (بيتا-2) والمغنيسيوم والنيفيديبين (حاصر قنوات كالسيوم) مثبطات انقباض.\nالمادة: Pharmacology",
+     "lesson": "Drugs affecting the uterus",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1066",
+       "raw": "DocReader Dr El-Gamal MCQs 2025 | Drugs affecting the uterus https://doc-reader-guide.com/mcq-quizzes/1066 — سؤال المصدر 9"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-PHAR-000228",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "The following drugs have tocolytic action, except:",
+     "options": "أ) Atosiban  ب) Ritodrine  ج) Progesterone  د) Propranolol",
+     "answer": "د) Propranolol",
+     "explanation": "الأتوسيبان مضاد مستقبل الأوكسيتوسين، والريتودرين بيتا-2، والبروجستيرون يهدئ عضلة الرحم؛ البروبرانولول حاصر بيتا غير انتقائي وليس مثبط مخاض.\nالمادة: Pharmacology",
+     "lesson": "Drugs affecting the uterus",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1066",
+       "raw": "DocReader Dr El-Gamal MCQs 2025 | Drugs affecting the uterus https://doc-reader-guide.com/mcq-quizzes/1066 — سؤال المصدر 10"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-PHAR-000229",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "The following drugs increase the contractility of uterus, except:",
+     "options": "أ) Castor oil  ب) Nifedipine  ج) Misoprostol  د) Quinine",
+     "answer": "ب) Nifedipine",
+     "explanation": "النيفيديبين حاصر قنوات كالسيوم يرخي عضلة الرحم ويُستخدم مثبط مخاض؛ الباقون منشطات رحمية بدرجات متفاوتة.\nالمادة: Pharmacology",
+     "lesson": "Drugs affecting the uterus",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1066",
+       "raw": "DocReader Dr El-Gamal MCQs 2025 | Drugs affecting the uterus https://doc-reader-guide.com/mcq-quizzes/1066 — سؤال المصدر 11"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-PHAR-000230",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "Ergometrine has the following features, except:",
+     "options": "أ) Increase in force and frequency of uterine contraction  ب) Effective orally  ج) Increase in milk secretion  د) Weak vasoconstriction",
+     "answer": "ج) Increase in milk secretion",
+     "explanation": "الإرغومترين يقبض الرحم بقوة وفعال فمويًا وله انقباض وعائي أضعف من الإرغوتامين، لكنه قد يثبط إفراز البرولاكتين وإنتاج الحليب لا يزيده.\nالمادة: Pharmacology",
+     "lesson": "Drugs affecting the uterus",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1066",
+       "raw": "DocReader Dr El-Gamal MCQs 2025 | Drugs affecting the uterus https://doc-reader-guide.com/mcq-quizzes/1066 — سؤال المصدر 12"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-PHAR-000231",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "Which of the following statement regarding action of oxytocin is incorrect?",
+     "options": "أ) It increases force and frequency of uterine contraction  ب) It contracts myoepithelium of mammary alveoli  ج) At high doses it exerts an ADH like action  د) It exert potent vasoconstrictor effect in therapeutic dose",
+     "answer": "د) It exert potent vasoconstrictor effect in therapeutic dose",
+     "explanation": "الأوكسيتوسين لا يقبض الأوعية بقوة بالجرعات العلاجية؛ الحقن السريع قد يوسع الأوعية ويخفض الضغط. بقية العبارات صحيحة.\nالمادة: Pharmacology",
+     "lesson": "Drugs affecting the uterus",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1066",
+       "raw": "DocReader Dr El-Gamal MCQs 2025 | Drugs affecting the uterus https://doc-reader-guide.com/mcq-quizzes/1066 — سؤال المصدر 13"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-PHAR-000232",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "The following ergot alkaloids has very significant uterotonic effect:",
+     "options": "أ) Dihydroergotamine  ب) Ergometrine  ج) Ergotamine  د) Ergocristine",
+     "answer": "ب) Ergometrine",
+     "explanation": "الإرغومترين هو قلويد الإرغوت الأبرز تأثيرًا منشطًا للرحم ويُستخدم لنزف ما بعد الولادة.\nالمادة: Pharmacology",
+     "lesson": "Drugs affecting the uterus",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1066",
+       "raw": "DocReader Dr El-Gamal MCQs 2025 | Drugs affecting the uterus https://doc-reader-guide.com/mcq-quizzes/1066 — سؤال المصدر 14"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-PHAR-000233",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "Oxytocin is useful in PPH due to stimulation of:",
+     "options": "أ) PGF₂α  ب) PGE₂  ج) Prostacyclin  د) Thromboxane",
+     "answer": "أ) PGF₂α",
+     "explanation": "بحسب تبسيط المصدر يحفز الأوكسيتوسين إنتاج PGF2α المنشط للرحم؛ علميًا فعله الأساسي مباشر عبر مستقبلاته المقترنة بـGq ورفع كالسيوم خلية عضلة الرحم، وزيادة البروستاغلاندينات عامل مساعد.\nالمادة: Pharmacology",
+     "lesson": "Drugs affecting the uterus",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1066",
+       "raw": "DocReader Dr El-Gamal MCQs 2025 | Drugs affecting the uterus https://doc-reader-guide.com/mcq-quizzes/1066 — سؤال المصدر 15"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-PHAR-000234",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "The following drugs are used in the management of postpartum haemorrhage, except:",
+     "options": "أ) Oxytocin  ب) Methyl ergometrine  ج) Mifepristone  د) Carboprost",
+     "answer": "ج) Mifepristone",
+     "explanation": "الميفبريستون مضاد بروجستيرون للإجهاض الدوائي، بينما الباقون منشطات رحمية لعلاج نزف ما بعد الولادة.\nالمادة: Pharmacology",
+     "lesson": "Drugs affecting the uterus",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1066",
+       "raw": "DocReader Dr El-Gamal MCQs 2025 | Drugs affecting the uterus https://doc-reader-guide.com/mcq-quizzes/1066 — سؤال المصدر 16"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-PHAR-000235",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "For promoting milk let down reflex which one of the following is used?",
+     "options": "أ) Oxytocin  ب) Ergometrine  ج) Vasopressin  د) Dinoprost",
+     "answer": "أ) Oxytocin",
+     "explanation": "الأوكسيتوسين يقبض الخلايا العضلية الظهارية حول الحويصلات الثديية فيدفع الحليب (منعكس الإدرار)، بينما البرولاكتين مسؤول عن إنتاجه.\nالمادة: Pharmacology",
+     "lesson": "Drugs affecting the uterus",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1066",
+       "raw": "DocReader Dr El-Gamal MCQs 2025 | Drugs affecting the uterus https://doc-reader-guide.com/mcq-quizzes/1066 — سؤال المصدر 17"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-PHAR-000236",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "Which of the following drug is not an oxytocic drug?",
+     "options": "أ) Misoprostol  ب) Ethacridine  ج) Terbutaline  د) Ergometrine",
+     "answer": "ج) Terbutaline",
+     "explanation": "التيربوتالين مناهض بيتا-2 مثبط لانقباض الرحم، بينما الباقون منشطات رحمية/محرضات إجهاض أو ولادة.\nالمادة: Pharmacology",
+     "lesson": "Drugs affecting the uterus",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1066",
+       "raw": "DocReader Dr El-Gamal MCQs 2025 | Drugs affecting the uterus https://doc-reader-guide.com/mcq-quizzes/1066 — سؤال المصدر 18"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-PHAR-000237",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "In early stages of pregnancy, which of the following has intense oxytocic action?",
+     "options": "أ) Oxytocin  ب) Dinoprost  ج) Ergotamine  د) Methyl ergotamine",
+     "answer": "ب) Dinoprost",
+     "explanation": "الدينوبروست (PGF2α) فعال بقوة في الحمل المبكر، بينما حساسية الرحم للأوكسيتوسين منخفضة مبكرًا وتزداد قرب الولادة.\nالمادة: Pharmacology",
+     "lesson": "Drugs affecting the uterus",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1066",
+       "raw": "DocReader Dr El-Gamal MCQs 2025 | Drugs affecting the uterus https://doc-reader-guide.com/mcq-quizzes/1066 — سؤال المصدر 19"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-PHAR-000238",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "Oxytocin causes all except:",
+     "options": "أ) Lactogenesis  ب) Milk ejection  ج) Contraction of uterine muscle  د) Myoepithelial cell contraction",
+     "answer": "أ) Lactogenesis",
+     "explanation": "تكوين/إنتاج الحليب (lactogenesis) بفعل البرولاكتين؛ الأوكسيتوسين مسؤول عن قذفه بانقباض الخلايا العضلية الظهارية، ويقبض عضلة الرحم.\nالمادة: Pharmacology",
+     "lesson": "Drugs affecting the uterus",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1066",
+       "raw": "DocReader Dr El-Gamal MCQs 2025 | Drugs affecting the uterus https://doc-reader-guide.com/mcq-quizzes/1066 — سؤال المصدر 20"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-PHAR-000239",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "Which of the following is not an indication for oxytocin?",
+     "options": "أ) Spontaneous premature labour  ب) Postpartum haemorrhage  ج) Uterine inertia  د) Breast engorgement due to inefficient milk ejection reflex",
+     "answer": "أ) Spontaneous premature labour",
+     "explanation": "المخاض المبكر التلقائي يُعالج بمثبطات الانقباض عند الحاجة لا بالأوكسيتوسين؛ الباقون استعمالات مذكورة في المصدر.\nالمادة: Pharmacology",
+     "lesson": "Drugs affecting the uterus",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1066",
+       "raw": "DocReader Dr El-Gamal MCQs 2025 | Drugs affecting the uterus https://doc-reader-guide.com/mcq-quizzes/1066 — سؤال المصدر 21"
+      }
+     ],
+     "generated": false
+    },
+    {
+     "id": "REP-PHAR-000240",
+     "format": "mcq",
+     "type_raw": "MCQ",
+     "module": "reproductive",
+     "subject": "Pharmacology",
+     "q": "Which of the following ergot derivative has maximum oxytocic action?",
+     "options": "أ) Ergometrine  ب) LSD  ج) Ergotamine  د) Bromocriptine",
+     "answer": "أ) Ergometrine",
+     "explanation": "الإرغومترين أقوى مشتقات الإرغوت تأثيرًا منشطًا للرحم بين الخيارات.\nالمادة: Pharmacology",
+     "lesson": "Drugs affecting the uterus",
+     "image": "لا يحتاج صورة",
+     "sources": [
+      {
+       "type": "Lecture quiz",
+       "file": "https://doc-reader-guide.com/mcq-quizzes/1066",
+       "raw": "DocReader Dr El-Gamal MCQs 2025 | Drugs affecting the uterus https://doc-reader-guide.com/mcq-quizzes/1066 — سؤال المصدر 22"
+      }
+     ],
+     "generated": false
+    }
+   ],
+   "notes": "Drugs affecting the uterus"
+  }
+ ]
+}

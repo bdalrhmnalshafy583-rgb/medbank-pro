@@ -21,7 +21,8 @@
     const user = current();
     if (!user) throw failure(401);
     const uid = user.uid;
-    if (!/^(cvs|renal)$/.test(id)) throw failure(403);
+    // Transport only: the server decides semester-2 access (admin switches).
+    if (!/^(cvs|renal|git|metabolism|endocrine|reproductive|others)$/.test(id)) throw failure(403);
     let refresh = false;
     for (let attempt = 0; attempt < 3; attempt++) {
       if (current()?.uid !== uid) throw failure(401);

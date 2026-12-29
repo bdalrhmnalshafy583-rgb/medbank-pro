@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "visibility": "hidden",
+ "status": "staging-not-published",
+ "id": "others",
+ "name": "Others",
+ "icon": "📚",
+ "soon": true,
+ "visible_to_students": false,
+ "question_count": 498,
+ "sections": {
+  "past_exams": {
+   "title": "أسئلة امتحانات سنين سابقة",
+   "modes": [
+    "practice",
+    "exam",
+    "revision",
+    "flashcard",
+    "lesson",
+    "mastery"
+   ]
+  },
+  "department_book_questions": {
+   "title": "أسئلة كتب القسم ومجمعة",
+   "modes": [
+    "practice",
+    "exam",
+    "revision",
+    "flashcard",
+    "lesson",
+    "mastery"
+   ]
+  },
+  "department_books_pdf": {
+   "title": "كتب الأقسام PDF",
+   "modes": []
+  },
+  "lecture_questions": {
+   "title": "أسئلة كل محاضرة وإجاباتها",
+   "modes": [
+    "practice",
+    "exam",
+    "revision",
+    "flashcard",
+    "lesson",
+    "mastery"
+   ]
+  },
+  "doctor_collections": {
+   "title": "تجميعات دكاترة",
+   "modes": [
+    "practice",
+    "exam",
+    "revision",
+    "flashcard",
+    "lesson",
+    "mastery"
+   ]
+  }
+ },
+ "personal_folders": {
+  "error_correction": {
+   "title": "تصحيح الأخطاء",
+   "path": "تصحيح الأخطاء/",
+   "modes": [
+    "practice",
+    "exam",
+    "revision",
+    "flashcard",
+    "lesson",
+    "mastery"
+   ],
+   "initial_state": "empty-for-new-student"
+  },
+  "favorites": {
+   "title": "الأسئلة المفضلة",
+   "path": "الأسئلة المفضلة/",
+   "modes": [
+    "practice",
+    "exam",
+    "revision",
+    "flashcard",
+    "lesson",
+    "mastery"
+   ],
+   "initial_state": "empty-for-new-student"
+  }
+ },
+ "doctor_collections_path": "doctors/"
+}
